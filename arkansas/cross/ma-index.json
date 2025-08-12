@@ -1,0 +1,197 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Cross County, Arkansas",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Cross County, Arkansas. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:arkansas-cross",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage from UHC AR-0001 (HMO-POS)",
+      "plan_id": "H2802-060-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2802-060-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC AR-0002 (HMO-POS)",
+      "plan_id": "H2802-061-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2802-061-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC AR-0004 (PPO)",
+      "plan_id": "H1889-014-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1889-014-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Giveback from UHC AR-3 (HMO-POS)",
+      "plan_id": "H2802-063-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2802-063-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Patriot No Rx AR-MA01 (HMO-POS)",
+      "plan_id": "H2802-062-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2802-062-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Eagle Giveback (PPO)",
+      "plan_id": "H1608-074-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1608-074-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Premier (PPO)",
+      "plan_id": "H1608-073-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1608-073-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Value Plus (PPO)",
+      "plan_id": "H1608-075-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1608-075-0/"
+    },
+    {
+      "plan_name": "BlueMedicare Freedom Giveback (PPO)",
+      "plan_id": "H3554-011-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3554-011-0/"
+    },
+    {
+      "plan_name": "BlueMedicare Independence (HMO)",
+      "plan_id": "H6158-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6158-003-0/"
+    },
+    {
+      "plan_name": "BlueMedicare Premier (HMO)",
+      "plan_id": "H6158-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6158-001-0/"
+    },
+    {
+      "plan_name": "BlueMedicare Premier Choice (PPO)",
+      "plan_id": "H3554-007-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3554-007-0/"
+    },
+    {
+      "plan_name": "BlueMedicare Saver Choice (PPO)",
+      "plan_id": "H3554-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3554-002-0/"
+    },
+    {
+      "plan_name": "Cigna Courage Medicare (HMO)",
+      "plan_id": "H4513-078-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4513-078-0/"
+    },
+    {
+      "plan_name": "Cigna Preferred Medicare (HMO)",
+      "plan_id": "H4513-038-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4513-038-0/"
+    },
+    {
+      "plan_name": "Cigna True Choice Medicare (PPO)",
+      "plan_id": "H7849-102-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7849-102-1/"
+    },
+    {
+      "plan_name": "Devoted CHOICE Arkansas (PPO)",
+      "plan_id": "H7397-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7397-001-0/"
+    },
+    {
+      "plan_name": "Devoted CHOICE GIVEBACK Arkansas (PPO)",
+      "plan_id": "H7397-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7397-002-0/"
+    },
+    {
+      "plan_name": "Humana Gold Choice H8145-126 (PFFS)",
+      "plan_id": "H8145-126-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8145-126-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-140-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-140-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-329-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-329-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (Regional PPO)",
+      "plan_id": "R1532-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R1532-001-0/"
+    },
+    {
+      "plan_name": "HumanaChoice R1532-002 (Regional PPO)",
+      "plan_id": "R1532-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R1532-002-0/"
+    },
+    {
+      "plan_name": "Primewell Classic (HMO-POS)",
+      "plan_id": "H2722-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2722-002-0/"
+    },
+    {
+      "plan_name": "Primewell Giveback (HMO-POS)",
+      "plan_id": "H2722-005-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2722-005-0/"
+    },
+    {
+      "plan_name": "Primewell Reliance (HMO-POS)",
+      "plan_id": "H2722-004-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2722-004-0/"
+    },
+    {
+      "plan_name": "UHC Medicare Advantage AM-0002 (Regional PPO)",
+      "plan_id": "R3444-012-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R3444-012-0/"
+    },
+    {
+      "plan_name": "Wellcare Assist (HMO-POS)",
+      "plan_id": "H9630-005-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9630-005-0/"
+    },
+    {
+      "plan_name": "Wellcare Assist Compass (HMO-POS)",
+      "plan_id": "H1416-041-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1416-041-0/"
+    },
+    {
+      "plan_name": "Wellcare Giveback (HMO-POS)",
+      "plan_id": "H9630-008-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9630-008-0/"
+    },
+    {
+      "plan_name": "Wellcare Giveback Dividend (HMO-POS)",
+      "plan_id": "H1416-064-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1416-064-0/"
+    },
+    {
+      "plan_name": "Wellcare Patriot Giveback (HMO-POS)",
+      "plan_id": "H1416-058-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1416-058-0/"
+    },
+    {
+      "plan_name": "Wellcare Patriot Giveback Preferred (HMO-POS)",
+      "plan_id": "H9630-015-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9630-015-0/"
+    },
+    {
+      "plan_name": "Wellcare Simple (HMO-POS)",
+      "plan_id": "H9630-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9630-002-0/"
+    },
+    {
+      "plan_name": "Wellcare Simple Preferred (HMO-POS)",
+      "plan_id": "H1416-055-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1416-055-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/arkansas/cross/"
+}

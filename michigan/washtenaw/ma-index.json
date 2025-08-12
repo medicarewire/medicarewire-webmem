@@ -1,0 +1,392 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Washtenaw County, Michigan",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Washtenaw County, Michigan. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:michigan-washtenaw",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage from UHC MI-0001 (PPO)",
+      "plan_id": "H0294-017-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0294-017-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC MI-0002 (PPO)",
+      "plan_id": "H0294-018-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0294-018-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Patriot No Rx MI-MA01 (PPO)",
+      "plan_id": "H0294-022-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0294-022-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Eagle (PPO)",
+      "plan_id": "H5521-286-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-286-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Enhanced Select (PPO)",
+      "plan_id": "H5521-386-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-386-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Gold (PPO)",
+      "plan_id": "H5521-607-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-607-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Premier (HMO-POS)",
+      "plan_id": "H3192-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3192-003-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Premier Plus (PPO)",
+      "plan_id": "H5521-217-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-217-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare SmartFit (PPO)",
+      "plan_id": "H5521-404-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-404-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Value (PPO)",
+      "plan_id": "H5521-214-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-214-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Value Plus (PPO)",
+      "plan_id": "H5521-399-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-399-0/"
+    },
+    {
+      "plan_name": "BCN Advantage Elements (HMO-POS)",
+      "plan_id": "H5883-001-5",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5883-001-5/"
+    },
+    {
+      "plan_name": "BCN Advantage HMO ConnectedCare (HMO)",
+      "plan_id": "H5883-007-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5883-007-0/"
+    },
+    {
+      "plan_name": "BCN Advantage HMO-POS Classic (HMO-POS)",
+      "plan_id": "H5883-002-7",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5883-002-7/"
+    },
+    {
+      "plan_name": "BCN Advantage HMO-POS Community Value (HMO-POS)",
+      "plan_id": "H5883-012-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5883-012-2/"
+    },
+    {
+      "plan_name": "BCN Advantage HMO-POS Prestige (HMO-POS)",
+      "plan_id": "H5883-003-5",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5883-003-5/"
+    },
+    {
+      "plan_name": "BCN Advantage HMO-POS Prime Value (HMO-POS)",
+      "plan_id": "H5883-014-5",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5883-014-5/"
+    },
+    {
+      "plan_name": "HAP Medicare Connect (HMO)",
+      "plan_id": "H2354-015-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2354-015-0/"
+    },
+    {
+      "plan_name": "HAP Medicare Explore (PPO)",
+      "plan_id": "H2322-011-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2322-011-0/"
+    },
+    {
+      "plan_name": "HAP Medicare MedicalAccess (HMO)",
+      "plan_id": "H2354-019-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2354-019-0/"
+    },
+    {
+      "plan_name": "HAP Member Assist (PPO)",
+      "plan_id": "H2322-017-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2322-017-0/"
+    },
+    {
+      "plan_name": "HAP MSU-HC Medicare (HMO)",
+      "plan_id": "H2354-028-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2354-028-0/"
+    },
+    {
+      "plan_name": "HAP MSU-HC Medicare Prime (PPO)",
+      "plan_id": "H2322-016-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2322-016-0/"
+    },
+    {
+      "plan_name": "HAP Senior Plus (HMO-POS)",
+      "plan_id": "H2354-021-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2354-021-0/"
+    },
+    {
+      "plan_name": "HAP Senior Plus (PPO)",
+      "plan_id": "H2322-008-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2322-008-0/"
+    },
+    {
+      "plan_name": "Humana Full Access Giveback H5216-306 (PPO)",
+      "plan_id": "H5216-306-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-306-0/"
+    },
+    {
+      "plan_name": "Humana Full Access H5216-380 (PPO)",
+      "plan_id": "H5216-380-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-380-0/"
+    },
+    {
+      "plan_name": "Humana Full Access H5216-384 (PPO)",
+      "plan_id": "H5216-384-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-384-0/"
+    },
+    {
+      "plan_name": "Humana Full Access R0110-014 (Regional PPO)",
+      "plan_id": "R0110-014-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R0110-014-0/"
+    },
+    {
+      "plan_name": "Humana Gold Plus H8908-001 (HMO-POS)",
+      "plan_id": "H8908-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8908-001-0/"
+    },
+    {
+      "plan_name": "Humana Gold Plus H8908-004 (HMO-POS)",
+      "plan_id": "H8908-004-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8908-004-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-190-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-190-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback with Rx (PPO)",
+      "plan_id": "H5216-305-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-305-0/"
+    },
+    {
+      "plan_name": "Humana Value Plus H5216-382 (PPO)",
+      "plan_id": "H5216-382-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-382-0/"
+    },
+    {
+      "plan_name": "HumanaChoice R0110-013 (Regional PPO)",
+      "plan_id": "R0110-013-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R0110-013-0/"
+    },
+    {
+      "plan_name": "McLaren Medicare Inspire (HMO)",
+      "plan_id": "H6322-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6322-001-0/"
+    },
+    {
+      "plan_name": "McLaren Medicare Inspire Flex (HMO-POS)",
+      "plan_id": "H6322-003-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6322-003-2/"
+    },
+    {
+      "plan_name": "McLaren Medicare Inspire Plus (HMO)",
+      "plan_id": "H6322-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6322-002-0/"
+    },
+    {
+      "plan_name": "Medicare Plus Blue + Meijer (PPO)",
+      "plan_id": "H9572-007-6",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9572-007-6/"
+    },
+    {
+      "plan_name": "Medicare Plus Blue PPO Assure (PPO)",
+      "plan_id": "H9572-003-6",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9572-003-6/"
+    },
+    {
+      "plan_name": "Medicare Plus Blue PPO Essential (PPO)",
+      "plan_id": "H9572-004-6",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9572-004-6/"
+    },
+    {
+      "plan_name": "Medicare Plus Blue PPO Part B Credit (PPO)",
+      "plan_id": "H9572-006-6",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9572-006-6/"
+    },
+    {
+      "plan_name": "Medicare Plus Blue PPO Signature (PPO)",
+      "plan_id": "H9572-001-6",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9572-001-6/"
+    },
+    {
+      "plan_name": "Medicare Plus Blue PPO Vitality (PPO)",
+      "plan_id": "H9572-002-6",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9572-002-6/"
+    },
+    {
+      "plan_name": "Paramount Elite Courage (PPO)",
+      "plan_id": "H5232-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5232-002-0/"
+    },
+    {
+      "plan_name": "Paramount Elite Enhanced (HMO-POS)",
+      "plan_id": "H3653-004-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3653-004-0/"
+    },
+    {
+      "plan_name": "Paramount Elite Preferred (PPO)",
+      "plan_id": "H5232-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5232-001-0/"
+    },
+    {
+      "plan_name": "Paramount Elite Prevail (HMO-POS)",
+      "plan_id": "H3653-018-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3653-018-0/"
+    },
+    {
+      "plan_name": "Paramount Elite Prime (HMO-POS)",
+      "plan_id": "H3653-022-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3653-022-0/"
+    },
+    {
+      "plan_name": "Paramount Elite Standard (HMO-POS)",
+      "plan_id": "H3653-015-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3653-015-0/"
+    },
+    {
+      "plan_name": "PriorityMedicare (HMO-POS)",
+      "plan_id": "H2320-028-5",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2320-028-5/"
+    },
+    {
+      "plan_name": "PriorityMedicare Edge (PPO)",
+      "plan_id": "H4875-020-3",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4875-020-3/"
+    },
+    {
+      "plan_name": "PriorityMedicare Key (HMO-POS)",
+      "plan_id": "H2320-022-5",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2320-022-5/"
+    },
+    {
+      "plan_name": "PriorityMedicare Merit (PPO)",
+      "plan_id": "H4875-016-3",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4875-016-3/"
+    },
+    {
+      "plan_name": "PriorityMedicare Thrive (PPO)",
+      "plan_id": "H4875-024-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4875-024-1/"
+    },
+    {
+      "plan_name": "PriorityMedicare Thrive Plus (PPO)",
+      "plan_id": "H4875-018-5",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4875-018-5/"
+    },
+    {
+      "plan_name": "PriorityMedicare Value (HMO-POS)",
+      "plan_id": "H2320-029-5",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2320-029-5/"
+    },
+    {
+      "plan_name": "PriorityMedicare Vintage (HMO-POS)",
+      "plan_id": "H2320-031-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2320-031-0/"
+    },
+    {
+      "plan_name": "PriorityMedicare Vital (PPO)",
+      "plan_id": "H4875-022-5",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4875-022-5/"
+    },
+    {
+      "plan_name": "Trinity Health Plan of Michigan Cash Back (HMO)",
+      "plan_id": "H9179-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9179-002-0/"
+    },
+    {
+      "plan_name": "Trinity Health Plan of Michigan Glory No RX (HMO)",
+      "plan_id": "H9179-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9179-003-0/"
+    },
+    {
+      "plan_name": "Trinity Health Plan of Michigan No Premium (HMO)",
+      "plan_id": "H9179-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9179-001-0/"
+    },
+    {
+      "plan_name": "University of Michigan Health Advantage (HMO-POS)",
+      "plan_id": "H7646-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7646-001-0/"
+    },
+    {
+      "plan_name": "University of Michigan Health Advantage Flex (PPO)",
+      "plan_id": "H6727-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6727-001-0/"
+    },
+    {
+      "plan_name": "University of Michigan Health Advantage Plus (HMO-POS)",
+      "plan_id": "H7646-004-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7646-004-0/"
+    },
+    {
+      "plan_name": "Wellcare Assist (HMO-POS)",
+      "plan_id": "H5475-038-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5475-038-0/"
+    },
+    {
+      "plan_name": "Wellcare Giveback (HMO-POS)",
+      "plan_id": "H5475-031-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5475-031-0/"
+    },
+    {
+      "plan_name": "Wellcare Low Premium (HMO-POS)",
+      "plan_id": "H5475-024-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5475-024-0/"
+    },
+    {
+      "plan_name": "Wellcare Low Premium Open (PPO)",
+      "plan_id": "H2117-005-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2117-005-0/"
+    },
+    {
+      "plan_name": "Wellcare Patriot Giveback Open (PPO)",
+      "plan_id": "H2117-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2117-003-0/"
+    },
+    {
+      "plan_name": "Wellcare Simple (HMO-POS)",
+      "plan_id": "H5475-026-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5475-026-0/"
+    },
+    {
+      "plan_name": "Wellcare Simple Open (PPO)",
+      "plan_id": "H2117-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2117-001-0/"
+    },
+    {
+      "plan_name": "Zing Open Choice MI (PPO)",
+      "plan_id": "H6876-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6876-001-0/"
+    },
+    {
+      "plan_name": "Zing Select Care MI (HMO)",
+      "plan_id": "H4624-006-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4624-006-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/michigan/washtenaw/"
+}

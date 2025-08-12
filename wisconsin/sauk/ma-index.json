@@ -1,0 +1,177 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Sauk County, Wisconsin",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Sauk County, Wisconsin. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:wisconsin-sauk",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage CareFlex from UHC WI-18 (HMO-POS)",
+      "plan_id": "H5253-198-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5253-198-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC WI-0002 (PPO)",
+      "plan_id": "H0294-004-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0294-004-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC WI-0007 (PPO)",
+      "plan_id": "H0294-016-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0294-016-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC WI-0012 (HMO-POS)",
+      "plan_id": "H5253-030-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5253-030-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC WI-0017 (HMO-POS)",
+      "plan_id": "H5253-097-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5253-097-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Patriot No Rx WI-MA01 (PPO)",
+      "plan_id": "H0294-014-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0294-014-0/"
+    },
+    {
+      "plan_name": "Anthem Medicare Advantage (HMO-POS)",
+      "plan_id": "H9525-015-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9525-015-0/"
+    },
+    {
+      "plan_name": "Anthem Medicare Advantage (PPO)",
+      "plan_id": "H4036-020-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4036-020-0/"
+    },
+    {
+      "plan_name": "Anthem Veteran (PPO)",
+      "plan_id": "H4036-024-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4036-024-0/"
+    },
+    {
+      "plan_name": "Aspirus Health Plan Elite (PPO)",
+      "plan_id": "H6874-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6874-003-0/"
+    },
+    {
+      "plan_name": "Aspirus Health Plan Essential Rx (PPO)",
+      "plan_id": "H6874-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6874-001-0/"
+    },
+    {
+      "plan_name": "Compass (HMO-POS)",
+      "plan_id": "H5211-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5211-003-0/"
+    },
+    {
+      "plan_name": "Dean Advantage Assurance (HMO-POS)",
+      "plan_id": "H9096-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9096-001-0/"
+    },
+    {
+      "plan_name": "Dean Advantage Balance (HMO-POS)",
+      "plan_id": "H9096-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9096-002-0/"
+    },
+    {
+      "plan_name": "Dean Advantage Complete (HMO)",
+      "plan_id": "H9096-005-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9096-005-0/"
+    },
+    {
+      "plan_name": "Dean Advantage Essential (HMO)",
+      "plan_id": "H9096-004-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9096-004-0/"
+    },
+    {
+      "plan_name": "Dean Advantage Harmony (HMO-POS)",
+      "plan_id": "H9096-010-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9096-010-0/"
+    },
+    {
+      "plan_name": "DeanCare Gold Enhanced (Cost)",
+      "plan_id": "H5264-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5264-002-0/"
+    },
+    {
+      "plan_name": "DeanCare Gold Shared Value (Cost)",
+      "plan_id": "H5264-005-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5264-005-0/"
+    },
+    {
+      "plan_name": "Essence Rx (HMO-POS)",
+      "plan_id": "H5211-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5211-002-0/"
+    },
+    {
+      "plan_name": "Esteem Rx (HMO-POS)",
+      "plan_id": "H5211-012-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5211-012-0/"
+    },
+    {
+      "plan_name": "Humana Gold Choice H8145-006 (PFFS)",
+      "plan_id": "H8145-006-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8145-006-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-258-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-258-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-355-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-355-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (Regional PPO)",
+      "plan_id": "R5361-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R5361-001-0/"
+    },
+    {
+      "plan_name": "Humana Value Plus H5216-173 (PPO)",
+      "plan_id": "H5216-173-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-173-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-006 (PPO)",
+      "plan_id": "H5216-006-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-006-0/"
+    },
+    {
+      "plan_name": "HumanaChoice R5361-002 (Regional PPO)",
+      "plan_id": "R5361-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R5361-002-0/"
+    },
+    {
+      "plan_name": "Legacy Rx (HMO-POS)",
+      "plan_id": "H5211-004-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5211-004-0/"
+    },
+    {
+      "plan_name": "Network Health Prime (MSA)",
+      "plan_id": "H1181-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1181-001-0/"
+    },
+    {
+      "plan_name": "Spirit (HMO-POS)",
+      "plan_id": "H5211-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5211-001-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/wisconsin/sauk/"
+}

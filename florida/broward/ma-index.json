@@ -1,0 +1,307 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Broward County, Florida",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Broward County, Florida. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:florida-broward",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage from UHC FL-0031 (Regional PPO)",
+      "plan_id": "R0759-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R0759-001-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Patriot No Rx FL-MA01 (Regional PPO)",
+      "plan_id": "R0759-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R0759-002-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Choice (HMO-POS)",
+      "plan_id": "H1609-028-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1609-028-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Eagle (PPO)",
+      "plan_id": "H5521-347-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-347-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare FL Explorer Premier (PPO)",
+      "plan_id": "H5521-574-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-574-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare FL Explorer Premier (PPO)",
+      "plan_id": "H5521-592-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-592-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare FL Select (HMO)",
+      "plan_id": "H1609-018-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1609-018-0/"
+    },
+    {
+      "plan_name": "AvMed Medicare Access (HMO-POS)",
+      "plan_id": "H1016-026-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1016-026-0/"
+    },
+    {
+      "plan_name": "AvMed Medicare Choice (HMO)",
+      "plan_id": "H1016-021-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1016-021-0/"
+    },
+    {
+      "plan_name": "AvMed Medicare Circle (HMO)",
+      "plan_id": "H1016-024-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1016-024-0/"
+    },
+    {
+      "plan_name": "AvMed Medicare One (HMO)",
+      "plan_id": "H1016-032-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1016-032-0/"
+    },
+    {
+      "plan_name": "BlueMedicare Classic (HMO)",
+      "plan_id": "H1035-019-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1035-019-0/"
+    },
+    {
+      "plan_name": "BlueMedicare Premier (HMO)",
+      "plan_id": "H1035-025-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1035-025-0/"
+    },
+    {
+      "plan_name": "BlueMedicare Select (PPO)",
+      "plan_id": "H5434-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5434-002-0/"
+    },
+    {
+      "plan_name": "BlueMedicare Value (PPO)",
+      "plan_id": "H5434-026-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5434-026-0/"
+    },
+    {
+      "plan_name": "CareAccess (HMO)",
+      "plan_id": "H1019-148-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1019-148-0/"
+    },
+    {
+      "plan_name": "CareFree Giveback (HMO)",
+      "plan_id": "H1019-065-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1019-065-0/"
+    },
+    {
+      "plan_name": "CareFree Platinum Giveback (HMO-POS)",
+      "plan_id": "H1019-135-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1019-135-0/"
+    },
+    {
+      "plan_name": "CareOne Plus (HMO-POS)",
+      "plan_id": "H1019-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1019-001-0/"
+    },
+    {
+      "plan_name": "CareSalute (HMO)",
+      "plan_id": "H1019-119-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1019-119-0/"
+    },
+    {
+      "plan_name": "Cigna Courage Medicare (HMO)",
+      "plan_id": "H5410-058-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5410-058-0/"
+    },
+    {
+      "plan_name": "Cigna Preferred Medicare (HMO)",
+      "plan_id": "H5410-048-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5410-048-0/"
+    },
+    {
+      "plan_name": "Cigna Preferred Savings Medicare (HMO)",
+      "plan_id": "H5410-050-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5410-050-0/"
+    },
+    {
+      "plan_name": "Devoted CORE Florida (HMO)",
+      "plan_id": "H1290-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1290-002-0/"
+    },
+    {
+      "plan_name": "Devoted EXTRA Florida (HMO)",
+      "plan_id": "H1290-056-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1290-056-0/"
+    },
+    {
+      "plan_name": "Devoted GIVEBACK Florida (HMO)",
+      "plan_id": "H1290-014-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1290-014-0/"
+    },
+    {
+      "plan_name": "Devoted PREMIUM Florida (HMO)",
+      "plan_id": "H1290-037-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1290-037-2/"
+    },
+    {
+      "plan_name": "DrElite-B (HMO)",
+      "plan_id": "H4140-014-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4140-014-0/"
+    },
+    {
+      "plan_name": "DrMax-B (HMO)",
+      "plan_id": "H4140-009-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4140-009-0/"
+    },
+    {
+      "plan_name": "Gold Advantage (HMO-POS)",
+      "plan_id": "H1526-005-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1526-005-0/"
+    },
+    {
+      "plan_name": "Gold Loyalty (HMO-POS)",
+      "plan_id": "H1526-006-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1526-006-0/"
+    },
+    {
+      "plan_name": "HealthSun HealthAdvantage Plan (HMO)",
+      "plan_id": "H5431-012-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5431-012-0/"
+    },
+    {
+      "plan_name": "HealthSun HealthAdvantage Plus (HMO)",
+      "plan_id": "H5431-018-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5431-018-0/"
+    },
+    {
+      "plan_name": "HealthSun MediMax (HMO)",
+      "plan_id": "H5431-006-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5431-006-0/"
+    },
+    {
+      "plan_name": "Humana Full Access Giveback H5216-311 (PPO)",
+      "plan_id": "H5216-311-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-311-0/"
+    },
+    {
+      "plan_name": "Humana Gold Plus Giveback H1036-305 (HMO)",
+      "plan_id": "H1036-305-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1036-305-0/"
+    },
+    {
+      "plan_name": "Humana Gold Plus H1036-065C (HMO)",
+      "plan_id": "H1036-065-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1036-065-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (HMO)",
+      "plan_id": "H1036-279-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1036-279-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-256-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-256-0/"
+    },
+    {
+      "plan_name": "HumanaChoice Florida H5216-068 (PPO)",
+      "plan_id": "H5216-068-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-068-0/"
+    },
+    {
+      "plan_name": "HumanaChoice Florida H7284-008 (PPO)",
+      "plan_id": "H7284-008-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7284-008-0/"
+    },
+    {
+      "plan_name": "HumanaChoice R5826-005 (Regional PPO)",
+      "plan_id": "R5826-005-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R5826-005-0/"
+    },
+    {
+      "plan_name": "HumanaChoice R5826-018 (Regional PPO)",
+      "plan_id": "R5826-018-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R5826-018-0/"
+    },
+    {
+      "plan_name": "HumanaChoice R5826-074 (Regional PPO)",
+      "plan_id": "R5826-074-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R5826-074-0/"
+    },
+    {
+      "plan_name": "Optimum Gold Rewards Plan (HMO)",
+      "plan_id": "H5594-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5594-001-0/"
+    },
+    {
+      "plan_name": "Optimum Platinum Plan (HMO)",
+      "plan_id": "H5594-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5594-002-0/"
+    },
+    {
+      "plan_name": "Simply Extra (HMO)",
+      "plan_id": "H5471-104-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5471-104-0/"
+    },
+    {
+      "plan_name": "Simply Extra Platinum (HMO)",
+      "plan_id": "H5471-123-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5471-123-0/"
+    },
+    {
+      "plan_name": "Simply Freedom (PPO)",
+      "plan_id": "H9469-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9469-001-0/"
+    },
+    {
+      "plan_name": "Simply More (HMO)",
+      "plan_id": "H5471-077-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5471-077-0/"
+    },
+    {
+      "plan_name": "Simply More Platinum (HMO)",
+      "plan_id": "H5471-124-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5471-124-0/"
+    },
+    {
+      "plan_name": "Solis Healthy Living Plan (HMO)",
+      "plan_id": "H0982-007-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0982-007-0/"
+    },
+    {
+      "plan_name": "UHC MedicareMax Medicare Advantage FL-0029 (HMO)",
+      "plan_id": "H5420-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5420-003-0/"
+    },
+    {
+      "plan_name": "UHC Preferred Medicare Advantage FL-0002 (HMO)",
+      "plan_id": "H1045-005-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1045-005-0/"
+    },
+    {
+      "plan_name": "Wellcare Giveback (HMO)",
+      "plan_id": "H1032-195-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1032-195-0/"
+    },
+    {
+      "plan_name": "Wellcare Patriot Giveback (HMO)",
+      "plan_id": "H1032-239-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1032-239-0/"
+    },
+    {
+      "plan_name": "Wellcare Simple (HMO)",
+      "plan_id": "H1032-196-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1032-196-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/florida/broward/"
+}

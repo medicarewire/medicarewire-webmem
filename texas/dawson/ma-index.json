@@ -1,0 +1,102 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Dawson County, Texas",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Dawson County, Texas. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:texas-dawson",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage from UHC TX-0001 (PPO)",
+      "plan_id": "H1278-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1278-003-0/"
+    },
+    {
+      "plan_name": "Blue Cross Medicare Advantage Complete (PPO)",
+      "plan_id": "H4801-011-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4801-011-0/"
+    },
+    {
+      "plan_name": "Blue Cross Medicare Advantage Dental Premier (PPO)",
+      "plan_id": "H4801-016-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4801-016-0/"
+    },
+    {
+      "plan_name": "Blue Cross Medicare Advantage Dental Value (HMO)",
+      "plan_id": "H9706-007-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9706-007-0/"
+    },
+    {
+      "plan_name": "Blue Cross Medicare Advantage Health Choice (PPO)",
+      "plan_id": "H4801-018-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4801-018-0/"
+    },
+    {
+      "plan_name": "Blue Cross Medicare Advantage Protect (PPO)",
+      "plan_id": "H4801-019-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4801-019-0/"
+    },
+    {
+      "plan_name": "Blue Cross Medicare Advantage Value (HMO)",
+      "plan_id": "H9706-005-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9706-005-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-128-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-128-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-348-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-348-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H0473-004 (PPO)",
+      "plan_id": "H0473-004-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0473-004-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-042 (PPO)",
+      "plan_id": "H5216-042-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-042-0/"
+    },
+    {
+      "plan_name": "HumanaChoice R4182-001 (Regional PPO)",
+      "plan_id": "R4182-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R4182-001-0/"
+    },
+    {
+      "plan_name": "HumanaChoice R4182-003 (Regional PPO)",
+      "plan_id": "R4182-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R4182-003-0/"
+    },
+    {
+      "plan_name": "HumanaChoice R4182-004 (Regional PPO)",
+      "plan_id": "R4182-004-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R4182-004-0/"
+    },
+    {
+      "plan_name": "UHC Medicare Advantage TX-0030 (Regional PPO)",
+      "plan_id": "R6801-012-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R6801-012-0/"
+    },
+    {
+      "plan_name": "Wellcare Simple Value (HMO-POS)",
+      "plan_id": "H4506-030-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4506-030-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/texas/dawson/"
+}

@@ -1,0 +1,92 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Kimball County, Nebraska",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Kimball County, Nebraska. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:nebraska-kimball",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "Aetna Medicare Eagle (HMO-POS)",
+      "plan_id": "H7149-007-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7149-007-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Enhanced Select (PPO)",
+      "plan_id": "H1608-082-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1608-082-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Premier (HMO-POS)",
+      "plan_id": "H7149-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7149-001-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Premier (PPO)",
+      "plan_id": "H1608-012-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1608-012-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare SmartFit (HMO-POS)",
+      "plan_id": "H7149-009-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7149-009-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare SmartFit (PPO)",
+      "plan_id": "H1608-038-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1608-038-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Value Plus (HMO-POS)",
+      "plan_id": "H7149-008-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7149-008-0/"
+    },
+    {
+      "plan_name": "Humana Full Access H5216-411 (PPO)",
+      "plan_id": "H5216-411-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-411-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-329-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-329-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback with Rx (PPO)",
+      "plan_id": "H5216-340-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-340-0/"
+    },
+    {
+      "plan_name": "Medica Prime Solution Core (Cost)",
+      "plan_id": "H2450-046-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2450-046-0/"
+    },
+    {
+      "plan_name": "Medica Prime Solution Premier (Cost)",
+      "plan_id": "H2450-043-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2450-043-0/"
+    },
+    {
+      "plan_name": "Medica Prime Solution Standard (Cost)",
+      "plan_id": "H2450-044-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2450-044-0/"
+    },
+    {
+      "plan_name": "Medica Prime Solution Thrift (Cost)",
+      "plan_id": "H2450-030-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2450-030-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/nebraska/kimball/"
+}

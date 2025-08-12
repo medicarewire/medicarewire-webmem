@@ -1,0 +1,117 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Harlan County, Nebraska",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Harlan County, Nebraska. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:nebraska-harlan",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "Aetna Medicare Eagle (HMO-POS)",
+      "plan_id": "H7149-007-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7149-007-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Enhanced Select (PPO)",
+      "plan_id": "H1608-082-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1608-082-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Premier (HMO-POS)",
+      "plan_id": "H7149-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7149-001-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Premier (PPO)",
+      "plan_id": "H1608-012-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1608-012-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare SmartFit (HMO-POS)",
+      "plan_id": "H7149-009-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7149-009-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare SmartFit (PPO)",
+      "plan_id": "H1608-038-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1608-038-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Value Plus (HMO-POS)",
+      "plan_id": "H7149-008-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7149-008-0/"
+    },
+    {
+      "plan_name": "Blue Cross Blue Shield Nebraska MA Access (PPO)",
+      "plan_id": "H8181-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8181-001-0/"
+    },
+    {
+      "plan_name": "Blue Cross Blue Shield Nebraska MA Connect (PPO)",
+      "plan_id": "H8181-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8181-002-0/"
+    },
+    {
+      "plan_name": "Blue Cross Blue Shield Nebraska MA Core (HMO)",
+      "plan_id": "H3170-003-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3170-003-2/"
+    },
+    {
+      "plan_name": "Blue Cross Blue Shield of Nebraska MA Secure (PPO)",
+      "plan_id": "H8181-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8181-003-0/"
+    },
+    {
+      "plan_name": "Medica Advantage Preferred (PPO)",
+      "plan_id": "H8889-011-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8889-011-0/"
+    },
+    {
+      "plan_name": "Medica Advantage Select (PPO)",
+      "plan_id": "H8889-015-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8889-015-0/"
+    },
+    {
+      "plan_name": "Medica Advantage Solution H8889-009 (PPO)",
+      "plan_id": "H8889-009-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8889-009-0/"
+    },
+    {
+      "plan_name": "Medica Advantage Value (PPO)",
+      "plan_id": "H8889-010-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8889-010-0/"
+    },
+    {
+      "plan_name": "Wellcare Assist Open (PPO)",
+      "plan_id": "H1395-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1395-003-0/"
+    },
+    {
+      "plan_name": "Wellcare Giveback (HMO-POS)",
+      "plan_id": "H1215-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1215-003-0/"
+    },
+    {
+      "plan_name": "Wellcare Patriot Giveback Open (PPO)",
+      "plan_id": "H1395-004-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1395-004-0/"
+    },
+    {
+      "plan_name": "Wellcare Simple Open (PPO)",
+      "plan_id": "H1395-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1395-002-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/nebraska/harlan/"
+}

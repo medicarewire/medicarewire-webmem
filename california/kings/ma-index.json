@@ -1,0 +1,92 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Kings County, California",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Kings County, California. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:california-kings",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage from UHC CA-0005 (HMO-POS)",
+      "plan_id": "H0543-035-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0543-035-0/"
+    },
+    {
+      "plan_name": "Anthem Medicare Advantage (HMO-POS)",
+      "plan_id": "H0544-056-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0544-056-0/"
+    },
+    {
+      "plan_name": "Anthem Prime (HMO-POS)",
+      "plan_id": "H4161-006-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4161-006-0/"
+    },
+    {
+      "plan_name": "Central Health Classic Care Plan II (HMO)",
+      "plan_id": "H5649-028-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5649-028-0/"
+    },
+    {
+      "plan_name": "Central Health Valor Care Plan (HMO)",
+      "plan_id": "H5649-030-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5649-030-0/"
+    },
+    {
+      "plan_name": "Humana Gold Plus H5619-015 (HMO)",
+      "plan_id": "H5619-015-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5619-015-0/"
+    },
+    {
+      "plan_name": "Humana Gold Plus H5619-148 (HMO)",
+      "plan_id": "H5619-148-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5619-148-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (HMO)",
+      "plan_id": "H5619-121-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5619-121-0/"
+    },
+    {
+      "plan_name": "Imperial Courage Plan (HMO)",
+      "plan_id": "H5496-016-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5496-016-0/"
+    },
+    {
+      "plan_name": "Imperial Dynamic Plan (HMO)",
+      "plan_id": "H5496-012-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5496-012-0/"
+    },
+    {
+      "plan_name": "Imperial Giveback (HMO)",
+      "plan_id": "H5496-014-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5496-014-0/"
+    },
+    {
+      "plan_name": "Imperial Traditional (HMO)",
+      "plan_id": "H5496-007-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5496-007-0/"
+    },
+    {
+      "plan_name": "Kaiser Permanente Senior Advantage Basic Fresno (HMO)",
+      "plan_id": "H0524-046-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0524-046-0/"
+    },
+    {
+      "plan_name": "Kaiser Permanente Senior Advantage Enhanced Fresno (HMO)",
+      "plan_id": "H0524-038-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0524-038-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/california/kings/"
+}

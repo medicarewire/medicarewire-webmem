@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Winston County, Mississippi",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Winston County, Mississippi. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:mississippi-winston",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage from UHC MS-0001 (HMO-POS)",
+      "plan_id": "H5253-141-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5253-141-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC MS-0002 (PPO)",
+      "plan_id": "H8768-030-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8768-030-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC MS-0003 (PPO)",
+      "plan_id": "H8768-034-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8768-034-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Giveback from UHC MS-4 (PPO)",
+      "plan_id": "H8768-040-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8768-040-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Patriot No Rx MS-MA01 (PPO)",
+      "plan_id": "H8768-031-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8768-031-0/"
+    },
+    {
+      "plan_name": "Healthy Mississippi (HMO)",
+      "plan_id": "H8879-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8879-001-0/"
+    },
+    {
+      "plan_name": "Humana Full Access R0110-003 (Regional PPO)",
+      "plan_id": "R0110-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R0110-003-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-200-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-200-0/"
+    },
+    {
+      "plan_name": "Humana Value Plus H5216-160 (PPO)",
+      "plan_id": "H5216-160-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-160-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-136 (PPO)",
+      "plan_id": "H5216-136-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-136-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-300 (PPO)",
+      "plan_id": "H5216-300-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-300-0/"
+    },
+    {
+      "plan_name": "HumanaChoice R0110-001 (Regional PPO)",
+      "plan_id": "R0110-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R0110-001-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/mississippi/winston/"
+}

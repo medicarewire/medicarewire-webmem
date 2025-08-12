@@ -1,0 +1,327 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Elk County, Pennsylvania",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Elk County, Pennsylvania. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:pennsylvania-elk",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage from UHC PA-0002 (HMO-POS)",
+      "plan_id": "H5253-146-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5253-146-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC PA-0003 (HMO-POS)",
+      "plan_id": "H5253-147-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5253-147-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC PA-0011 (PPO)",
+      "plan_id": "H2406-072-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2406-072-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC PA-0014 (PPO)",
+      "plan_id": "H2001-105-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2001-105-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Giveback from UHC PA-12 (PPO)",
+      "plan_id": "H2406-101-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2406-101-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Patriot No Rx PA-MA01 (HMO-POS)",
+      "plan_id": "H5253-152-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5253-152-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Advantra Credit Value (PPO)",
+      "plan_id": "H5522-017-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5522-017-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Advantra Eagle (HMO-POS)",
+      "plan_id": "H3959-041-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3959-041-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Advantra Gold (HMO-POS)",
+      "plan_id": "H3959-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3959-002-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Advantra Silver (HMO-POS)",
+      "plan_id": "H3959-011-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3959-011-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Gold (PPO)",
+      "plan_id": "H5521-122-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-122-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Value (PPO)",
+      "plan_id": "H5521-261-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-261-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Value Plus (PPO)",
+      "plan_id": "H5522-005-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5522-005-0/"
+    },
+    {
+      "plan_name": "Community Blue Medicare HMO Signature (HMO)",
+      "plan_id": "H3957-047-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3957-047-2/"
+    },
+    {
+      "plan_name": "Complete Blue PPO Choice (PPO)",
+      "plan_id": "H3916-048-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3916-048-2/"
+    },
+    {
+      "plan_name": "Complete Blue PPO Choice Deluxe (PPO)",
+      "plan_id": "H3916-047-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3916-047-2/"
+    },
+    {
+      "plan_name": "Complete Blue PPO Distinct (PPO)",
+      "plan_id": "H3916-035-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3916-035-2/"
+    },
+    {
+      "plan_name": "Complete Blue PPO Merit (PPO)",
+      "plan_id": "H3916-049-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3916-049-2/"
+    },
+    {
+      "plan_name": "Complete Blue PPO Premier (PPO)",
+      "plan_id": "H3916-044-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3916-044-2/"
+    },
+    {
+      "plan_name": "Complete Blue PPO Signature (PPO)",
+      "plan_id": "H3916-041-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3916-041-2/"
+    },
+    {
+      "plan_name": "Devoted CHOICE GIVEBACK Pennsylvania (PPO)",
+      "plan_id": "H6018-011-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6018-011-0/"
+    },
+    {
+      "plan_name": "Devoted CHOICE Pennsylvania (PPO)",
+      "plan_id": "H6018-010-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6018-010-0/"
+    },
+    {
+      "plan_name": "Freedom Blue PPO Classic (PPO)",
+      "plan_id": "H3916-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3916-002-0/"
+    },
+    {
+      "plan_name": "Freedom Blue PPO Select (PPO)",
+      "plan_id": "H3916-024-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3916-024-0/"
+    },
+    {
+      "plan_name": "Freedom Blue PPO Valor (PPO)",
+      "plan_id": "H3916-042-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3916-042-2/"
+    },
+    {
+      "plan_name": "Freedom Blue PPO ValueRx (PPO)",
+      "plan_id": "H3916-033-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3916-033-0/"
+    },
+    {
+      "plan_name": "Geisinger Gold Heritage (HMO)",
+      "plan_id": "H3954-162-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3954-162-0/"
+    },
+    {
+      "plan_name": "Geisinger Gold Value Rx (HMO)",
+      "plan_id": "H3954-163-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3954-163-0/"
+    },
+    {
+      "plan_name": "Humana Gold Choice H8145-163 (PFFS)",
+      "plan_id": "H8145-163-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8145-163-0/"
+    },
+    {
+      "plan_name": "Humana Gold Plus H6622-054 (HMO)",
+      "plan_id": "H6622-054-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6622-054-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-221-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-221-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback with Rx (PPO)",
+      "plan_id": "H5525-059-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5525-059-0/"
+    },
+    {
+      "plan_name": "HumanaChoice Giveback H5216-116 (PPO)",
+      "plan_id": "H5216-116-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-116-0/"
+    },
+    {
+      "plan_name": "HumanaChoice Giveback H5525-058 (PPO)",
+      "plan_id": "H5525-058-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5525-058-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-120 (PPO)",
+      "plan_id": "H5216-120-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-120-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5525-017 (PPO)",
+      "plan_id": "H5525-017-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5525-017-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5525-051 (PPO)",
+      "plan_id": "H5525-051-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5525-051-1/"
+    },
+    {
+      "plan_name": "HumanaChoice R0110-007 (Regional PPO)",
+      "plan_id": "R0110-007-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R0110-007-0/"
+    },
+    {
+      "plan_name": "HumanaChoice R0110-008 (Regional PPO)",
+      "plan_id": "R0110-008-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R0110-008-0/"
+    },
+    {
+      "plan_name": "Security Blue HMO-POS Basic (HMO-POS)",
+      "plan_id": "H3957-043-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3957-043-2/"
+    },
+    {
+      "plan_name": "Security Blue HMO-POS Deluxe (HMO-POS)",
+      "plan_id": "H3957-046-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3957-046-2/"
+    },
+    {
+      "plan_name": "Security Blue HMO-POS Standard (HMO-POS)",
+      "plan_id": "H3957-045-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3957-045-2/"
+    },
+    {
+      "plan_name": "Security Blue HMO-POS ValueRx (HMO-POS)",
+      "plan_id": "H3957-044-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3957-044-1/"
+    },
+    {
+      "plan_name": "UPMC for Life HMO Deductible Rx (HMO)",
+      "plan_id": "H3907-037-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3907-037-0/"
+    },
+    {
+      "plan_name": "UPMC for Life HMO No Rx (HMO)",
+      "plan_id": "H3907-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3907-002-0/"
+    },
+    {
+      "plan_name": "UPMC for Life HMO Premier Rx (HMO)",
+      "plan_id": "H3907-059-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3907-059-2/"
+    },
+    {
+      "plan_name": "UPMC for Life HMO Rx (HMO)",
+      "plan_id": "H3907-058-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3907-058-1/"
+    },
+    {
+      "plan_name": "UPMC for Life HMO Rx Choice (HMO)",
+      "plan_id": "H3907-057-3",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3907-057-3/"
+    },
+    {
+      "plan_name": "UPMC for Life HMO Rx Enhanced (HMO)",
+      "plan_id": "H3907-006-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3907-006-0/"
+    },
+    {
+      "plan_name": "UPMC for Life PPO Essential Care Rx (PPO)",
+      "plan_id": "H5533-017-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5533-017-1/"
+    },
+    {
+      "plan_name": "UPMC for Life PPO High Deductible Rx (PPO)",
+      "plan_id": "H5533-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5533-003-0/"
+    },
+    {
+      "plan_name": "UPMC for Life PPO Premier Rx (PPO)",
+      "plan_id": "H5533-013-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5533-013-0/"
+    },
+    {
+      "plan_name": "UPMC for Life PPO Rx Choice (PPO)",
+      "plan_id": "H5533-015-3",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5533-015-3/"
+    },
+    {
+      "plan_name": "UPMC for Life PPO Rx Enhanced (PPO)",
+      "plan_id": "H5533-005-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5533-005-0/"
+    },
+    {
+      "plan_name": "UPMC for Life PPO Salute (PPO)",
+      "plan_id": "H5533-016-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5533-016-1/"
+    },
+    {
+      "plan_name": "Wellcare Assist (HMO)",
+      "plan_id": "H2915-011-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2915-011-0/"
+    },
+    {
+      "plan_name": "Wellcare Giveback Open (PPO)",
+      "plan_id": "H2128-004-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2128-004-0/"
+    },
+    {
+      "plan_name": "Wellcare Patriot Giveback (HMO)",
+      "plan_id": "H2915-013-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2915-013-0/"
+    },
+    {
+      "plan_name": "Wellcare Simple (HMO)",
+      "plan_id": "H2915-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2915-003-0/"
+    },
+    {
+      "plan_name": "Wellcare Simple (HMO)",
+      "plan_id": "H2915-016-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2915-016-0/"
+    },
+    {
+      "plan_name": "Wellcare Simple Open (PPO)",
+      "plan_id": "H2128-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2128-002-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/pennsylvania/elk/"
+}

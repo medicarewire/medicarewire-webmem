@@ -1,0 +1,257 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Pueblo County, Colorado",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Pueblo County, Colorado. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:colorado-pueblo",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage Essentials from UHC CO-4 (HMO-POS)",
+      "plan_id": "H0609-036-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0609-036-2/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Extras from UHC CO-20 (HMO-POS)",
+      "plan_id": "H0609-073-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0609-073-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC CO-0003 (HMO-POS)",
+      "plan_id": "H0609-034-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0609-034-2/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC CO-0006 (PPO)",
+      "plan_id": "H2001-088-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2001-088-2/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC CO-0014 (PPO)",
+      "plan_id": "H2406-105-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2406-105-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC CO-0018 (PPO)",
+      "plan_id": "H2406-111-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2406-111-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Giveback from UHC CO-12 (PPO)",
+      "plan_id": "H2406-103-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2406-103-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Patriot No Rx CO-MA02 (HMO-POS)",
+      "plan_id": "H0609-041-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0609-041-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Patriot No Rx CO-MA03 (PPO)",
+      "plan_id": "H2406-107-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2406-107-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Eagle (HMO-POS)",
+      "plan_id": "H4711-010-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4711-010-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Eagle 1 (PPO)",
+      "plan_id": "H5521-378-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-378-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Premier 2 (HMO-POS)",
+      "plan_id": "H3931-154-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3931-154-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Premier 3 (HMO-POS)",
+      "plan_id": "H4711-008-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4711-008-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Premier Plus 2 (PPO)",
+      "plan_id": "H5521-207-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-207-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Premium (PPO)",
+      "plan_id": "H5521-648-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-648-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Premium Plus (HMO-POS)",
+      "plan_id": "H3931-185-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3931-185-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Value Plus (PPO)",
+      "plan_id": "H5521-443-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-443-0/"
+    },
+    {
+      "plan_name": "Anthem Medicare Advantage (HMO)",
+      "plan_id": "H4346-012-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4346-012-0/"
+    },
+    {
+      "plan_name": "Cigna Preferred Medicare (HMO)",
+      "plan_id": "H0672-004-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0672-004-0/"
+    },
+    {
+      "plan_name": "Cigna Premier Medicare (HMO-POS)",
+      "plan_id": "H0672-021-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0672-021-0/"
+    },
+    {
+      "plan_name": "Cigna True Choice Courage Medicare (PPO)",
+      "plan_id": "H7849-126-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7849-126-0/"
+    },
+    {
+      "plan_name": "Cigna True Choice Medicare (PPO)",
+      "plan_id": "H7849-027-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7849-027-0/"
+    },
+    {
+      "plan_name": "Clear Spring Health Essential (HMO)",
+      "plan_id": "H6379-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6379-001-0/"
+    },
+    {
+      "plan_name": "Devoted CHOICE Colorado (PPO)",
+      "plan_id": "H4808-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4808-001-0/"
+    },
+    {
+      "plan_name": "Devoted CHOICE GIVEBACK Colorado (PPO)",
+      "plan_id": "H4808-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4808-003-0/"
+    },
+    {
+      "plan_name": "Devoted CORE Colorado (HMO)",
+      "plan_id": "H7147-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7147-001-0/"
+    },
+    {
+      "plan_name": "Devoted LIBERTY CHOICE Colorado (PPO)",
+      "plan_id": "H4808-004-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4808-004-0/"
+    },
+    {
+      "plan_name": "Humana Full Access H5216-333 (PPO)",
+      "plan_id": "H5216-333-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-333-0/"
+    },
+    {
+      "plan_name": "Humana Gold Choice H8145-164 (PFFS)",
+      "plan_id": "H8145-164-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8145-164-1/"
+    },
+    {
+      "plan_name": "Humana Gold Plus H0028-025 (HMO)",
+      "plan_id": "H0028-025-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0028-025-2/"
+    },
+    {
+      "plan_name": "Humana Gold Plus H0028-047 (HMO)",
+      "plan_id": "H0028-047-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0028-047-0/"
+    },
+    {
+      "plan_name": "Humana Gold Plus H0028-075 (HMO)",
+      "plan_id": "H0028-075-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0028-075-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-436-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-436-2/"
+    },
+    {
+      "plan_name": "Humana Value Plus H5216-195 (PPO)",
+      "plan_id": "H5216-195-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-195-0/"
+    },
+    {
+      "plan_name": "HumanaChoice Giveback H5216-435 (PPO)",
+      "plan_id": "H5216-435-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-435-2/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-078 (PPO)",
+      "plan_id": "H5216-078-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-078-2/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-223 (PPO)",
+      "plan_id": "H5216-223-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-223-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-437 (PPO)",
+      "plan_id": "H5216-437-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-437-1/"
+    },
+    {
+      "plan_name": "Kaiser Permanente Senior Advantage Choice South (PPO)",
+      "plan_id": "H3138-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3138-002-0/"
+    },
+    {
+      "plan_name": "Kaiser Permanente Senior Advantage Core South (HMO)",
+      "plan_id": "H0630-017-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0630-017-0/"
+    },
+    {
+      "plan_name": "Kaiser Permanente Senior Advantage Enhanced (HMO-POS)",
+      "plan_id": "H0630-023-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0630-023-0/"
+    },
+    {
+      "plan_name": "Select Health Medicare + Kroger (HMO)",
+      "plan_id": "H1994-030-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1994-030-0/"
+    },
+    {
+      "plan_name": "Select Health Medicare Active (HMO)",
+      "plan_id": "H1994-035-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1994-035-0/"
+    },
+    {
+      "plan_name": "Select Health Medicare Choice (PPO)",
+      "plan_id": "H2246-032-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2246-032-0/"
+    },
+    {
+      "plan_name": "Select Health Medicare Essential (HMO)",
+      "plan_id": "H1994-027-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1994-027-0/"
+    },
+    {
+      "plan_name": "Select Health Medicare Flex (HMO)",
+      "plan_id": "H1994-031-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1994-031-0/"
+    },
+    {
+      "plan_name": "Select Health Medicare NoRx (HMO)",
+      "plan_id": "H1994-033-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1994-033-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/colorado/pueblo/"
+}

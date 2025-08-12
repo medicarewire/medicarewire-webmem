@@ -1,0 +1,152 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Fairfield County, Connecticut",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Fairfield County, Connecticut. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:connecticut-fairfield",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage from UHC CT-0004 (PPO)",
+      "plan_id": "H8768-042-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8768-042-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC CT-0005 (PPO)",
+      "plan_id": "H8768-050-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8768-050-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Eagle (PPO)",
+      "plan_id": "H5521-296-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-296-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Elite (HMO-POS)",
+      "plan_id": "H5793-010-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5793-010-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Explorer Premier (PPO)",
+      "plan_id": "H5521-013-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-013-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Value (HMO-POS)",
+      "plan_id": "H5793-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5793-001-0/"
+    },
+    {
+      "plan_name": "Anthem Extra Help (HMO-POS)",
+      "plan_id": "H5854-011-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5854-011-0/"
+    },
+    {
+      "plan_name": "Anthem Medicare Advantage (HMO)",
+      "plan_id": "H5854-009-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5854-009-0/"
+    },
+    {
+      "plan_name": "Anthem Medicare Advantage (PPO)",
+      "plan_id": "H2836-005-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2836-005-0/"
+    },
+    {
+      "plan_name": "Anthem Select (HMO-POS)",
+      "plan_id": "H5854-010-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5854-010-0/"
+    },
+    {
+      "plan_name": "Anthem Veteran (HMO-POS)",
+      "plan_id": "H5854-018-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5854-018-0/"
+    },
+    {
+      "plan_name": "Cigna True Choice Medicare (PPO)",
+      "plan_id": "H7849-052-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7849-052-0/"
+    },
+    {
+      "plan_name": "ConnectiCare Choice Plan 1 (HMO-POS)",
+      "plan_id": "H3528-016-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3528-016-0/"
+    },
+    {
+      "plan_name": "ConnectiCare Choice Plan 2 (HMO-POS)",
+      "plan_id": "H3528-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3528-003-0/"
+    },
+    {
+      "plan_name": "ConnectiCare Choice Plan 3 (HMO-POS)",
+      "plan_id": "H3528-014-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3528-014-0/"
+    },
+    {
+      "plan_name": "ConnectiCare Flex Plan 2 (HMO-POS)",
+      "plan_id": "H3528-015-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3528-015-0/"
+    },
+    {
+      "plan_name": "ConnectiCare Flex Plan 3 (HMO-POS)",
+      "plan_id": "H3528-011-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3528-011-2/"
+    },
+    {
+      "plan_name": "ConnectiCare Passage Plan 1 (HMO-POS)",
+      "plan_id": "H3528-010-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3528-010-0/"
+    },
+    {
+      "plan_name": "UHC Medicare Advantage CT-0001 (HMO-POS)",
+      "plan_id": "H0755-030-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0755-030-0/"
+    },
+    {
+      "plan_name": "UHC Medicare Advantage CT-0002 (HMO-POS)",
+      "plan_id": "H0755-031-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0755-031-0/"
+    },
+    {
+      "plan_name": "UHC Medicare Advantage CT-0003 (HMO-POS)",
+      "plan_id": "H0755-033-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0755-033-0/"
+    },
+    {
+      "plan_name": "UHC Medicare Advantage Patriot No Rx CT-MA01 (HMO-POS)",
+      "plan_id": "H0755-032-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0755-032-0/"
+    },
+    {
+      "plan_name": "Wellcare Giveback (HMO-POS)",
+      "plan_id": "H0712-032-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0712-032-0/"
+    },
+    {
+      "plan_name": "Wellcare Giveback Open (PPO)",
+      "plan_id": "H1914-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1914-002-0/"
+    },
+    {
+      "plan_name": "Wellcare Simple (HMO-POS)",
+      "plan_id": "H0712-019-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0712-019-0/"
+    },
+    {
+      "plan_name": "Wellcare Simple Open (PPO)",
+      "plan_id": "H1914-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1914-001-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/connecticut/fairfield/"
+}

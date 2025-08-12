@@ -1,0 +1,177 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Otsego County, New York",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Otsego County, New York. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:new-york-otsego",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage from UHC NY-0024 (HMO-POS)",
+      "plan_id": "H3379-050-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3379-050-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC NY-0026 (PPO)",
+      "plan_id": "H3418-010-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3418-010-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Eagle (PPO)",
+      "plan_id": "H5521-323-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-323-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Platinum (PPO)",
+      "plan_id": "H5521-459-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-459-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Premier (PPO)",
+      "plan_id": "H5521-520-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-520-0/"
+    },
+    {
+      "plan_name": "CDPHP $0 Medicare Rx (HMO)",
+      "plan_id": "H3388-014-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3388-014-0/"
+    },
+    {
+      "plan_name": "CDPHP Choice Rx (HMO)",
+      "plan_id": "H3388-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3388-002-0/"
+    },
+    {
+      "plan_name": "CDPHP Core (HMO)",
+      "plan_id": "H3388-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3388-001-0/"
+    },
+    {
+      "plan_name": "CDPHP Focus (PPO)",
+      "plan_id": "H5042-012-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5042-012-0/"
+    },
+    {
+      "plan_name": "CDPHP Value Rx (HMO)",
+      "plan_id": "H3388-004-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3388-004-0/"
+    },
+    {
+      "plan_name": "CDPHP Vital Rx (PPO)",
+      "plan_id": "H5042-009-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5042-009-0/"
+    },
+    {
+      "plan_name": "Complete Rx (PPO)",
+      "plan_id": "H5042-014-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5042-014-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5970-016-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5970-016-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5970-029 (PPO)",
+      "plan_id": "H5970-029-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5970-029-0/"
+    },
+    {
+      "plan_name": "Medicare BluePlus (PPO)",
+      "plan_id": "H3335-018-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3335-018-0/"
+    },
+    {
+      "plan_name": "Medicare BlueSalute (PPO)",
+      "plan_id": "H3335-044-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3335-044-0/"
+    },
+    {
+      "plan_name": "MVP Medicare Patriot Plan with Part D (PPO)",
+      "plan_id": "H9615-018-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9615-018-0/"
+    },
+    {
+      "plan_name": "MVP Medicare Preferred Gold without Part D (HMO-POS)",
+      "plan_id": "H3305-020-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3305-020-0/"
+    },
+    {
+      "plan_name": "MVP Medicare Secure Plus with Part D (HMO-POS)",
+      "plan_id": "H3305-022-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3305-022-0/"
+    },
+    {
+      "plan_name": "MVP Medicare WellSelect Plus with Part D (PPO)",
+      "plan_id": "H9615-007-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9615-007-0/"
+    },
+    {
+      "plan_name": "MVP Medicare WellSelect with Part D (PPO)",
+      "plan_id": "H9615-008-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9615-008-0/"
+    },
+    {
+      "plan_name": "UHC Medicare Advantage NY-0021 (Regional PPO)",
+      "plan_id": "R5342-005-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R5342-005-0/"
+    },
+    {
+      "plan_name": "UHC Medicare Advantage Patriot No Rx NY-MA02 (Regional PPO)",
+      "plan_id": "R5342-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R5342-002-0/"
+    },
+    {
+      "plan_name": "Wellcare Advantage Premium Enhanced (PFFS)",
+      "plan_id": "H2816-037-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2816-037-0/"
+    },
+    {
+      "plan_name": "Wellcare Advantage Simple (PFFS)",
+      "plan_id": "H2816-038-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2816-038-0/"
+    },
+    {
+      "plan_name": "Wellcare Assist Open (PPO)",
+      "plan_id": "H2775-113-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2775-113-0/"
+    },
+    {
+      "plan_name": "Wellcare Fidelis Assist (HMO-POS)",
+      "plan_id": "H5599-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5599-002-0/"
+    },
+    {
+      "plan_name": "Wellcare Fidelis Simple (HMO-POS)",
+      "plan_id": "H5599-004-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5599-004-0/"
+    },
+    {
+      "plan_name": "Wellcare Giveback Open (PPO)",
+      "plan_id": "H2775-111-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2775-111-0/"
+    },
+    {
+      "plan_name": "Wellcare Premium Ultra Open (PPO)",
+      "plan_id": "H2775-105-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2775-105-0/"
+    },
+    {
+      "plan_name": "Wellcare Simple Open (PPO)",
+      "plan_id": "H2775-106-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2775-106-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/new-york/otsego/"
+}

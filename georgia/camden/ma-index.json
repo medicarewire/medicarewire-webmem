@@ -1,0 +1,217 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Camden County, Georgia",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Camden County, Georgia. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:georgia-camden",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage Extras from UHC GA-8 (PPO)",
+      "plan_id": "H1889-027-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1889-027-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC GA-0005 (HMO-POS)",
+      "plan_id": "H5322-041-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5322-041-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC GA-0006 (HMO-POS)",
+      "plan_id": "H5322-042-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5322-042-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Patriot No Rx GA-MA01 (PPO)",
+      "plan_id": "H1889-022-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1889-022-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Advantra Preferred (PPO)",
+      "plan_id": "H1608-028-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1608-028-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Eagle (PPO)",
+      "plan_id": "H3288-034-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3288-034-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Eagle Plus (PPO)",
+      "plan_id": "H2293-009-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2293-009-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Freedom (PPO)",
+      "plan_id": "H3288-031-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3288-031-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Preferred Premium (PPO)",
+      "plan_id": "H3288-042-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3288-042-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Signature (PPO)",
+      "plan_id": "H2293-029-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2293-029-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Value Plus (PPO)",
+      "plan_id": "H2293-033-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2293-033-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Value Plus Signature (PPO)",
+      "plan_id": "H2293-023-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2293-023-0/"
+    },
+    {
+      "plan_name": "Anthem Grocery (PPO)",
+      "plan_id": "H4036-033-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4036-033-0/"
+    },
+    {
+      "plan_name": "Anthem Medicare Advantage 3 (PPO)",
+      "plan_id": "H4036-042-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4036-042-0/"
+    },
+    {
+      "plan_name": "Anthem Premium Savings (PPO)",
+      "plan_id": "H4036-041-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4036-041-0/"
+    },
+    {
+      "plan_name": "Anthem Veteran (PPO)",
+      "plan_id": "H4036-040-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4036-040-0/"
+    },
+    {
+      "plan_name": "Clover Health LiveHealthy (PPO)",
+      "plan_id": "H5141-026-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5141-026-0/"
+    },
+    {
+      "plan_name": "Clover Health LiveHealthy Value (PPO)",
+      "plan_id": "H5141-045-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5141-045-0/"
+    },
+    {
+      "plan_name": "Clover Health Valor (PPO)",
+      "plan_id": "H5141-056-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5141-056-0/"
+    },
+    {
+      "plan_name": "Humana Full Access R0110-020 (Regional PPO)",
+      "plan_id": "R0110-020-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R0110-020-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-217-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-217-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-286-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-286-0/"
+    },
+    {
+      "plan_name": "HumanaChoice Giveback H5216-154 (PPO)",
+      "plan_id": "H5216-154-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-154-0/"
+    },
+    {
+      "plan_name": "HumanaChoice Giveback H5216-345 (PPO)",
+      "plan_id": "H5216-345-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-345-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-142 (PPO)",
+      "plan_id": "H5216-142-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-142-2/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-157 (PPO)",
+      "plan_id": "H5216-157-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-157-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-284 (PPO)",
+      "plan_id": "H5216-284-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-284-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-347 (PPO)",
+      "plan_id": "H5216-347-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-347-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-421 (PPO)",
+      "plan_id": "H5216-421-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-421-0/"
+    },
+    {
+      "plan_name": "HumanaChoice R0110-019 (Regional PPO)",
+      "plan_id": "R0110-019-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R0110-019-0/"
+    },
+    {
+      "plan_name": "UHC Medicare Advantage Essentials GA-2 (PPO)",
+      "plan_id": "H1889-013-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1889-013-0/"
+    },
+    {
+      "plan_name": "UHC Medicare Advantage GS-0001 (Regional PPO)",
+      "plan_id": "R2604-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R2604-001-0/"
+    },
+    {
+      "plan_name": "UHC Medicare Advantage Patriot No Rx GS-MA01 (Regional PPO)",
+      "plan_id": "R2604-005-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R2604-005-0/"
+    },
+    {
+      "plan_name": "Wellcare Assist (HMO-POS)",
+      "plan_id": "H1112-043-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1112-043-0/"
+    },
+    {
+      "plan_name": "Wellcare Giveback (HMO-POS)",
+      "plan_id": "H1112-042-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1112-042-0/"
+    },
+    {
+      "plan_name": "Wellcare Mutual of Omaha Simple Open (PPO)",
+      "plan_id": "H0111-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0111-001-0/"
+    },
+    {
+      "plan_name": "Wellcare Patriot Giveback Open (PPO)",
+      "plan_id": "H0111-007-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0111-007-0/"
+    },
+    {
+      "plan_name": "Wellcare Patriot Simple (HMO-POS)",
+      "plan_id": "H1112-034-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1112-034-0/"
+    },
+    {
+      "plan_name": "Wellcare Simple (HMO-POS)",
+      "plan_id": "H1112-039-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1112-039-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/georgia/camden/"
+}

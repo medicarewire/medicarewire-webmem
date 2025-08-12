@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Douglas County, Oregon",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Douglas County, Oregon. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:oregon-douglas",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "ATRIO Choice Rx (PPO)",
+      "plan_id": "H6743-007-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6743-007-0/"
+    },
+    {
+      "plan_name": "ATRIO Freedom (PPO)",
+      "plan_id": "H6743-029-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6743-029-0/"
+    },
+    {
+      "plan_name": "ATRIO Prime Rx (PPO)",
+      "plan_id": "H6743-028-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6743-028-0/"
+    },
+    {
+      "plan_name": "Regence MedAdvantage + Rx Enhanced (PPO)",
+      "plan_id": "H3817-009-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3817-009-2/"
+    },
+    {
+      "plan_name": "Regence MedAdvantage + Rx Primary (PPO)",
+      "plan_id": "H3817-011-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3817-011-2/"
+    },
+    {
+      "plan_name": "Regence Valiance (PPO)",
+      "plan_id": "H3817-010-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3817-010-0/"
+    },
+    {
+      "plan_name": "Wellcare Giveback Open (PPO)",
+      "plan_id": "H5439-015-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5439-015-0/"
+    },
+    {
+      "plan_name": "Wellcare Low Premium Open (PPO)",
+      "plan_id": "H5439-019-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5439-019-0/"
+    },
+    {
+      "plan_name": "Wellcare Patriot Giveback Open (PPO)",
+      "plan_id": "H5439-010-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5439-010-0/"
+    },
+    {
+      "plan_name": "Wellcare Premium Ultra Open (PPO)",
+      "plan_id": "H5439-011-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5439-011-0/"
+    },
+    {
+      "plan_name": "Wellcare Simple Open (PPO)",
+      "plan_id": "H5439-017-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5439-017-0/"
+    },
+    {
+      "plan_name": "Wellcare Simple Value (HMO-POS)",
+      "plan_id": "H6815-038-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6815-038-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/oregon/douglas/"
+}

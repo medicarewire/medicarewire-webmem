@@ -1,0 +1,107 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Dougherty County, Georgia",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Dougherty County, Georgia. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:georgia-dougherty",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "Aetna Medicare Eagle (PPO)",
+      "plan_id": "H3288-034-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3288-034-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Eagle Plus (PPO)",
+      "plan_id": "H2293-009-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2293-009-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Freedom Plus (PPO)",
+      "plan_id": "H2293-031-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2293-031-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Value Plus (PPO)",
+      "plan_id": "H2293-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2293-001-0/"
+    },
+    {
+      "plan_name": "Clover Health LiveHealthy (PPO)",
+      "plan_id": "H5141-026-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5141-026-0/"
+    },
+    {
+      "plan_name": "Clover Health LiveHealthy Value (PPO)",
+      "plan_id": "H5141-045-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5141-045-0/"
+    },
+    {
+      "plan_name": "Clover Health Valor (PPO)",
+      "plan_id": "H5141-056-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5141-056-0/"
+    },
+    {
+      "plan_name": "Humana Full Access R0110-020 (Regional PPO)",
+      "plan_id": "R0110-020-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R0110-020-0/"
+    },
+    {
+      "plan_name": "Humana Gold Plus H4141-017 (HMO)",
+      "plan_id": "H4141-017-5",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4141-017-5/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-217-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-217-0/"
+    },
+    {
+      "plan_name": "HumanaChoice Giveback H5216-154 (PPO)",
+      "plan_id": "H5216-154-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-154-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-157 (PPO)",
+      "plan_id": "H5216-157-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-157-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-203 (PPO)",
+      "plan_id": "H5216-203-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-203-2/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-421 (PPO)",
+      "plan_id": "H5216-421-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-421-0/"
+    },
+    {
+      "plan_name": "HumanaChoice R0110-019 (Regional PPO)",
+      "plan_id": "R0110-019-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R0110-019-0/"
+    },
+    {
+      "plan_name": "UHC Medicare Advantage GS-0001 (Regional PPO)",
+      "plan_id": "R2604-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R2604-001-0/"
+    },
+    {
+      "plan_name": "UHC Medicare Advantage Patriot No Rx GS-MA01 (Regional PPO)",
+      "plan_id": "R2604-005-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R2604-005-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/georgia/dougherty/"
+}

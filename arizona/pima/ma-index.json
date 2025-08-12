@@ -1,0 +1,297 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Pima County, Arizona",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Pima County, Arizona. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:arizona-pima",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage CareFlex from UHC AZ-17 (HMO-POS)",
+      "plan_id": "H5253-178-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5253-178-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Essentials from UHC AZ-1 (HMO-POS)",
+      "plan_id": "H0609-025-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0609-025-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Extras from UHC AZ-4 (HMO-POS)",
+      "plan_id": "H0609-045-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0609-045-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC AZ-0007 (PPO)",
+      "plan_id": "H2406-062-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2406-062-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC AZ-0011 (PPO)",
+      "plan_id": "H2406-078-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2406-078-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC AZ-0013 (HMO-POS)",
+      "plan_id": "H5253-035-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5253-035-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Patriot No Rx AZ-MA01 (PPO)",
+      "plan_id": "H2406-077-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2406-077-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Eagle (PPO)",
+      "plan_id": "H5521-329-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-329-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Elite (PPO)",
+      "plan_id": "H5521-363-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-363-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Freedom (PPO)",
+      "plan_id": "H5521-554-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-554-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Platinum (HMO-POS)",
+      "plan_id": "H3931-129-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3931-129-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Premier (HMO-POS)",
+      "plan_id": "H4835-004-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4835-004-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Sunrise (HMO-POS)",
+      "plan_id": "H3931-146-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3931-146-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Value Plus (HMO-POS)",
+      "plan_id": "H3931-177-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3931-177-0/"
+    },
+    {
+      "plan_name": "Alignment Health smartHMO (HMO)",
+      "plan_id": "H3443-005-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3443-005-0/"
+    },
+    {
+      "plan_name": "Alignment Health the ONE + Walgreens (HMO)",
+      "plan_id": "H3443-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3443-002-0/"
+    },
+    {
+      "plan_name": "Banner Medicare Advantage Prime (HMO)",
+      "plan_id": "H5843-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5843-002-0/"
+    },
+    {
+      "plan_name": "Blue Best Life Classic (HMO)",
+      "plan_id": "H0302-008-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0302-008-0/"
+    },
+    {
+      "plan_name": "Cigna Alliance Medicare (HMO)",
+      "plan_id": "H0354-028-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0354-028-0/"
+    },
+    {
+      "plan_name": "Cigna Preferred Full Savings Medicare (HMO)",
+      "plan_id": "H0354-030-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0354-030-0/"
+    },
+    {
+      "plan_name": "Cigna Preferred Medicare (HMO)",
+      "plan_id": "H0354-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0354-001-0/"
+    },
+    {
+      "plan_name": "Cigna Preferred Savings Medicare (HMO)",
+      "plan_id": "H0354-029-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0354-029-0/"
+    },
+    {
+      "plan_name": "Cigna True Choice Medicare (PPO)",
+      "plan_id": "H7849-065-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7849-065-0/"
+    },
+    {
+      "plan_name": "Cigna True Choice Savings Medicare (PPO)",
+      "plan_id": "H7849-066-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7849-066-0/"
+    },
+    {
+      "plan_name": "Devoted CHOICE Arizona (PPO)",
+      "plan_id": "H6586-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6586-003-0/"
+    },
+    {
+      "plan_name": "Devoted CORE Arizona (HMO)",
+      "plan_id": "H8173-016-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8173-016-0/"
+    },
+    {
+      "plan_name": "Devoted GIVEBACK Arizona (HMO)",
+      "plan_id": "H8173-013-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8173-013-0/"
+    },
+    {
+      "plan_name": "Devoted LIBERTY CHOICE Arizona (PPO)",
+      "plan_id": "H6586-005-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6586-005-0/"
+    },
+    {
+      "plan_name": "eternalHealth Grand Give Back (HMO)",
+      "plan_id": "H3551-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3551-002-0/"
+    },
+    {
+      "plan_name": "eternalHealth Horizon (HMO)",
+      "plan_id": "H3551-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3551-001-0/"
+    },
+    {
+      "plan_name": "eternalHealth Valor Give Back (HMO-POS)",
+      "plan_id": "H3551-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3551-003-0/"
+    },
+    {
+      "plan_name": "Gold Advantage (HMO-POS)",
+      "plan_id": "H4869-005-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4869-005-0/"
+    },
+    {
+      "plan_name": "Gold Loyalty (HMO-POS)",
+      "plan_id": "H4869-009-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4869-009-0/"
+    },
+    {
+      "plan_name": "Humana Gold Plus H0028-021 (HMO)",
+      "plan_id": "H0028-021-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0028-021-0/"
+    },
+    {
+      "plan_name": "Humana Gold Plus H0028-074 (HMO)",
+      "plan_id": "H0028-074-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0028-074-2/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-436-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-436-1/"
+    },
+    {
+      "plan_name": "HumanaChoice Giveback H5216-371 (PPO)",
+      "plan_id": "H5216-371-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-371-0/"
+    },
+    {
+      "plan_name": "HumanaChoice Giveback H5216-435 (PPO)",
+      "plan_id": "H5216-435-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-435-1/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-034 (PPO)",
+      "plan_id": "H5216-034-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-034-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-224 (PPO)",
+      "plan_id": "H5216-224-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-224-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-265 (PPO)",
+      "plan_id": "H5216-265-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-265-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-440 (PPO)",
+      "plan_id": "H5216-440-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-440-0/"
+    },
+    {
+      "plan_name": "HumanaChoice R7220-001 (Regional PPO)",
+      "plan_id": "R7220-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R7220-001-0/"
+    },
+    {
+      "plan_name": "HumanaChoice R7220-002 (Regional PPO)",
+      "plan_id": "R7220-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R7220-002-0/"
+    },
+    {
+      "plan_name": "SCAN Classic (HMO)",
+      "plan_id": "H1822-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1822-001-0/"
+    },
+    {
+      "plan_name": "SCAN MyChoice (HMO)",
+      "plan_id": "H1822-007-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1822-007-0/"
+    },
+    {
+      "plan_name": "SCAN Venture (HMO)",
+      "plan_id": "H1822-004-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1822-004-0/"
+    },
+    {
+      "plan_name": "Wellcare Giveback (HMO)",
+      "plan_id": "H0351-064-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0351-064-0/"
+    },
+    {
+      "plan_name": "Wellcare Patriot Giveback Open (PPO)",
+      "plan_id": "H8553-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8553-002-0/"
+    },
+    {
+      "plan_name": "Wellcare Simple (HMO)",
+      "plan_id": "H0351-063-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0351-063-0/"
+    },
+    {
+      "plan_name": "Wellcare Simple Open (PPO)",
+      "plan_id": "H8553-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8553-001-0/"
+    },
+    {
+      "plan_name": "Wellcare Simple Value (HMO)",
+      "plan_id": "H0351-065-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0351-065-0/"
+    },
+    {
+      "plan_name": "Wellpoint Medicare Advantage 1 (HMO-POS)",
+      "plan_id": "H1423-004-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1423-004-0/"
+    },
+    {
+      "plan_name": "Wellpoint Medicare Advantage 2 (HMO-POS)",
+      "plan_id": "H2593-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2593-001-0/"
+    },
+    {
+      "plan_name": "Wellpoint Premium Savings (HMO)",
+      "plan_id": "H1423-005-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1423-005-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/arizona/pima/"
+}

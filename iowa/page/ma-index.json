@@ -1,0 +1,122 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Page County, Iowa",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Page County, Iowa. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:iowa-page",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage Essentials from UHC NE-3 (HMO-POS)",
+      "plan_id": "H2802-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2802-001-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Extras from UHC NE-5 (HMO-POS)",
+      "plan_id": "H2802-074-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2802-074-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC NE-0002 (PPO)",
+      "plan_id": "H1278-020-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1278-020-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Patriot No Rx NE-MA01 (PPO)",
+      "plan_id": "H1278-018-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1278-018-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Eagle (HMO-POS)",
+      "plan_id": "H1609-058-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1609-058-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Elite (PPO)",
+      "plan_id": "H1608-037-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1608-037-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Premier (HMO-POS)",
+      "plan_id": "H1609-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1609-001-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Premier (PPO)",
+      "plan_id": "H1608-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1608-001-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare SmartFit (HMO-POS)",
+      "plan_id": "H1609-069-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1609-069-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Value Plus (HMO-POS)",
+      "plan_id": "H1609-068-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1609-068-0/"
+    },
+    {
+      "plan_name": "Blue Medicare Advantage Enhanced PPO (PPO)",
+      "plan_id": "H5900-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5900-002-0/"
+    },
+    {
+      "plan_name": "Blue Medicare Advantage HMO (HMO)",
+      "plan_id": "H8095-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8095-001-0/"
+    },
+    {
+      "plan_name": "Blue Medicare Advantage PPO (PPO)",
+      "plan_id": "H5900-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5900-001-0/"
+    },
+    {
+      "plan_name": "Blue Medicare Advantage Valor PPO (PPO)",
+      "plan_id": "H5900-006-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5900-006-0/"
+    },
+    {
+      "plan_name": "Humana Full Access H5216-411 (PPO)",
+      "plan_id": "H5216-411-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-411-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-278-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-278-1/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-329-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-329-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback with Rx (PPO)",
+      "plan_id": "H5216-340-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-340-0/"
+    },
+    {
+      "plan_name": "Humana Value Plus H5216-171 (PPO)",
+      "plan_id": "H5216-171-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-171-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-014 (PPO)",
+      "plan_id": "H5216-014-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-014-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/iowa/page/"
+}

@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Ferry County, Washington",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Ferry County, Washington. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:washington-ferry",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "Humana Gold Plus H5619-061 (HMO)",
+      "plan_id": "H5619-061-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5619-061-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-301-4",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-301-4/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-427-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-427-1/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-048 (PPO)",
+      "plan_id": "H5216-048-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-048-0/"
+    },
+    {
+      "plan_name": "Wellcare Giveback (HMO-POS)",
+      "plan_id": "H0029-009-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0029-009-0/"
+    },
+    {
+      "plan_name": "Wellcare Mutual of Omaha Premium Enhanced Open (PPO)",
+      "plan_id": "H5965-007-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5965-007-0/"
+    },
+    {
+      "plan_name": "Wellcare Mutual of Omaha Simple Open (PPO)",
+      "plan_id": "H5965-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5965-002-0/"
+    },
+    {
+      "plan_name": "Wellcare Patriot Giveback Open (PPO)",
+      "plan_id": "H5965-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5965-003-0/"
+    },
+    {
+      "plan_name": "Wellcare Simple (HMO-POS)",
+      "plan_id": "H0029-011-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0029-011-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/washington/ferry/"
+}

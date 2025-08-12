@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Jefferson County, Oregon",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Jefferson County, Oregon. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:oregon-jefferson",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "PacificSource Medicare Essentials Choice 2 (HMO-POS)",
+      "plan_id": "H3864-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3864-002-0/"
+    },
+    {
+      "plan_name": "PacificSource Medicare Essentials Choice Rx 14 (HMO-POS)",
+      "plan_id": "H3864-014-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3864-014-0/"
+    },
+    {
+      "plan_name": "PacificSource Medicare Essentials Choice Rx 36 (HMO-POS)",
+      "plan_id": "H3864-036-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3864-036-0/"
+    },
+    {
+      "plan_name": "PacificSource Medicare Essentials Rx 27 (HMO)",
+      "plan_id": "H3864-027-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3864-027-0/"
+    },
+    {
+      "plan_name": "PacificSource Medicare Essentials Rx 6 (HMO)",
+      "plan_id": "H3864-006-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3864-006-0/"
+    },
+    {
+      "plan_name": "Providence Medicare Bridge + Rx (HMO-POS)",
+      "plan_id": "H9047-059-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9047-059-0/"
+    },
+    {
+      "plan_name": "Providence Medicare Choice + Rx (HMO-POS)",
+      "plan_id": "H9047-065-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9047-065-0/"
+    },
+    {
+      "plan_name": "Providence Medicare Extra + Rx (HMO)",
+      "plan_id": "H9047-064-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9047-064-0/"
+    },
+    {
+      "plan_name": "Providence Medicare Focus Medical (HMO)",
+      "plan_id": "H9047-033-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9047-033-0/"
+    },
+    {
+      "plan_name": "Providence Medicare Reverence (HMO-POS)",
+      "plan_id": "H9047-035-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9047-035-0/"
+    },
+    {
+      "plan_name": "Providence Medicare Timber + Rx (HMO)",
+      "plan_id": "H9047-054-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9047-054-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/oregon/jefferson/"
+}

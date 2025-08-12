@@ -1,0 +1,252 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Chautauqua County, New York",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Chautauqua County, New York. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:new-york-chautauqua",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage from UHC NY-0007 (HMO-POS)",
+      "plan_id": "H3379-040-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3379-040-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC NY-0019 (PPO)",
+      "plan_id": "H3418-008-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3418-008-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Discover Value (PPO)",
+      "plan_id": "H5521-381-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-381-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Eagle (PPO)",
+      "plan_id": "H5521-323-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-323-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Platinum (PPO)",
+      "plan_id": "H5521-459-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-459-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Premier (PPO)",
+      "plan_id": "H5521-215-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-215-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Value (HMO-POS)",
+      "plan_id": "H3312-065-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3312-065-0/"
+    },
+    {
+      "plan_name": "BlueSaver (HMO)",
+      "plan_id": "H3384-062-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3384-062-0/"
+    },
+    {
+      "plan_name": "Forever Blue 751 (PPO)",
+      "plan_id": "H5526-004-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5526-004-0/"
+    },
+    {
+      "plan_name": "Forever Blue Value (PPO)",
+      "plan_id": "H5526-016-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5526-016-0/"
+    },
+    {
+      "plan_name": "Freedom Nation (PPO)",
+      "plan_id": "H5526-020-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5526-020-0/"
+    },
+    {
+      "plan_name": "Freedom Nation Prestige (PPO)",
+      "plan_id": "H5526-027-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5526-027-0/"
+    },
+    {
+      "plan_name": "Freedom Valor (PPO)",
+      "plan_id": "H5526-023-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5526-023-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5970-016-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5970-016-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5970-029 (PPO)",
+      "plan_id": "H5970-029-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5970-029-0/"
+    },
+    {
+      "plan_name": "Independent Health\\'s Encompass 65 (HMO)",
+      "plan_id": "H3362-016-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3362-016-0/"
+    },
+    {
+      "plan_name": "Independent Health\\'s Encompass 65 Basic (HMO)",
+      "plan_id": "H3362-017-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3362-017-0/"
+    },
+    {
+      "plan_name": "Independent Health\\'s Encompass 65 Core (HMO)",
+      "plan_id": "H3362-033-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3362-033-0/"
+    },
+    {
+      "plan_name": "Independent Health\\'s Encompass 65 Direct (HMO)",
+      "plan_id": "H3362-041-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3362-041-0/"
+    },
+    {
+      "plan_name": "Independent Health\\'s Medicare Passport Access (PPO)",
+      "plan_id": "H3344-012-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3344-012-0/"
+    },
+    {
+      "plan_name": "Independent Health\\'s Medicare Passport Connect (PPO)",
+      "plan_id": "H3344-013-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3344-013-0/"
+    },
+    {
+      "plan_name": "MVP Medicare Patriot Plan with Part D (PPO)",
+      "plan_id": "H9615-018-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9615-018-0/"
+    },
+    {
+      "plan_name": "MVP Medicare Preferred Gold without Part D (HMO-POS)",
+      "plan_id": "H3305-020-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3305-020-0/"
+    },
+    {
+      "plan_name": "MVP Medicare Secure Plus with Part D (HMO-POS)",
+      "plan_id": "H3305-022-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3305-022-0/"
+    },
+    {
+      "plan_name": "MVP Medicare WellSelect Plus with Part D (PPO)",
+      "plan_id": "H9615-007-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9615-007-0/"
+    },
+    {
+      "plan_name": "MVP Medicare WellSelect with Part D (PPO)",
+      "plan_id": "H9615-008-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9615-008-0/"
+    },
+    {
+      "plan_name": "Senior Blue 601 (HMO)",
+      "plan_id": "H3384-022-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3384-022-0/"
+    },
+    {
+      "plan_name": "Senior Blue 651 (HMO)",
+      "plan_id": "H3384-019-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3384-019-0/"
+    },
+    {
+      "plan_name": "Senior Blue Basic (HMO)",
+      "plan_id": "H3384-067-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3384-067-0/"
+    },
+    {
+      "plan_name": "Senior Blue Select (HMO)",
+      "plan_id": "H3384-058-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3384-058-0/"
+    },
+    {
+      "plan_name": "UHC Medicare Advantage NY-0021 (Regional PPO)",
+      "plan_id": "R5342-005-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R5342-005-0/"
+    },
+    {
+      "plan_name": "UHC Medicare Advantage Patriot No Rx NY-MA02 (Regional PPO)",
+      "plan_id": "R5342-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R5342-002-0/"
+    },
+    {
+      "plan_name": "Univera Medicare Freedom (HMO-POS)",
+      "plan_id": "H3351-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3351-001-0/"
+    },
+    {
+      "plan_name": "Univera SeniorChoice Access (PPO)",
+      "plan_id": "H3335-056-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3335-056-0/"
+    },
+    {
+      "plan_name": "Univera SeniorChoice Advanced (HMO-POS)",
+      "plan_id": "H3351-019-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3351-019-0/"
+    },
+    {
+      "plan_name": "Univera SeniorChoice Basic (HMO)",
+      "plan_id": "H3351-017-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3351-017-0/"
+    },
+    {
+      "plan_name": "Univera SeniorChoice Core (PPO)",
+      "plan_id": "H3335-060-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3335-060-0/"
+    },
+    {
+      "plan_name": "Univera SeniorChoice Extra (HMO)",
+      "plan_id": "H3351-020-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3351-020-0/"
+    },
+    {
+      "plan_name": "Univera SeniorChoice Secure (HMO-POS)",
+      "plan_id": "H3351-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3351-002-0/"
+    },
+    {
+      "plan_name": "Univera SeniorChoice Value Plus (HMO-POS)",
+      "plan_id": "H3351-012-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3351-012-0/"
+    },
+    {
+      "plan_name": "Wellcare Advantage Premium Enhanced (PFFS)",
+      "plan_id": "H2816-037-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2816-037-0/"
+    },
+    {
+      "plan_name": "Wellcare Advantage Simple (PFFS)",
+      "plan_id": "H2816-038-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2816-038-0/"
+    },
+    {
+      "plan_name": "Wellcare Assist Open (PPO)",
+      "plan_id": "H2775-113-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2775-113-0/"
+    },
+    {
+      "plan_name": "Wellcare Giveback Open (PPO)",
+      "plan_id": "H2775-111-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2775-111-0/"
+    },
+    {
+      "plan_name": "Wellcare Premium Ultra Open (PPO)",
+      "plan_id": "H2775-105-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2775-105-0/"
+    },
+    {
+      "plan_name": "Wellcare Simple Open (PPO)",
+      "plan_id": "H2775-106-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2775-106-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/new-york/chautauqua/"
+}

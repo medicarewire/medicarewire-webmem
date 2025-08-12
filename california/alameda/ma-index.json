@@ -1,0 +1,162 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Alameda County, California",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Alameda County, California. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:california-alameda",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage from UHC CA-7P (HMO-POS)",
+      "plan_id": "H0543-188-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0543-188-0/"
+    },
+    {
+      "plan_name": "Advantage Care (HMO)",
+      "plan_id": "H3274-005-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3274-005-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Core (PPO)",
+      "plan_id": "H5521-425-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-425-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Core II (PPO)",
+      "plan_id": "H5521-581-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-581-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Eagle Plus (PPO)",
+      "plan_id": "H5521-369-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-369-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Plus (HMO-POS)",
+      "plan_id": "H4982-007-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4982-007-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Select (HMO-POS)",
+      "plan_id": "H0523-070-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0523-070-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Value Plus (HMO-POS)",
+      "plan_id": "H0523-076-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0523-076-0/"
+    },
+    {
+      "plan_name": "Alignment Health Harmony (HMO)",
+      "plan_id": "H3815-031-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3815-031-0/"
+    },
+    {
+      "plan_name": "Alignment Health Heroes+ (HMO)",
+      "plan_id": "H3815-043-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3815-043-0/"
+    },
+    {
+      "plan_name": "Alignment Health My Choice CalPlus (HMO)",
+      "plan_id": "H3815-007-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3815-007-0/"
+    },
+    {
+      "plan_name": "Alignment Health Select (HMO)",
+      "plan_id": "H3815-037-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3815-037-0/"
+    },
+    {
+      "plan_name": "Anthem Prime (HMO-POS)",
+      "plan_id": "H4161-005-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4161-005-0/"
+    },
+    {
+      "plan_name": "Anthem Select (HMO-POS)",
+      "plan_id": "H0544-098-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0544-098-0/"
+    },
+    {
+      "plan_name": "Blue Shield Inspire (HMO)",
+      "plan_id": "H0504-041-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0504-041-0/"
+    },
+    {
+      "plan_name": "Blue Shield Select (PPO)",
+      "plan_id": "H4937-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4937-001-0/"
+    },
+    {
+      "plan_name": "CCHP Senior Program (HMO)",
+      "plan_id": "H0571-010-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0571-010-0/"
+    },
+    {
+      "plan_name": "CCHP Senior Value Program (HMO)",
+      "plan_id": "H0571-011-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0571-011-0/"
+    },
+    {
+      "plan_name": "Central Health Classic Care Plan II (HMO)",
+      "plan_id": "H5649-028-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5649-028-0/"
+    },
+    {
+      "plan_name": "Central Health Premier Plan I (HMO)",
+      "plan_id": "H5649-023-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5649-023-0/"
+    },
+    {
+      "plan_name": "Imperial Courage Plan (HMO)",
+      "plan_id": "H5496-016-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5496-016-0/"
+    },
+    {
+      "plan_name": "Imperial Dynamic Plan (HMO)",
+      "plan_id": "H5496-012-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5496-012-0/"
+    },
+    {
+      "plan_name": "Imperial Giveback (HMO)",
+      "plan_id": "H5496-014-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5496-014-0/"
+    },
+    {
+      "plan_name": "Imperial Traditional (HMO)",
+      "plan_id": "H5496-007-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5496-007-0/"
+    },
+    {
+      "plan_name": "Kaiser Permanente Senior Advantage Alam., SF, Napa (HMO)",
+      "plan_id": "H0524-032-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0524-032-0/"
+    },
+    {
+      "plan_name": "Kaiser Permanente Senior Advantage Basic Alameda (HMO)",
+      "plan_id": "H0524-059-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0524-059-0/"
+    },
+    {
+      "plan_name": "SCAN Classic (HMO)",
+      "plan_id": "H5425-075-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5425-075-0/"
+    },
+    {
+      "plan_name": "SCAN MyChoice (HMO)",
+      "plan_id": "H5425-110-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5425-110-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/california/alameda/"
+}

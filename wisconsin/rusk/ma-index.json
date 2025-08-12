@@ -1,0 +1,127 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Rusk County, Wisconsin",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Rusk County, Wisconsin. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:wisconsin-rusk",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage from UHC WI-0005 (PPO)",
+      "plan_id": "H0294-012-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0294-012-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Patriot No Rx WI-MA01 (PPO)",
+      "plan_id": "H0294-014-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0294-014-0/"
+    },
+    {
+      "plan_name": "Anthem Medicare Advantage (HMO-POS)",
+      "plan_id": "H9525-006-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9525-006-0/"
+    },
+    {
+      "plan_name": "Anthem Medicare Advantage (PPO)",
+      "plan_id": "H4036-020-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4036-020-0/"
+    },
+    {
+      "plan_name": "Anthem Veteran (PPO)",
+      "plan_id": "H4036-024-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4036-024-0/"
+    },
+    {
+      "plan_name": "Compass (HMO-POS)",
+      "plan_id": "H5211-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5211-003-0/"
+    },
+    {
+      "plan_name": "Essence Rx (HMO-POS)",
+      "plan_id": "H5211-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5211-002-0/"
+    },
+    {
+      "plan_name": "Esteem Rx (HMO-POS)",
+      "plan_id": "H5211-012-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5211-012-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-355-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-355-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (Regional PPO)",
+      "plan_id": "R5361-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R5361-001-0/"
+    },
+    {
+      "plan_name": "HumanaChoice R5361-002 (Regional PPO)",
+      "plan_id": "R5361-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R5361-002-0/"
+    },
+    {
+      "plan_name": "Legacy Rx (HMO-POS)",
+      "plan_id": "H5211-004-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5211-004-0/"
+    },
+    {
+      "plan_name": "Medica Prime Solution Focus (Cost)",
+      "plan_id": "H2450-038-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2450-038-0/"
+    },
+    {
+      "plan_name": "Medica Prime Solution Focus w/Rx (Cost)",
+      "plan_id": "H2450-039-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2450-039-0/"
+    },
+    {
+      "plan_name": "Medica Prime Solution Standard (Cost)",
+      "plan_id": "H2450-050-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2450-050-0/"
+    },
+    {
+      "plan_name": "Medica Prime Solution Thrift (Cost)",
+      "plan_id": "H2450-030-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2450-030-0/"
+    },
+    {
+      "plan_name": "Medica Prime Solution Thrift w/Rx (Cost)",
+      "plan_id": "H2450-007-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2450-007-0/"
+    },
+    {
+      "plan_name": "Medica Prime Solution Total (Cost)",
+      "plan_id": "H2450-040-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2450-040-0/"
+    },
+    {
+      "plan_name": "Medica Prime Solution Total w/Rx (Cost)",
+      "plan_id": "H2450-041-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2450-041-0/"
+    },
+    {
+      "plan_name": "Network Health Prime (MSA)",
+      "plan_id": "H1181-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1181-001-0/"
+    },
+    {
+      "plan_name": "Spirit (HMO-POS)",
+      "plan_id": "H5211-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5211-001-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/wisconsin/rusk/"
+}

@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Klamath County, Oregon",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Klamath County, Oregon. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:oregon-klamath",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "ATRIO Choice Rx (PPO)",
+      "plan_id": "H6743-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6743-001-0/"
+    },
+    {
+      "plan_name": "ATRIO Freedom (PPO)",
+      "plan_id": "H6743-031-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6743-031-0/"
+    },
+    {
+      "plan_name": "ATRIO Prime Rx (PPO)",
+      "plan_id": "H6743-030-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6743-030-0/"
+    },
+    {
+      "plan_name": "ATRIO Select Rx (HMO)",
+      "plan_id": "H3814-031-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3814-031-0/"
+    },
+    {
+      "plan_name": "PacificSource Medicare Essentials Choice 2 (HMO-POS)",
+      "plan_id": "H3864-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3864-002-0/"
+    },
+    {
+      "plan_name": "PacificSource Medicare Essentials Choice Rx 14 (HMO-POS)",
+      "plan_id": "H3864-014-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3864-014-0/"
+    },
+    {
+      "plan_name": "PacificSource Medicare Essentials Choice Rx 36 (HMO-POS)",
+      "plan_id": "H3864-036-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3864-036-0/"
+    },
+    {
+      "plan_name": "PacificSource Medicare Essentials Rx 27 (HMO)",
+      "plan_id": "H3864-027-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3864-027-0/"
+    },
+    {
+      "plan_name": "PacificSource Medicare Essentials Rx 6 (HMO)",
+      "plan_id": "H3864-006-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3864-006-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/oregon/klamath/"
+}

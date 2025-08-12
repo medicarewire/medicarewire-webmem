@@ -1,0 +1,332 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in San Bernardino County, California",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in San Bernardino County, California. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:california-san-bernardino",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage from UHC CA-0015 (HMO-POS)",
+      "plan_id": "H0543-166-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0543-166-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC CA-0031 (PPO)",
+      "plan_id": "H0294-039-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0294-039-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC CA-006P (HMO-POS)",
+      "plan_id": "H0543-170-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0543-170-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC CA-022P (HMO-POS)",
+      "plan_id": "H0543-221-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0543-221-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Giveback from UHC CA-21 (HMO-POS)",
+      "plan_id": "H0543-238-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0543-238-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Patriot No Rx CA-MA01 (HMO-POS)",
+      "plan_id": "H0543-121-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0543-121-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Core (PPO)",
+      "plan_id": "H5521-421-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-421-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Core II (PPO)",
+      "plan_id": "H5521-579-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-579-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Eagle Plus (PPO)",
+      "plan_id": "H5521-369-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-369-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Plus (HMO-POS)",
+      "plan_id": "H4982-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4982-002-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Preferred Plus (HMO-POS)",
+      "plan_id": "H4982-020-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4982-020-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Prime (HMO-POS)",
+      "plan_id": "H4982-026-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4982-026-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Prime Value Plus (HMO-POS)",
+      "plan_id": "H4982-022-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4982-022-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Select (HMO-POS)",
+      "plan_id": "H0523-022-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0523-022-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Value Plus (HMO-POS)",
+      "plan_id": "H4982-018-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4982-018-0/"
+    },
+    {
+      "plan_name": "Alignment Health Heroes+ (HMO)",
+      "plan_id": "H3815-043-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3815-043-0/"
+    },
+    {
+      "plan_name": "Alignment Health My Choice (HMO)",
+      "plan_id": "H3815-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3815-001-0/"
+    },
+    {
+      "plan_name": "Alignment Health My Choice CalPlus (HMO)",
+      "plan_id": "H3815-007-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3815-007-0/"
+    },
+    {
+      "plan_name": "Alignment Health My Choice Select (HMO)",
+      "plan_id": "H3815-049-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3815-049-0/"
+    },
+    {
+      "plan_name": "Alignment Health smartHMO (HMO)",
+      "plan_id": "H3815-013-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3815-013-0/"
+    },
+    {
+      "plan_name": "Alignment Health smartSavings (HMO)",
+      "plan_id": "H3815-047-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3815-047-0/"
+    },
+    {
+      "plan_name": "Alignment Health the ONE + Rite Aid (HMO)",
+      "plan_id": "H3815-034-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3815-034-0/"
+    },
+    {
+      "plan_name": "Anthem I Carelon Medicare Advantage (HMO-POS)",
+      "plan_id": "H4161-013-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4161-013-0/"
+    },
+    {
+      "plan_name": "Anthem I Carelon Medicare Advantage 2 (HMO-POS)",
+      "plan_id": "H0544-008-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0544-008-0/"
+    },
+    {
+      "plan_name": "Anthem I Carelon Premium Savings (HMO-POS)",
+      "plan_id": "H4161-012-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4161-012-0/"
+    },
+    {
+      "plan_name": "Anthem I Carelon Premium Savings 2 (HMO-POS)",
+      "plan_id": "H0544-007-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0544-007-0/"
+    },
+    {
+      "plan_name": "Anthem Prime (HMO-POS)",
+      "plan_id": "H4161-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4161-002-0/"
+    },
+    {
+      "plan_name": "Anthem Select (HMO-POS)",
+      "plan_id": "H0544-066-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0544-066-0/"
+    },
+    {
+      "plan_name": "Astiva Health Premier Plan (HMO)",
+      "plan_id": "H1993-010-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1993-010-0/"
+    },
+    {
+      "plan_name": "Astiva Health Savings Plan (HMO)",
+      "plan_id": "H1993-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1993-001-0/"
+    },
+    {
+      "plan_name": "Blue Shield 65 Plus (HMO)",
+      "plan_id": "H0504-017-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0504-017-0/"
+    },
+    {
+      "plan_name": "Blue Shield 65 Plus Choice Plan (HMO)",
+      "plan_id": "H0504-040-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0504-040-0/"
+    },
+    {
+      "plan_name": "Central Health Classic Care Plan I (HMO)",
+      "plan_id": "H5649-027-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5649-027-0/"
+    },
+    {
+      "plan_name": "Central Health Medicare Plan (HMO)",
+      "plan_id": "H5649-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5649-001-0/"
+    },
+    {
+      "plan_name": "Central Health Part B Savings Plan (HMO)",
+      "plan_id": "H5649-029-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5649-029-0/"
+    },
+    {
+      "plan_name": "Central Health Savings Plan (HMO)",
+      "plan_id": "H5649-019-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5649-019-0/"
+    },
+    {
+      "plan_name": "Central Health Valor Care Plan (HMO)",
+      "plan_id": "H5649-030-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5649-030-0/"
+    },
+    {
+      "plan_name": "Clever Care Longevity (HMO)",
+      "plan_id": "H7607-002-4",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7607-002-4/"
+    },
+    {
+      "plan_name": "Clever Care Value (HMO)",
+      "plan_id": "H7607-008-4",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7607-008-4/"
+    },
+    {
+      "plan_name": "Humana Gold Plus Giveback H5619-150 (HMO)",
+      "plan_id": "H5619-150-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5619-150-0/"
+    },
+    {
+      "plan_name": "Humana Gold Plus H5619-148 (HMO)",
+      "plan_id": "H5619-148-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5619-148-0/"
+    },
+    {
+      "plan_name": "Humana Gold Plus H5619-178 (HMO)",
+      "plan_id": "H5619-178-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5619-178-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (HMO)",
+      "plan_id": "H5619-121-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5619-121-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5525-078-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5525-078-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback with Rx (PPO)",
+      "plan_id": "H5525-057-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5525-057-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5525-074 (PPO)",
+      "plan_id": "H5525-074-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5525-074-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5525-075 (PPO)",
+      "plan_id": "H5525-075-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5525-075-0/"
+    },
+    {
+      "plan_name": "Imperial Courage Plan (HMO)",
+      "plan_id": "H5496-016-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5496-016-0/"
+    },
+    {
+      "plan_name": "Imperial Dynamic Plan (HMO)",
+      "plan_id": "H5496-012-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5496-012-0/"
+    },
+    {
+      "plan_name": "Imperial Giveback (HMO)",
+      "plan_id": "H5496-014-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5496-014-0/"
+    },
+    {
+      "plan_name": "Imperial Traditional (HMO)",
+      "plan_id": "H5496-007-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5496-007-0/"
+    },
+    {
+      "plan_name": "Kaiser Permanente Senior Advantage Inland Empire (HMO)",
+      "plan_id": "H0524-015-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0524-015-0/"
+    },
+    {
+      "plan_name": "Kaiser Permanente Sr Advantage Inland Empire Value (HMO)",
+      "plan_id": "H0524-081-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0524-081-0/"
+    },
+    {
+      "plan_name": "Molina Medicare Choice Care (HMO)",
+      "plan_id": "H5810-014-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5810-014-0/"
+    },
+    {
+      "plan_name": "SCAN Classic (HMO)",
+      "plan_id": "H5425-009-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5425-009-0/"
+    },
+    {
+      "plan_name": "SCAN MyChoice (HMO)",
+      "plan_id": "H5425-108-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5425-108-0/"
+    },
+    {
+      "plan_name": "SCAN Prime (HMO)",
+      "plan_id": "H5425-065-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5425-065-0/"
+    },
+    {
+      "plan_name": "SCAN Venture (HMO)",
+      "plan_id": "H5425-085-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5425-085-0/"
+    },
+    {
+      "plan_name": "Wellcare Giveback (HMO)",
+      "plan_id": "H5087-032-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5087-032-0/"
+    },
+    {
+      "plan_name": "Wellcare Low Premium (HMO)",
+      "plan_id": "H0562-137-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0562-137-0/"
+    },
+    {
+      "plan_name": "Wellcare Simple (HMO)",
+      "plan_id": "H5087-016-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5087-016-0/"
+    },
+    {
+      "plan_name": "Wellcare Simple Focus (HMO)",
+      "plan_id": "H0562-126-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0562-126-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/california/san-bernardino/"
+}

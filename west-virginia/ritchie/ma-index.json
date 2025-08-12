@@ -1,0 +1,177 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Ritchie County, West Virginia",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Ritchie County, West Virginia. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:west-virginia-ritchie",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage from UHC WV-0001 (PPO)",
+      "plan_id": "H8211-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8211-001-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC WV-0003 (PPO)",
+      "plan_id": "H8211-006-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8211-006-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC WV-0004 (PPO)",
+      "plan_id": "H8211-011-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8211-011-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Patriot No Rx WV-MA01 (PPO)",
+      "plan_id": "H8211-005-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8211-005-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Advantra Eagle (HMO)",
+      "plan_id": "H1692-006-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1692-006-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Premier (PPO)",
+      "plan_id": "H1608-085-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1608-085-0/"
+    },
+    {
+      "plan_name": "Freedom Blue PPO Distinct (PPO)",
+      "plan_id": "H5106-029-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5106-029-1/"
+    },
+    {
+      "plan_name": "Freedom Blue PPO Merit (PPO)",
+      "plan_id": "H5106-031-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5106-031-1/"
+    },
+    {
+      "plan_name": "Freedom Blue PPO Prestige (PPO)",
+      "plan_id": "H5106-032-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5106-032-1/"
+    },
+    {
+      "plan_name": "Freedom Blue PPO Signature (PPO)",
+      "plan_id": "H5106-030-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5106-030-1/"
+    },
+    {
+      "plan_name": "Freedom Blue PPO Standard (PPO)",
+      "plan_id": "H5106-013-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5106-013-0/"
+    },
+    {
+      "plan_name": "Freedom Blue PPO Valor (PPO)",
+      "plan_id": "H5106-033-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5106-033-1/"
+    },
+    {
+      "plan_name": "Humana Full Access H5216-124 (PPO)",
+      "plan_id": "H5216-124-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-124-0/"
+    },
+    {
+      "plan_name": "Humana Gold Choice H8145-052 (PFFS)",
+      "plan_id": "H8145-052-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8145-052-0/"
+    },
+    {
+      "plan_name": "Humana Gold Plus H5619-113 (HMO-POS)",
+      "plan_id": "H5619-113-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5619-113-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-105-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-105-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-225-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-225-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback with Rx (PPO)",
+      "plan_id": "H5216-391-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-391-0/"
+    },
+    {
+      "plan_name": "HumanaChoice Giveback H5216-328 (PPO)",
+      "plan_id": "H5216-328-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-328-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-182 (PPO)",
+      "plan_id": "H5216-182-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-182-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-327 (PPO)",
+      "plan_id": "H5216-327-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-327-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-395 (PPO)",
+      "plan_id": "H5216-395-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-395-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-425 (PPO)",
+      "plan_id": "H5216-425-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-425-0/"
+    },
+    {
+      "plan_name": "HumanaChoice R0110-007 (Regional PPO)",
+      "plan_id": "R0110-007-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R0110-007-0/"
+    },
+    {
+      "plan_name": "HumanaChoice R0110-008 (Regional PPO)",
+      "plan_id": "R0110-008-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R0110-008-0/"
+    },
+    {
+      "plan_name": "Peak Advantage Summit (PPO)",
+      "plan_id": "H8947-002-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8947-002-1/"
+    },
+    {
+      "plan_name": "Peak Advantage Vista (PPO)",
+      "plan_id": "H8947-001-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8947-001-1/"
+    },
+    {
+      "plan_name": "The Health Plan SecureCare - Option II (HMO)",
+      "plan_id": "H3672-020-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3672-020-0/"
+    },
+    {
+      "plan_name": "The Health Plan SecureCare Integrity Plan 1 (HMO)",
+      "plan_id": "H3672-021-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3672-021-0/"
+    },
+    {
+      "plan_name": "The Health Plan SecureChoice - Option II (PPO)",
+      "plan_id": "H8604-011-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8604-011-0/"
+    },
+    {
+      "plan_name": "The Health Plan SecureChoice Optimum (PPO)",
+      "plan_id": "H8604-014-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8604-014-2/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/west-virginia/ritchie/"
+}

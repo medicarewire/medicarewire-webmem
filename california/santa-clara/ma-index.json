@@ -1,0 +1,172 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Santa Clara County, California",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Santa Clara County, California. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:california-santa-clara",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage from UHC CA-010P (HMO-POS)",
+      "plan_id": "H0543-193-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0543-193-0/"
+    },
+    {
+      "plan_name": "Advantage Care (HMO)",
+      "plan_id": "H3274-005-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3274-005-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Core (PPO)",
+      "plan_id": "H5521-425-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-425-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Core II (PPO)",
+      "plan_id": "H5521-581-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-581-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Eagle Plus (PPO)",
+      "plan_id": "H5521-369-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-369-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Plus II (HMO-POS)",
+      "plan_id": "H4982-030-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4982-030-0/"
+    },
+    {
+      "plan_name": "Alignment Health Advantage PPO (PPO)",
+      "plan_id": "H8832-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8832-002-0/"
+    },
+    {
+      "plan_name": "Alignment Health Harmony (HMO)",
+      "plan_id": "H3815-031-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3815-031-0/"
+    },
+    {
+      "plan_name": "Alignment Health Heroes+ (HMO)",
+      "plan_id": "H3815-043-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3815-043-0/"
+    },
+    {
+      "plan_name": "Alignment Health My Choice CalPlus (HMO)",
+      "plan_id": "H3815-007-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3815-007-0/"
+    },
+    {
+      "plan_name": "Alignment Health smartHMO (HMO)",
+      "plan_id": "H3815-040-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3815-040-0/"
+    },
+    {
+      "plan_name": "Alignment Health Sutter Advantage (HMO)",
+      "plan_id": "H3815-020-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3815-020-0/"
+    },
+    {
+      "plan_name": "Alignment Health the ONE + Rite Aid (HMO)",
+      "plan_id": "H3815-034-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3815-034-0/"
+    },
+    {
+      "plan_name": "Anthem Medicare Advantage (HMO-POS)",
+      "plan_id": "H0544-108-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0544-108-0/"
+    },
+    {
+      "plan_name": "Anthem Prime (HMO-POS)",
+      "plan_id": "H4161-010-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4161-010-0/"
+    },
+    {
+      "plan_name": "Astiva Health Premier Plan - NorCal (HMO)",
+      "plan_id": "H1993-012-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1993-012-0/"
+    },
+    {
+      "plan_name": "Astiva Health Savings Plan - NorCal (HMO)",
+      "plan_id": "H1993-011-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1993-011-0/"
+    },
+    {
+      "plan_name": "Blue Shield Inspire (HMO)",
+      "plan_id": "H0504-047-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0504-047-0/"
+    },
+    {
+      "plan_name": "Central Health Classic Care Plan II (HMO)",
+      "plan_id": "H5649-028-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5649-028-0/"
+    },
+    {
+      "plan_name": "Central Health Premier Plan I (HMO)",
+      "plan_id": "H5649-023-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5649-023-0/"
+    },
+    {
+      "plan_name": "Central Health Valor Care Plan (HMO)",
+      "plan_id": "H5649-030-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5649-030-0/"
+    },
+    {
+      "plan_name": "Imperial Courage Plan (HMO)",
+      "plan_id": "H5496-016-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5496-016-0/"
+    },
+    {
+      "plan_name": "Imperial Dynamic Plan (HMO)",
+      "plan_id": "H5496-012-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5496-012-0/"
+    },
+    {
+      "plan_name": "Imperial Giveback (HMO)",
+      "plan_id": "H5496-014-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5496-014-0/"
+    },
+    {
+      "plan_name": "Imperial Traditional (HMO)",
+      "plan_id": "H5496-007-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5496-007-0/"
+    },
+    {
+      "plan_name": "Kaiser Permanente Sr Adv Basic Santa Clara (HMO)",
+      "plan_id": "H0524-062-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0524-062-0/"
+    },
+    {
+      "plan_name": "Kaiser Permanente Sr Adv Enhanced Santa Clara (HMO)",
+      "plan_id": "H0524-039-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0524-039-0/"
+    },
+    {
+      "plan_name": "SCAN Classic (HMO)",
+      "plan_id": "H5425-069-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5425-069-0/"
+    },
+    {
+      "plan_name": "SCAN MyChoice (HMO)",
+      "plan_id": "H5425-120-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5425-120-0/"
+    },
+    {
+      "plan_name": "Wellcare Low Premium (HMO)",
+      "plan_id": "H0562-133-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0562-133-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/california/santa-clara/"
+}

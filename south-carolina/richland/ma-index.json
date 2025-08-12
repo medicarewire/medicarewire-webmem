@@ -1,0 +1,217 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Richland County, South Carolina",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Richland County, South Carolina. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:south-carolina-richland",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage Essentials from UHC SC-3 (PPO)",
+      "plan_id": "H2001-092-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2001-092-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Extras from UHC SC-8 (PPO)",
+      "plan_id": "H2001-113-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2001-113-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC SC-0004 (PPO)",
+      "plan_id": "H2001-108-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2001-108-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC SC-0005 (HMO-POS)",
+      "plan_id": "H5322-040-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5322-040-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC SC-0006 (HMO-POS)",
+      "plan_id": "H5322-044-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5322-044-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Giveback from UHC SC-2 (PPO)",
+      "plan_id": "H2001-091-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2001-091-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Patriot No Rx SC-MA01 (HMO-POS)",
+      "plan_id": "H5322-043-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5322-043-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Eagle (PPO)",
+      "plan_id": "H5521-279-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-279-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Premier (PPO)",
+      "plan_id": "H5521-245-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-245-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Primary (PPO)",
+      "plan_id": "H5521-500-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-500-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Prime (HMO-POS)",
+      "plan_id": "H3146-014-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3146-014-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Value Plus (HMO)",
+      "plan_id": "H3146-011-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3146-011-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Value Plus (PPO)",
+      "plan_id": "H5521-251-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-251-0/"
+    },
+    {
+      "plan_name": "BlueCross Blue Basic (PPO)",
+      "plan_id": "H8003-007-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8003-007-0/"
+    },
+    {
+      "plan_name": "BlueCross Total (PPO)",
+      "plan_id": "H8003-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8003-002-0/"
+    },
+    {
+      "plan_name": "BlueCross Total Value (PPO)",
+      "plan_id": "H8003-005-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8003-005-0/"
+    },
+    {
+      "plan_name": "Humana Full Access R0110-020 (Regional PPO)",
+      "plan_id": "R0110-020-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R0110-020-0/"
+    },
+    {
+      "plan_name": "Humana Gold Choice H8145-069 (PFFS)",
+      "plan_id": "H8145-069-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8145-069-0/"
+    },
+    {
+      "plan_name": "Humana Gold Plus Giveback H5619-169 (HMO)",
+      "plan_id": "H5619-169-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5619-169-0/"
+    },
+    {
+      "plan_name": "Humana Gold Plus H5619-152 (HMO)",
+      "plan_id": "H5619-152-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5619-152-0/"
+    },
+    {
+      "plan_name": "Humana Gold Plus H5619-171 (HMO)",
+      "plan_id": "H5619-171-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5619-171-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-217-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-217-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-286-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-286-0/"
+    },
+    {
+      "plan_name": "HumanaChoice Giveback H5216-154 (PPO)",
+      "plan_id": "H5216-154-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-154-0/"
+    },
+    {
+      "plan_name": "HumanaChoice Giveback H5216-345 (PPO)",
+      "plan_id": "H5216-345-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-345-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-142 (PPO)",
+      "plan_id": "H5216-142-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-142-1/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-157 (PPO)",
+      "plan_id": "H5216-157-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-157-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-280 (PPO)",
+      "plan_id": "H5216-280-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-280-2/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-347 (PPO)",
+      "plan_id": "H5216-347-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-347-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-423 (PPO)",
+      "plan_id": "H5216-423-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-423-0/"
+    },
+    {
+      "plan_name": "HumanaChoice R0110-019 (Regional PPO)",
+      "plan_id": "R0110-019-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R0110-019-0/"
+    },
+    {
+      "plan_name": "UHC Medicare Advantage GS-0001 (Regional PPO)",
+      "plan_id": "R2604-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R2604-001-0/"
+    },
+    {
+      "plan_name": "UHC Medicare Advantage Patriot No Rx GS-MA01 (Regional PPO)",
+      "plan_id": "R2604-005-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R2604-005-0/"
+    },
+    {
+      "plan_name": "Wellcare Assist (HMO-POS)",
+      "plan_id": "H4847-005-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4847-005-0/"
+    },
+    {
+      "plan_name": "Wellcare Assist Open (PPO)",
+      "plan_id": "H7326-007-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7326-007-0/"
+    },
+    {
+      "plan_name": "Wellcare Giveback Open (PPO)",
+      "plan_id": "H7326-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7326-003-0/"
+    },
+    {
+      "plan_name": "Wellcare Mutual of Omaha Simple Open (PPO)",
+      "plan_id": "H7326-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7326-001-0/"
+    },
+    {
+      "plan_name": "Wellcare Patriot Giveback (HMO-POS)",
+      "plan_id": "H4847-006-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4847-006-0/"
+    },
+    {
+      "plan_name": "Wellcare Simple (HMO-POS)",
+      "plan_id": "H4847-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4847-001-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/south-carolina/richland/"
+}

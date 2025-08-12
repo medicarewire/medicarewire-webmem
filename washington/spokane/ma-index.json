@@ -1,0 +1,197 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Spokane County, Washington",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Spokane County, Washington. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:washington-spokane",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage Essentials from UHC WA-8 (HMO-POS)",
+      "plan_id": "H3805-033-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3805-033-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Extras from UHC WA-15 (HMO-POS)",
+      "plan_id": "H3805-045-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3805-045-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC WA-0001 (PPO)",
+      "plan_id": "H1278-028-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1278-028-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC WA-0009 (HMO-POS)",
+      "plan_id": "H3805-034-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3805-034-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC WA-17 (PPO)",
+      "plan_id": "H2001-137-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2001-137-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Patriot No Rx WA-MA02 (HMO-POS)",
+      "plan_id": "H3805-035-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3805-035-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Classic (HMO-POS)",
+      "plan_id": "H3748-017-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3748-017-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Eagle (PPO)",
+      "plan_id": "H5521-330-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-330-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Preferred (PPO)",
+      "plan_id": "H5521-380-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-380-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare SmartFit (PPO)",
+      "plan_id": "H5521-431-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-431-0/"
+    },
+    {
+      "plan_name": "Asuris Esteem (PPO)",
+      "plan_id": "H5010-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5010-001-0/"
+    },
+    {
+      "plan_name": "Asuris TruAdvantage + Rx Classic (PPO)",
+      "plan_id": "H5010-011-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5010-011-0/"
+    },
+    {
+      "plan_name": "Cigna Preferred Medicare (HMO)",
+      "plan_id": "H7389-011-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7389-011-0/"
+    },
+    {
+      "plan_name": "Community Health Plan of WA MA Freedom Plan (HMO)",
+      "plan_id": "H5826-006-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5826-006-0/"
+    },
+    {
+      "plan_name": "Community Health Plan of WA MA Plan 2 (HMO)",
+      "plan_id": "H5826-010-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5826-010-0/"
+    },
+    {
+      "plan_name": "Community Health Plan of WA MA Plan 4 (HMO)",
+      "plan_id": "H5826-009-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5826-009-0/"
+    },
+    {
+      "plan_name": "Humana Gold Plus H5619-143 (HMO)",
+      "plan_id": "H5619-143-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5619-143-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-301-4",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-301-4/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-427-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-427-1/"
+    },
+    {
+      "plan_name": "Humana Value Plus H5619-134 (HMO)",
+      "plan_id": "H5619-134-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5619-134-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-047 (PPO)",
+      "plan_id": "H5216-047-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-047-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-048 (PPO)",
+      "plan_id": "H5216-048-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-048-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-426 (PPO)",
+      "plan_id": "H5216-426-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-426-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-428 (PPO)",
+      "plan_id": "H5216-428-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-428-1/"
+    },
+    {
+      "plan_name": "Kaiser Permanente Medicare Advantage Basic (HMO)",
+      "plan_id": "H5050-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5050-001-0/"
+    },
+    {
+      "plan_name": "Kaiser Permanente Medicare Advantage Centennial (HMO)",
+      "plan_id": "H5050-021-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5050-021-0/"
+    },
+    {
+      "plan_name": "Kaiser Permanente Medicare Advantage Columbia (HMO)",
+      "plan_id": "H5050-019-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5050-019-0/"
+    },
+    {
+      "plan_name": "Providence Medicare Cottonwood + Rx (HMO-POS)",
+      "plan_id": "H9047-062-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9047-062-0/"
+    },
+    {
+      "plan_name": "Providence Medicare Pine + Rx (HMO)",
+      "plan_id": "H9047-063-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9047-063-0/"
+    },
+    {
+      "plan_name": "Providence Medicare Reverence (HMO-POS)",
+      "plan_id": "H9047-035-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9047-035-0/"
+    },
+    {
+      "plan_name": "Wellcare Giveback (HMO-POS)",
+      "plan_id": "H0029-009-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0029-009-0/"
+    },
+    {
+      "plan_name": "Wellcare Mutual of Omaha Premium Enhanced Open (PPO)",
+      "plan_id": "H5965-007-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5965-007-0/"
+    },
+    {
+      "plan_name": "Wellcare Mutual of Omaha Simple Open (PPO)",
+      "plan_id": "H5965-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5965-002-0/"
+    },
+    {
+      "plan_name": "Wellcare Patriot Giveback Open (PPO)",
+      "plan_id": "H5965-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5965-003-0/"
+    },
+    {
+      "plan_name": "Wellcare Simple (HMO-POS)",
+      "plan_id": "H0029-011-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0029-011-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/washington/spokane/"
+}

@@ -1,0 +1,97 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Mora County, New Mexico",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Mora County, New Mexico. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:new-mexico-mora",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage from UHC NM-0002 (PPO)",
+      "plan_id": "H2406-055-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2406-055-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC NM-0005 (PPO)",
+      "plan_id": "H2406-090-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2406-090-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Giveback from UHC NM-8 (PPO)",
+      "plan_id": "H2406-097-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2406-097-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Patriot No Rx NM-MA01 (PPO)",
+      "plan_id": "H2406-080-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2406-080-0/"
+    },
+    {
+      "plan_name": "Blue Cross Medicare Advantage Access (PPO)",
+      "plan_id": "H1666-021-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1666-021-0/"
+    },
+    {
+      "plan_name": "Blue Cross Medicare Advantage Choice Premier (PPO)",
+      "plan_id": "H1666-012-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1666-012-0/"
+    },
+    {
+      "plan_name": "Blue Cross Medicare Advantage Dental Premier (PPO)",
+      "plan_id": "H1666-016-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1666-016-0/"
+    },
+    {
+      "plan_name": "Blue Cross Medicare Advantage Health Choice (PPO)",
+      "plan_id": "H1666-014-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1666-014-0/"
+    },
+    {
+      "plan_name": "Blue Cross Medicare Advantage Saver Plus (PPO)",
+      "plan_id": "H1666-015-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1666-015-0/"
+    },
+    {
+      "plan_name": "Blue Cross Medicare Advantage Select (HMO)",
+      "plan_id": "H3251-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3251-002-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-436-3",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-436-3/"
+    },
+    {
+      "plan_name": "HumanaChoice Giveback H5216-435 (PPO)",
+      "plan_id": "H5216-435-3",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-435-3/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-223 (PPO)",
+      "plan_id": "H5216-223-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-223-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-339 (PPO)",
+      "plan_id": "H5216-339-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-339-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-437 (PPO)",
+      "plan_id": "H5216-437-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-437-2/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/new-mexico/mora/"
+}

@@ -1,0 +1,87 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Cottonwood County, Minnesota",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Cottonwood County, Minnesota. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:minnesota-cottonwood",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "Blue Cross Medicare Advantage Choice (PPO)",
+      "plan_id": "H5959-014-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5959-014-2/"
+    },
+    {
+      "plan_name": "Blue Cross Medicare Advantage Comfort (PPO)",
+      "plan_id": "H5959-016-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5959-016-0/"
+    },
+    {
+      "plan_name": "Blue Cross Medicare Advantage Complete (PPO)",
+      "plan_id": "H5959-010-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5959-010-2/"
+    },
+    {
+      "plan_name": "Blue Cross Medicare Advantage Core (PPO)",
+      "plan_id": "H5959-013-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5959-013-2/"
+    },
+    {
+      "plan_name": "Blue Cross Medicare Advantage Freedom Blue (PPO)",
+      "plan_id": "H5959-018-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5959-018-0/"
+    },
+    {
+      "plan_name": "Medica Advantage Solution H8889-004 (PPO)",
+      "plan_id": "H8889-004-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8889-004-0/"
+    },
+    {
+      "plan_name": "Medica Advantage Solution H8889-008 (PPO)",
+      "plan_id": "H8889-008-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8889-008-0/"
+    },
+    {
+      "plan_name": "Medica Advantage Solution H8889-009 (PPO)",
+      "plan_id": "H8889-009-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8889-009-0/"
+    },
+    {
+      "plan_name": "UCare Complete (HMO-POS)",
+      "plan_id": "H2459-026-4",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2459-026-4/"
+    },
+    {
+      "plan_name": "UCare Standard (HMO-POS)",
+      "plan_id": "H2459-024-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2459-024-0/"
+    },
+    {
+      "plan_name": "UCare Value (HMO-POS)",
+      "plan_id": "H2459-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2459-001-0/"
+    },
+    {
+      "plan_name": "UCare Value Plus (HMO-POS)",
+      "plan_id": "H2459-030-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2459-030-0/"
+    },
+    {
+      "plan_name": "UCare Your Choice (PPO)",
+      "plan_id": "H8070-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8070-001-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/minnesota/cottonwood/"
+}

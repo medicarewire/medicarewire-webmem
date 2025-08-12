@@ -1,0 +1,262 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Camden County, New Jersey",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Camden County, New Jersey. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:new-jersey-camden",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage from UHC NJ-0001 (HMO-POS)",
+      "plan_id": "H0755-038-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0755-038-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC NJ-0002 (HMO-POS)",
+      "plan_id": "H0755-044-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0755-044-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC NJ-0003 (HMO-POS)",
+      "plan_id": "H0755-045-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0755-045-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC NJ-0004 (PPO)",
+      "plan_id": "H8768-022-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8768-022-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC NJ-0005 (PPO)",
+      "plan_id": "H8768-035-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8768-035-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC NJ-6 (PPO)",
+      "plan_id": "H8768-058-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8768-058-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Patriot No Rx NJ-MA01 (HMO-POS)",
+      "plan_id": "H0755-037-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0755-037-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Patriot No Rx NJ-MA2 (PPO)",
+      "plan_id": "H8768-059-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8768-059-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Eagle (HMO)",
+      "plan_id": "H3152-045-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3152-045-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Eagle Premier (PPO)",
+      "plan_id": "H5521-504-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-504-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Elite (PPO)",
+      "plan_id": "H5521-123-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-123-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Elite 2 NJ South (PPO)",
+      "plan_id": "H5521-511-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-511-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Explorer Premier (HMO-POS)",
+      "plan_id": "H3152-022-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3152-022-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Explorer Premier 2 (PPO)",
+      "plan_id": "H5521-124-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-124-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Explorer Value (HMO)",
+      "plan_id": "H3152-082-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3152-082-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Platinum (PPO)",
+      "plan_id": "H5521-456-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-456-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Premier (Regional PPO)",
+      "plan_id": "R6694-006-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R6694-006-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Premier NJ South (PPO)",
+      "plan_id": "H5521-510-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-510-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Premier Plus NJ South (PPO)",
+      "plan_id": "H5521-512-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-512-0/"
+    },
+    {
+      "plan_name": "AmeriHealth Medicare Core (PPO)",
+      "plan_id": "H5361-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5361-001-0/"
+    },
+    {
+      "plan_name": "AmeriHealth Medicare Enhanced (PPO)",
+      "plan_id": "H5361-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5361-002-0/"
+    },
+    {
+      "plan_name": "AmeriHealth Medicare Secure (PPO)",
+      "plan_id": "H5361-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5361-003-0/"
+    },
+    {
+      "plan_name": "AmeriHealth Medicare Ultimate (PPO)",
+      "plan_id": "H5361-004-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5361-004-0/"
+    },
+    {
+      "plan_name": "Braven Medicare Choice (PPO)",
+      "plan_id": "H0885-005-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0885-005-0/"
+    },
+    {
+      "plan_name": "Braven Medicare Freedom (PPO)",
+      "plan_id": "H0885-009-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0885-009-0/"
+    },
+    {
+      "plan_name": "Braven Medicare Salute (PPO)",
+      "plan_id": "H0885-011-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0885-011-0/"
+    },
+    {
+      "plan_name": "Cigna Courage Medicare (HMO)",
+      "plan_id": "H3949-051-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3949-051-0/"
+    },
+    {
+      "plan_name": "Cigna Preferred Medicare (HMO)",
+      "plan_id": "H3949-032-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3949-032-0/"
+    },
+    {
+      "plan_name": "Cigna True Choice Medicare (PPO)",
+      "plan_id": "H7849-033-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7849-033-0/"
+    },
+    {
+      "plan_name": "Cigna True Choice Plus Medicare (PPO)",
+      "plan_id": "H7849-131-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7849-131-0/"
+    },
+    {
+      "plan_name": "Cigna True Choice Savings Medicare (PPO)",
+      "plan_id": "H7849-110-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7849-110-0/"
+    },
+    {
+      "plan_name": "Clover Health Choice (PPO)",
+      "plan_id": "H5141-032-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5141-032-0/"
+    },
+    {
+      "plan_name": "Clover Health Choice Value (PPO)",
+      "plan_id": "H5141-042-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5141-042-0/"
+    },
+    {
+      "plan_name": "Clover Health Premier (PPO)",
+      "plan_id": "H5141-054-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5141-054-0/"
+    },
+    {
+      "plan_name": "Clover Health Valor (PPO)",
+      "plan_id": "H5141-061-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5141-061-0/"
+    },
+    {
+      "plan_name": "Humana Gold Plus H6622-066 (HMO)",
+      "plan_id": "H6622-066-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6622-066-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-221-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-221-0/"
+    },
+    {
+      "plan_name": "HumanaChoice Giveback H5216-116 (PPO)",
+      "plan_id": "H5216-116-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-116-0/"
+    },
+    {
+      "plan_name": "HumanaChoice Giveback H5216-319 (PPO)",
+      "plan_id": "H5216-319-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-319-0/"
+    },
+    {
+      "plan_name": "Jefferson Health Plans Choice (PPO)",
+      "plan_id": "H3124-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3124-002-0/"
+    },
+    {
+      "plan_name": "Jefferson Health Plans Choice Plus (PPO)",
+      "plan_id": "H3124-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3124-001-0/"
+    },
+    {
+      "plan_name": "Jefferson Health Plans Platinum (HMO)",
+      "plan_id": "H9207-014-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9207-014-0/"
+    },
+    {
+      "plan_name": "Jefferson Health Plans Silver (HMO)",
+      "plan_id": "H9207-013-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9207-013-0/"
+    },
+    {
+      "plan_name": "Wellcare Assist (HMO-POS)",
+      "plan_id": "H0913-015-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0913-015-0/"
+    },
+    {
+      "plan_name": "Wellcare Giveback (HMO-POS)",
+      "plan_id": "H0913-021-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0913-021-0/"
+    },
+    {
+      "plan_name": "Wellcare Patriot Simple (HMO-POS)",
+      "plan_id": "H0913-020-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0913-020-0/"
+    },
+    {
+      "plan_name": "Wellcare Simple (HMO-POS)",
+      "plan_id": "H0913-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0913-002-0/"
+    },
+    {
+      "plan_name": "Wellpoint Medicare Advantage (HMO-POS)",
+      "plan_id": "H3240-022-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3240-022-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/new-jersey/camden/"
+}

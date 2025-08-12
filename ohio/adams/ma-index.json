@@ -1,0 +1,307 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Adams County, Ohio",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Adams County, Ohio. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:ohio-adams",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage Essentials from UHC OH-7 (HMO-POS)",
+      "plan_id": "H5253-125-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5253-125-1/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Extras from UHC OH-13 (HMO-POS)",
+      "plan_id": "H5253-134-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5253-134-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC OH-0003 (HMO-POS)",
+      "plan_id": "H5253-109-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5253-109-2/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC OH-0015 (PPO)",
+      "plan_id": "H8768-037-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8768-037-1/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Giveback from UHC OH-17 (HMO-POS)",
+      "plan_id": "H5253-135-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5253-135-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Patriot No Rx OH-MA01 (PPO)",
+      "plan_id": "H8768-021-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8768-021-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Eagle (PPO)",
+      "plan_id": "H5521-487-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-487-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Premier (HMO-POS)",
+      "plan_id": "H0628-021-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0628-021-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Premier Plus 1 (Regional PPO)",
+      "plan_id": "R6694-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R6694-003-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Select (HMO-POS)",
+      "plan_id": "H0628-027-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0628-027-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare SmartFit (PPO)",
+      "plan_id": "H5521-565-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-565-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Value (PPO)",
+      "plan_id": "H5521-087-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-087-0/"
+    },
+    {
+      "plan_name": "Anthem Extra Help (HMO-POS)",
+      "plan_id": "H3655-041-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3655-041-0/"
+    },
+    {
+      "plan_name": "Anthem Medicare Advantage (HMO-POS)",
+      "plan_id": "H3655-045-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3655-045-1/"
+    },
+    {
+      "plan_name": "Anthem Medicare Advantage (Regional PPO)",
+      "plan_id": "R5941-014-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R5941-014-0/"
+    },
+    {
+      "plan_name": "Anthem Medicare Advantage 3 (PPO)",
+      "plan_id": "H4036-025-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4036-025-0/"
+    },
+    {
+      "plan_name": "Anthem Veteran (PPO)",
+      "plan_id": "H4036-022-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4036-022-0/"
+    },
+    {
+      "plan_name": "Anthem Veteran (Regional PPO)",
+      "plan_id": "R5941-013-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R5941-013-0/"
+    },
+    {
+      "plan_name": "Devoted CHOICE EXTRA Ohio (PPO)",
+      "plan_id": "H2526-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2526-003-0/"
+    },
+    {
+      "plan_name": "Devoted CHOICE Ohio (PPO)",
+      "plan_id": "H2526-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2526-001-0/"
+    },
+    {
+      "plan_name": "Devoted CORE Ohio (HMO)",
+      "plan_id": "H2697-007-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2697-007-0/"
+    },
+    {
+      "plan_name": "Devoted GIVEBACK Ohio (HMO)",
+      "plan_id": "H2697-009-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2697-009-0/"
+    },
+    {
+      "plan_name": "Devoted LIBERTY CHOICE Ohio (PPO)",
+      "plan_id": "H2526-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2526-002-0/"
+    },
+    {
+      "plan_name": "Humana Full Access H5525-042 (PPO)",
+      "plan_id": "H5525-042-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5525-042-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-218-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-218-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-441-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-441-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback with Rx (PPO)",
+      "plan_id": "H5216-307-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-307-0/"
+    },
+    {
+      "plan_name": "Humana Value Plus H5525-041 (PPO)",
+      "plan_id": "H5525-041-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5525-041-0/"
+    },
+    {
+      "plan_name": "HumanaChoice Giveback H5216-309 (PPO)",
+      "plan_id": "H5216-309-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-309-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-023 (PPO)",
+      "plan_id": "H5216-023-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-023-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-285 (PPO)",
+      "plan_id": "H5216-285-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-285-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5525-030 (PPO)",
+      "plan_id": "H5525-030-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5525-030-0/"
+    },
+    {
+      "plan_name": "HumanaChoice R0110-015 (Regional PPO)",
+      "plan_id": "R0110-015-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R0110-015-0/"
+    },
+    {
+      "plan_name": "HumanaChoice R0110-016 (Regional PPO)",
+      "plan_id": "R0110-016-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R0110-016-0/"
+    },
+    {
+      "plan_name": "MedMutual Advantage Choice (HMO)",
+      "plan_id": "H6723-002-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6723-002-2/"
+    },
+    {
+      "plan_name": "MedMutual Advantage Classic (HMO)",
+      "plan_id": "H6723-001-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6723-001-2/"
+    },
+    {
+      "plan_name": "MedMutual Advantage Plus (HMO)",
+      "plan_id": "H6723-003-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6723-003-2/"
+    },
+    {
+      "plan_name": "MedMutual Advantage Preferred (PPO)",
+      "plan_id": "H4497-002-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4497-002-2/"
+    },
+    {
+      "plan_name": "MedMutual Advantage Premium (PPO)",
+      "plan_id": "H4497-003-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4497-003-2/"
+    },
+    {
+      "plan_name": "MedMutual Advantage Select (PPO)",
+      "plan_id": "H4497-001-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4497-001-2/"
+    },
+    {
+      "plan_name": "Mount Carmel MediGold Cash Back (HMO)",
+      "plan_id": "H3668-030-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3668-030-0/"
+    },
+    {
+      "plan_name": "Mount Carmel MediGold Glory No RX (HMO)",
+      "plan_id": "H3668-013-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3668-013-0/"
+    },
+    {
+      "plan_name": "Mount Carmel MediGold No Premium (HMO)",
+      "plan_id": "H3668-019-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3668-019-2/"
+    },
+    {
+      "plan_name": "Mount Carmel MediGold Plus (HMO)",
+      "plan_id": "H3668-023-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3668-023-0/"
+    },
+    {
+      "plan_name": "Mount Carmel MediGold Premier (HMO)",
+      "plan_id": "H3668-018-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3668-018-2/"
+    },
+    {
+      "plan_name": "Mount Carmel MediGold Premium Choice (PPO)",
+      "plan_id": "H1846-005-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1846-005-0/"
+    },
+    {
+      "plan_name": "Paramount Elite Courage (PPO)",
+      "plan_id": "H5232-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5232-002-0/"
+    },
+    {
+      "plan_name": "Paramount Elite Essential (HMO-POS)",
+      "plan_id": "H3653-024-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3653-024-0/"
+    },
+    {
+      "plan_name": "Paramount Elite Preferred (PPO)",
+      "plan_id": "H5232-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5232-001-0/"
+    },
+    {
+      "plan_name": "The Health Plan SecureCare - Option II (HMO)",
+      "plan_id": "H3672-013-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3672-013-0/"
+    },
+    {
+      "plan_name": "The Health Plan SecureCare Integrity Plan 3 (HMO)",
+      "plan_id": "H3672-014-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3672-014-0/"
+    },
+    {
+      "plan_name": "The Health Plan SecureChoice - Option II (PPO)",
+      "plan_id": "H8604-011-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8604-011-0/"
+    },
+    {
+      "plan_name": "The Health Plan SecureChoice Optimum (PPO)",
+      "plan_id": "H8604-014-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8604-014-1/"
+    },
+    {
+      "plan_name": "Wellcare Assist (HMO-POS)",
+      "plan_id": "H0908-004-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0908-004-0/"
+    },
+    {
+      "plan_name": "Wellcare Giveback (HMO-POS)",
+      "plan_id": "H0908-005-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0908-005-0/"
+    },
+    {
+      "plan_name": "Wellcare Simple (HMO-POS)",
+      "plan_id": "H0908-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0908-003-0/"
+    },
+    {
+      "plan_name": "Wellcare Simple Open (PPO)",
+      "plan_id": "H7169-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7169-001-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/ohio/adams/"
+}

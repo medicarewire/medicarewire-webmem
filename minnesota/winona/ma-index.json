@@ -1,0 +1,167 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Winona County, Minnesota",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Winona County, Minnesota. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:minnesota-winona",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage from UHC FG-0001 (PPO)",
+      "plan_id": "H2001-118-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2001-118-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC MN-0003 (PPO)",
+      "plan_id": "H2001-121-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2001-121-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC MN-0004 (PPO)",
+      "plan_id": "H2001-122-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2001-122-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Patriot No Rx FG-MA01 (PPO)",
+      "plan_id": "H2001-124-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2001-124-0/"
+    },
+    {
+      "plan_name": "Blue Cross Medicare Advantage Choice (PPO)",
+      "plan_id": "H5959-009-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5959-009-0/"
+    },
+    {
+      "plan_name": "Blue Cross Medicare Advantage Complete (PPO)",
+      "plan_id": "H5959-011-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5959-011-0/"
+    },
+    {
+      "plan_name": "Blue Cross Medicare Advantage Core (PPO)",
+      "plan_id": "H5959-012-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5959-012-0/"
+    },
+    {
+      "plan_name": "Blue Cross Medicare Advantage Freedom Blue (PPO)",
+      "plan_id": "H5959-018-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5959-018-0/"
+    },
+    {
+      "plan_name": "Gundersen MN Quartz Med Advantage Core D (w/Rx) (HMO)",
+      "plan_id": "H9834-006-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9834-006-0/"
+    },
+    {
+      "plan_name": "Gundersen MN Quartz Med Advantage Elite (HMO)",
+      "plan_id": "H9834-005-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9834-005-0/"
+    },
+    {
+      "plan_name": "Gundersen MN Quartz Med Advantage Elite D (w/Rx) (HMO)",
+      "plan_id": "H9834-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9834-001-0/"
+    },
+    {
+      "plan_name": "Gundersen MN Quartz Med Advantage Value (HMO)",
+      "plan_id": "H9834-004-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9834-004-0/"
+    },
+    {
+      "plan_name": "Gundersen MN Quartz Med Advantage Value D (w/Rx) (HMO)",
+      "plan_id": "H9834-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9834-003-0/"
+    },
+    {
+      "plan_name": "Humana Gold Choice H8145-006 (PFFS)",
+      "plan_id": "H8145-006-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8145-006-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-278-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-278-1/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-354-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-354-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-063 (PPO)",
+      "plan_id": "H5216-063-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-063-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-092 (PPO)",
+      "plan_id": "H5216-092-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-092-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-359 (PPO)",
+      "plan_id": "H5216-359-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-359-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-397 (PPO)",
+      "plan_id": "H5216-397-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-397-0/"
+    },
+    {
+      "plan_name": "Medica Advantage Solution H8889-004 (PPO)",
+      "plan_id": "H8889-004-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8889-004-0/"
+    },
+    {
+      "plan_name": "Medica Advantage Solution H8889-008 (PPO)",
+      "plan_id": "H8889-008-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8889-008-0/"
+    },
+    {
+      "plan_name": "Medica Advantage Solution H8889-009 (PPO)",
+      "plan_id": "H8889-009-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8889-009-0/"
+    },
+    {
+      "plan_name": "UCare Classic (HMO-POS)",
+      "plan_id": "H2459-021-3",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2459-021-3/"
+    },
+    {
+      "plan_name": "UCare Complete (HMO-POS)",
+      "plan_id": "H2459-026-4",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2459-026-4/"
+    },
+    {
+      "plan_name": "UCare Standard (HMO-POS)",
+      "plan_id": "H2459-024-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2459-024-0/"
+    },
+    {
+      "plan_name": "UCare Value (HMO-POS)",
+      "plan_id": "H2459-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2459-001-0/"
+    },
+    {
+      "plan_name": "UCare Value Plus (HMO-POS)",
+      "plan_id": "H2459-030-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2459-030-0/"
+    },
+    {
+      "plan_name": "UCare Your Choice (PPO)",
+      "plan_id": "H8070-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8070-001-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/minnesota/winona/"
+}

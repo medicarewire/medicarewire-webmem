@@ -1,0 +1,242 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Hidalgo County, Texas",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Hidalgo County, Texas. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:texas-hidalgo",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage from UHC TX-0004 (PPO)",
+      "plan_id": "H1278-010-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1278-010-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC TX-0014 (HMO-POS)",
+      "plan_id": "H4527-013-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4527-013-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Giveback from UHC TX-38 (HMO-POS)",
+      "plan_id": "H4527-051-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4527-051-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Patriot No Rx TX-MA01 (HMO-POS)",
+      "plan_id": "H4527-024-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4527-024-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Patriot No Rx TX-MA05 (PPO)",
+      "plan_id": "H1278-027-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1278-027-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Choice (PPO)",
+      "plan_id": "H3288-009-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3288-009-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Freedom (PPO)",
+      "plan_id": "H2293-017-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2293-017-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Premier (HMO)",
+      "plan_id": "H4523-027-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4523-027-0/"
+    },
+    {
+      "plan_name": "Blue Cross Medicare Advantage Balance (PPO)",
+      "plan_id": "H1666-023-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1666-023-0/"
+    },
+    {
+      "plan_name": "Blue Cross Medicare Advantage Basic (HMO)",
+      "plan_id": "H8133-005-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8133-005-0/"
+    },
+    {
+      "plan_name": "Blue Cross Medicare Advantage Choice Plus (PPO)",
+      "plan_id": "H1666-008-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1666-008-0/"
+    },
+    {
+      "plan_name": "Blue Cross Medicare Advantage Complete (PPO)",
+      "plan_id": "H4801-011-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4801-011-0/"
+    },
+    {
+      "plan_name": "Blue Cross Medicare Advantage Dental Premier (PPO)",
+      "plan_id": "H4801-016-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4801-016-0/"
+    },
+    {
+      "plan_name": "Blue Cross Medicare Advantage Health Choice (PPO)",
+      "plan_id": "H4801-018-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4801-018-0/"
+    },
+    {
+      "plan_name": "Blue Cross Medicare Advantage Optimum (PPO)",
+      "plan_id": "H1666-024-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1666-024-0/"
+    },
+    {
+      "plan_name": "Blue Cross Medicare Advantage Protect (PPO)",
+      "plan_id": "H4801-019-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4801-019-0/"
+    },
+    {
+      "plan_name": "Blue Cross Medicare Advantage Value (HMO)",
+      "plan_id": "H8554-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8554-001-0/"
+    },
+    {
+      "plan_name": "Cigna Courage Medicare (HMO)",
+      "plan_id": "H4513-009-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4513-009-0/"
+    },
+    {
+      "plan_name": "Cigna Preferred Full Savings Medicare (HMO)",
+      "plan_id": "H4513-092-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4513-092-0/"
+    },
+    {
+      "plan_name": "Cigna Preferred Medicare (HMO)",
+      "plan_id": "H4513-061-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4513-061-2/"
+    },
+    {
+      "plan_name": "Cigna Preferred Savings Medicare (HMO)",
+      "plan_id": "H4513-083-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4513-083-2/"
+    },
+    {
+      "plan_name": "Cigna True Choice Medicare (PPO)",
+      "plan_id": "H7849-039-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7849-039-0/"
+    },
+    {
+      "plan_name": "Humana Gold Choice H8145-084 (PFFS)",
+      "plan_id": "H8145-084-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8145-084-0/"
+    },
+    {
+      "plan_name": "Humana Gold Choice H8145-126 (PFFS)",
+      "plan_id": "H8145-126-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8145-126-0/"
+    },
+    {
+      "plan_name": "Humana Gold Plus H0028-046 (HMO)",
+      "plan_id": "H0028-046-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0028-046-0/"
+    },
+    {
+      "plan_name": "Humana Gold Plus H0783-002 (HMO)",
+      "plan_id": "H0783-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0783-002-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-128-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-128-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-348-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-348-0/"
+    },
+    {
+      "plan_name": "HumanaChoice Giveback H5216-350 (PPO)",
+      "plan_id": "H5216-350-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-350-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-043 (PPO)",
+      "plan_id": "H5216-043-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-043-1/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-360 (PPO)",
+      "plan_id": "H5216-360-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-360-0/"
+    },
+    {
+      "plan_name": "HumanaChoice R4182-001 (Regional PPO)",
+      "plan_id": "R4182-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R4182-001-0/"
+    },
+    {
+      "plan_name": "HumanaChoice R4182-003 (Regional PPO)",
+      "plan_id": "R4182-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R4182-003-0/"
+    },
+    {
+      "plan_name": "HumanaChoice R4182-004 (Regional PPO)",
+      "plan_id": "R4182-004-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R4182-004-0/"
+    },
+    {
+      "plan_name": "Prominence Beyond (HMO)",
+      "plan_id": "H7680-011-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7680-011-0/"
+    },
+    {
+      "plan_name": "Prominence Extra Help (HMO)",
+      "plan_id": "H7680-009-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7680-009-0/"
+    },
+    {
+      "plan_name": "Prominence Giveback (HMO)",
+      "plan_id": "H7680-014-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7680-014-0/"
+    },
+    {
+      "plan_name": "Prominence Plus (HMO)",
+      "plan_id": "H7680-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7680-002-0/"
+    },
+    {
+      "plan_name": "UHC Medicare Advantage TX-0030 (Regional PPO)",
+      "plan_id": "R6801-012-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R6801-012-0/"
+    },
+    {
+      "plan_name": "Wellcare Assist (HMO)",
+      "plan_id": "H5294-013-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5294-013-0/"
+    },
+    {
+      "plan_name": "Wellcare Patriot Simple (HMO)",
+      "plan_id": "H5294-014-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5294-014-0/"
+    },
+    {
+      "plan_name": "Wellcare Simple (HMO)",
+      "plan_id": "H5294-011-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5294-011-0/"
+    },
+    {
+      "plan_name": "Wellcare Simple Open (PPO)",
+      "plan_id": "H7323-007-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7323-007-0/"
+    },
+    {
+      "plan_name": "Wellcare Simple Rx Plus Open (PPO)",
+      "plan_id": "H7323-006-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7323-006-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/texas/hidalgo/"
+}

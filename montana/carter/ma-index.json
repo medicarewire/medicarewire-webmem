@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Carter County, Montana",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Carter County, Montana. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:montana-carter",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage Access from UHC MT-3 (PPO)",
+      "plan_id": "H8211-012-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8211-012-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC MT-0001 (PPO)",
+      "plan_id": "H8211-007-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8211-007-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC MT-0002 (PPO)",
+      "plan_id": "H8211-009-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8211-009-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Patriot No Rx MT-MA01 (PPO)",
+      "plan_id": "H8211-010-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8211-010-0/"
+    },
+    {
+      "plan_name": "UHC MedicareDirect Patriot No Rx PF-MA01 (PFFS)",
+      "plan_id": "H5435-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5435-001-0/"
+    },
+    {
+      "plan_name": "UHC MedicareDirect PF-0001 (PFFS)",
+      "plan_id": "H5435-024-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5435-024-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/montana/carter/"
+}

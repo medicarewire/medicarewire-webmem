@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Smith County, Kansas",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Smith County, Kansas. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:kansas-smith",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage from UHC KS-0001 (HMO-POS)",
+      "plan_id": "H2802-034-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2802-034-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC KS-0002 (HMO-POS)",
+      "plan_id": "H2802-035-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2802-035-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC KS-0003 (PPO)",
+      "plan_id": "H8768-024-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8768-024-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Patriot No Rx KS-MA01 (PPO)",
+      "plan_id": "H8768-025-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8768-025-0/"
+    },
+    {
+      "plan_name": "Humana Gold Choice H8145-006 (PFFS)",
+      "plan_id": "H8145-006-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8145-006-0/"
+    },
+    {
+      "plan_name": "Humana Gold Choice H8145-126 (PFFS)",
+      "plan_id": "H8145-126-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8145-126-0/"
+    },
+    {
+      "plan_name": "Medica Prime Solution Core (Cost)",
+      "plan_id": "H2450-046-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2450-046-0/"
+    },
+    {
+      "plan_name": "Medica Prime Solution Premier (Cost)",
+      "plan_id": "H2450-043-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2450-043-0/"
+    },
+    {
+      "plan_name": "Medica Prime Solution Thrift (Cost)",
+      "plan_id": "H2450-030-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2450-030-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/kansas/smith/"
+}

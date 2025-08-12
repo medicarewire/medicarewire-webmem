@@ -1,0 +1,212 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Meigs County, Tennessee",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Meigs County, Tennessee. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:tennessee-meigs",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage Access from UHC TN-7 (PPO)",
+      "plan_id": "H2001-086-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2001-086-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC TC-0002 (HMO-POS)",
+      "plan_id": "H5253-047-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5253-047-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC TC-0003 (HMO-POS)",
+      "plan_id": "H5253-048-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5253-048-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Giveback from UHC TC-4 (HMO-POS)",
+      "plan_id": "H5253-121-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5253-121-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Patriot No Rx TC-MA01 (HMO-POS)",
+      "plan_id": "H5253-113-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5253-113-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Eagle (PPO)",
+      "plan_id": "H5521-355-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-355-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Value Plus (HMO)",
+      "plan_id": "H3146-012-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3146-012-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Value Plus (PPO)",
+      "plan_id": "H5521-501-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-501-0/"
+    },
+    {
+      "plan_name": "BlueAdvantage Diamond (PPO)",
+      "plan_id": "H7917-010-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7917-010-0/"
+    },
+    {
+      "plan_name": "BlueAdvantage Extra (PPO)",
+      "plan_id": "H7917-041-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7917-041-0/"
+    },
+    {
+      "plan_name": "BlueAdvantage Freedom (PPO)",
+      "plan_id": "H7917-039-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7917-039-0/"
+    },
+    {
+      "plan_name": "BlueAdvantage Prime (PPO)",
+      "plan_id": "H7917-043-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7917-043-0/"
+    },
+    {
+      "plan_name": "BlueAdvantage Ruby (PPO)",
+      "plan_id": "H7917-014-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7917-014-0/"
+    },
+    {
+      "plan_name": "BlueAdvantage Sapphire (PPO)",
+      "plan_id": "H7917-030-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7917-030-0/"
+    },
+    {
+      "plan_name": "Cigna Courage Medicare (HMO)",
+      "plan_id": "H4513-033-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4513-033-0/"
+    },
+    {
+      "plan_name": "Cigna Preferred Medicare (HMO)",
+      "plan_id": "H4513-037-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4513-037-0/"
+    },
+    {
+      "plan_name": "Cigna True Choice Medicare (PPO)",
+      "plan_id": "H7849-133-3",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7849-133-3/"
+    },
+    {
+      "plan_name": "Devoted CHOICE GIVEBACK Tennessee (PPO)",
+      "plan_id": "H9231-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9231-002-0/"
+    },
+    {
+      "plan_name": "Devoted CHOICE Tennessee (PPO)",
+      "plan_id": "H9231-007-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9231-007-0/"
+    },
+    {
+      "plan_name": "Devoted CORE Tennessee (HMO)",
+      "plan_id": "H7605-009-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7605-009-0/"
+    },
+    {
+      "plan_name": "Humana Gold Plus H4461-035 (HMO)",
+      "plan_id": "H4461-035-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4461-035-0/"
+    },
+    {
+      "plan_name": "Humana Gold Plus H4461-040 (HMO)",
+      "plan_id": "H4461-040-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4461-040-0/"
+    },
+    {
+      "plan_name": "Humana Gold Plus H4461-041 (HMO)",
+      "plan_id": "H4461-041-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4461-041-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (HMO)",
+      "plan_id": "H4461-004-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4461-004-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-235-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-235-0/"
+    },
+    {
+      "plan_name": "Humana Value Plus H5216-180 (PPO)",
+      "plan_id": "H5216-180-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-180-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-097 (PPO)",
+      "plan_id": "H5216-097-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-097-0/"
+    },
+    {
+      "plan_name": "HumanaChoice R0110-017 (Regional PPO)",
+      "plan_id": "R0110-017-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R0110-017-0/"
+    },
+    {
+      "plan_name": "HumanaChoice R0110-018 (Regional PPO)",
+      "plan_id": "R0110-018-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R0110-018-0/"
+    },
+    {
+      "plan_name": "UHC Medicare Advantage TC-0001 (PPO)",
+      "plan_id": "H2001-104-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2001-104-0/"
+    },
+    {
+      "plan_name": "Wellcare Assist (HMO-POS)",
+      "plan_id": "H1416-042-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1416-042-0/"
+    },
+    {
+      "plan_name": "Wellcare Assist (HMO-POS)",
+      "plan_id": "H1416-083-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1416-083-0/"
+    },
+    {
+      "plan_name": "Wellcare Giveback (HMO-POS)",
+      "plan_id": "H1416-079-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1416-079-0/"
+    },
+    {
+      "plan_name": "Wellcare Patriot Giveback (HMO-POS)",
+      "plan_id": "H1416-061-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1416-061-0/"
+    },
+    {
+      "plan_name": "Wellcare Simple (HMO-POS)",
+      "plan_id": "H1416-077-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1416-077-0/"
+    },
+    {
+      "plan_name": "Wellpoint Extra Help (HMO-POS)",
+      "plan_id": "H5828-008-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5828-008-0/"
+    },
+    {
+      "plan_name": "Wellpoint Medicare Advantage (HMO-POS)",
+      "plan_id": "H5828-013-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5828-013-0/"
+    },
+    {
+      "plan_name": "Wellpoint Medicare Advantage 2 (HMO-POS)",
+      "plan_id": "H5828-016-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5828-016-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/tennessee/meigs/"
+}

@@ -1,0 +1,107 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Jefferson County, Idaho",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Jefferson County, Idaho. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:idaho-jefferson",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage from UHC ID-0007 (HMO-POS)",
+      "plan_id": "H4604-014-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4604-014-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC ID-0009 (HMO-POS)",
+      "plan_id": "H4604-022-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4604-022-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC ID-0011 (PPO)",
+      "plan_id": "H2406-113-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2406-113-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Patriot No Rx ID-MA01 (HMO-POS)",
+      "plan_id": "H4604-019-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4604-019-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-301-3",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-301-3/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-427-4",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-427-4/"
+    },
+    {
+      "plan_name": "Humana Value Plus H5216-293 (PPO)",
+      "plan_id": "H5216-293-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-293-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-048 (PPO)",
+      "plan_id": "H5216-048-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-048-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5525-054 (PPO)",
+      "plan_id": "H5525-054-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5525-054-0/"
+    },
+    {
+      "plan_name": "Secure Blue Courage (PPO)",
+      "plan_id": "H1302-004-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1302-004-0/"
+    },
+    {
+      "plan_name": "True Blue Rx (HMO)",
+      "plan_id": "H1350-030-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1350-030-0/"
+    },
+    {
+      "plan_name": "True Blue Rx Essentials (HMO)",
+      "plan_id": "H1350-026-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1350-026-0/"
+    },
+    {
+      "plan_name": "True Blue Rx Gem (HMO)",
+      "plan_id": "H1350-024-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1350-024-2/"
+    },
+    {
+      "plan_name": "True Blue Rx Option I (HMO)",
+      "plan_id": "H1350-028-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1350-028-0/"
+    },
+    {
+      "plan_name": "True Blue Rx Option II (HMO)",
+      "plan_id": "H1350-029-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1350-029-0/"
+    },
+    {
+      "plan_name": "True Blue Rx Preferred (HMO)",
+      "plan_id": "H1350-031-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1350-031-2/"
+    },
+    {
+      "plan_name": "True Blue Valor (HMO)",
+      "plan_id": "H1350-006-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1350-006-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/idaho/jefferson/"
+}

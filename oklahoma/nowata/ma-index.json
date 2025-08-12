@@ -1,0 +1,137 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Nowata County, Oklahoma",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Nowata County, Oklahoma. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:oklahoma-nowata",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage from UHC OK-0002 (HMO-POS)",
+      "plan_id": "H5253-172-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5253-172-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC OK-0004 (HMO-POS)",
+      "plan_id": "H5253-174-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5253-174-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC OK-0006 (PPO)",
+      "plan_id": "H8768-009-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8768-009-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Patriot No Rx OK-MA01 (PPO)",
+      "plan_id": "H8768-028-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8768-028-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Freedom Core (PPO)",
+      "plan_id": "H3288-020-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3288-020-0/"
+    },
+    {
+      "plan_name": "Blue Cross Medicare Advantage Balance (PPO)",
+      "plan_id": "H4801-023-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4801-023-0/"
+    },
+    {
+      "plan_name": "Blue Cross Medicare Advantage Basic (HMO)",
+      "plan_id": "H3979-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3979-001-0/"
+    },
+    {
+      "plan_name": "Blue Cross Medicare Advantage Classic (PPO)",
+      "plan_id": "H4801-007-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4801-007-0/"
+    },
+    {
+      "plan_name": "Blue Cross Medicare Advantage Dental Premier (PPO)",
+      "plan_id": "H4801-021-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4801-021-0/"
+    },
+    {
+      "plan_name": "Blue Cross Medicare Advantage Health Choice (PPO)",
+      "plan_id": "H4801-022-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4801-022-0/"
+    },
+    {
+      "plan_name": "Blue Cross Medicare Advantage Optimum (PPO)",
+      "plan_id": "H4801-024-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4801-024-0/"
+    },
+    {
+      "plan_name": "Blue Cross Medicare Advantage Protect (PPO)",
+      "plan_id": "H4801-020-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4801-020-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-140-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-140-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-329-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-329-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-081 (PPO)",
+      "plan_id": "H5216-081-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-081-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-083 (PPO)",
+      "plan_id": "H5216-083-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-083-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-316 (PPO)",
+      "plan_id": "H5216-316-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-316-1/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-337 (PPO)",
+      "plan_id": "H5216-337-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-337-1/"
+    },
+    {
+      "plan_name": "Senior Health Plan Platinum (HMO)",
+      "plan_id": "H3755-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3755-001-0/"
+    },
+    {
+      "plan_name": "Senior Health Plan Platinum Plus (HMO)",
+      "plan_id": "H3755-004-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3755-004-0/"
+    },
+    {
+      "plan_name": "Senior Health Plan Silver (HMO)",
+      "plan_id": "H3755-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3755-002-0/"
+    },
+    {
+      "plan_name": "Senior Health Plan Silver Plus (HMO)",
+      "plan_id": "H3755-005-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3755-005-0/"
+    },
+    {
+      "plan_name": "Senior Health Plan Silver Savings (HMO)",
+      "plan_id": "H3755-007-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3755-007-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/oklahoma/nowata/"
+}

@@ -1,0 +1,92 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Wicomico County, Maryland",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Wicomico County, Maryland. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:maryland-wicomico",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "Alterwood Advantage Choice (HMO)",
+      "plan_id": "H9306-008-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9306-008-1/"
+    },
+    {
+      "plan_name": "Alterwood Advantage Choice Plus (HMO)",
+      "plan_id": "H9306-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9306-002-0/"
+    },
+    {
+      "plan_name": "Alterwood Advantage Freedom (HMO)",
+      "plan_id": "H9306-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9306-003-0/"
+    },
+    {
+      "plan_name": "Alterwood Advantage Select (HMO)",
+      "plan_id": "H9306-009-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9306-009-1/"
+    },
+    {
+      "plan_name": "CareFirst BlueCross BlueShield Advantage Complete (PPO)",
+      "plan_id": "H7379-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7379-002-0/"
+    },
+    {
+      "plan_name": "CareFirst BlueCross BlueShield Advantage Essential (PPO)",
+      "plan_id": "H7379-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7379-001-0/"
+    },
+    {
+      "plan_name": "CareFirst BlueCross BlueShield Advantage Salute (PPO)",
+      "plan_id": "H7379-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7379-003-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-379-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-379-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-386-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-386-1/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-376 (PPO)",
+      "plan_id": "H5216-376-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-376-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-387 (PPO)",
+      "plan_id": "H5216-387-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-387-1/"
+    },
+    {
+      "plan_name": "Johns Hopkins Advantage MD (HMO)",
+      "plan_id": "H1225-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1225-001-0/"
+    },
+    {
+      "plan_name": "Johns Hopkins Advantage MD (PPO)",
+      "plan_id": "H3890-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3890-001-0/"
+    },
+    {
+      "plan_name": "Johns Hopkins Advantage MD Plus (PPO)",
+      "plan_id": "H3890-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3890-002-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/maryland/wicomico/"
+}

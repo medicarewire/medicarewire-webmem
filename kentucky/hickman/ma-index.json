@@ -1,0 +1,177 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Hickman County, Kentucky",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Hickman County, Kentucky. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:kentucky-hickman",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage Essentials from UHC KY-1 (HMO-POS)",
+      "plan_id": "H5253-099-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5253-099-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Extras from UHC KY-5 (HMO-POS)",
+      "plan_id": "H5253-128-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5253-128-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC KY-0002 (HMO-POS)",
+      "plan_id": "H5253-100-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5253-100-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC KY-0003 (PPO)",
+      "plan_id": "H8768-013-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8768-013-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Giveback from UHC KY-4 (HMO-POS)",
+      "plan_id": "H5253-127-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5253-127-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Patriot No Rx KY-MA01 (PPO)",
+      "plan_id": "H8768-020-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8768-020-0/"
+    },
+    {
+      "plan_name": "Anthem Medicare Advantage (HMO-POS)",
+      "plan_id": "H9525-013-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9525-013-1/"
+    },
+    {
+      "plan_name": "Anthem Medicare Advantage (PPO)",
+      "plan_id": "H4036-036-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4036-036-0/"
+    },
+    {
+      "plan_name": "Anthem Medicare Advantage (Regional PPO)",
+      "plan_id": "R4487-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R4487-001-0/"
+    },
+    {
+      "plan_name": "Anthem Medicare Advantage 2 (PPO)",
+      "plan_id": "H4036-035-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4036-035-0/"
+    },
+    {
+      "plan_name": "Anthem Medicare Advantage 4 (PPO)",
+      "plan_id": "H4036-038-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4036-038-0/"
+    },
+    {
+      "plan_name": "Anthem Veteran (PPO)",
+      "plan_id": "H4909-023-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4909-023-0/"
+    },
+    {
+      "plan_name": "Humana Gold Plus H5619-071 (HMO)",
+      "plan_id": "H5619-071-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5619-071-0/"
+    },
+    {
+      "plan_name": "Humana Gold Plus H5619-172 (HMO)",
+      "plan_id": "H5619-172-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5619-172-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-105-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-105-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-225-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-225-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-442-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-442-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback with Rx (PPO)",
+      "plan_id": "H5216-396-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-396-0/"
+    },
+    {
+      "plan_name": "HumanaChoice Giveback H5216-322 (PPO)",
+      "plan_id": "H5216-322-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-322-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-107 (PPO)",
+      "plan_id": "H5216-107-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-107-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-188 (PPO)",
+      "plan_id": "H5216-188-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-188-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-226 (PPO)",
+      "plan_id": "H5216-226-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-226-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-317 (PPO)",
+      "plan_id": "H5216-317-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-317-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5525-008 (PPO)",
+      "plan_id": "H5525-008-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5525-008-0/"
+    },
+    {
+      "plan_name": "HumanaChoice R0110-011 (Regional PPO)",
+      "plan_id": "R0110-011-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R0110-011-0/"
+    },
+    {
+      "plan_name": "HumanaChoice R0110-012 (Regional PPO)",
+      "plan_id": "R0110-012-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R0110-012-0/"
+    },
+    {
+      "plan_name": "Wellcare Assist (HMO-POS)",
+      "plan_id": "H9730-010-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9730-010-0/"
+    },
+    {
+      "plan_name": "Wellcare Giveback (HMO-POS)",
+      "plan_id": "H9730-007-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9730-007-0/"
+    },
+    {
+      "plan_name": "Wellcare Patriot Giveback Open (PPO)",
+      "plan_id": "H3975-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3975-002-0/"
+    },
+    {
+      "plan_name": "Wellcare Simple (HMO-POS)",
+      "plan_id": "H9730-009-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9730-009-0/"
+    },
+    {
+      "plan_name": "Wellcare Simple Open (PPO)",
+      "plan_id": "H3975-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3975-001-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/kentucky/hickman/"
+}

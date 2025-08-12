@@ -1,0 +1,217 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Plymouth County, Massachusetts",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Plymouth County, Massachusetts. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:massachusetts-plymouth",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage from UHC MA-0003 (HMO-POS)",
+      "plan_id": "H5253-157-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5253-157-2/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC MA-0006 (PPO)",
+      "plan_id": "H8768-055-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8768-055-2/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Patriot No Rx MA-MA01 (PPO)",
+      "plan_id": "H8768-045-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8768-045-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Discover (PPO)",
+      "plan_id": "H5521-451-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-451-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Eagle (PPO)",
+      "plan_id": "H5521-296-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-296-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Enhanced Select (PPO)",
+      "plan_id": "H5521-509-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-509-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Explorer (PPO)",
+      "plan_id": "H5521-159-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-159-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Value (HMO-POS)",
+      "plan_id": "H5793-018-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5793-018-0/"
+    },
+    {
+      "plan_name": "Erickson Advantage Freedom (HMO-POS)",
+      "plan_id": "H5652-006-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5652-006-0/"
+    },
+    {
+      "plan_name": "Erickson Advantage Liberty (HMO-POS)",
+      "plan_id": "H5652-008-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5652-008-0/"
+    },
+    {
+      "plan_name": "Erickson Advantage Liberty no Rx (HMO-POS)",
+      "plan_id": "H5652-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5652-002-0/"
+    },
+    {
+      "plan_name": "Erickson Advantage Signature (HMO-POS)",
+      "plan_id": "H5652-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5652-001-0/"
+    },
+    {
+      "plan_name": "eternalHealth Forever (HMO)",
+      "plan_id": "H1280-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1280-001-0/"
+    },
+    {
+      "plan_name": "eternalHealth Freedom (PPO)",
+      "plan_id": "H2694-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2694-001-0/"
+    },
+    {
+      "plan_name": "eternalHealth Give Back (PPO)",
+      "plan_id": "H2694-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2694-002-0/"
+    },
+    {
+      "plan_name": "Fallon Medicare Plus Blue (HMO)",
+      "plan_id": "H9001-031-18",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9001-031-18/"
+    },
+    {
+      "plan_name": "Fallon Medicare Plus Green (HMO)",
+      "plan_id": "H9001-030-18",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9001-030-18/"
+    },
+    {
+      "plan_name": "Fallon Medicare Plus Orange (HMO)",
+      "plan_id": "H9001-038-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9001-038-0/"
+    },
+    {
+      "plan_name": "Fallon Medicare Plus Saver No Rx (HMO)",
+      "plan_id": "H9001-039-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9001-039-0/"
+    },
+    {
+      "plan_name": "Mass General Brigham Advantage (PPO)",
+      "plan_id": "H9485-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9485-001-0/"
+    },
+    {
+      "plan_name": "Mass General Brigham Advantage Premier (PPO)",
+      "plan_id": "H9485-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9485-002-0/"
+    },
+    {
+      "plan_name": "Mass General Brigham Advantage Secure (HMO-POS)",
+      "plan_id": "H6847-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6847-001-0/"
+    },
+    {
+      "plan_name": "Mass General Brigham Advantage Signature (PPO)",
+      "plan_id": "H9485-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9485-003-0/"
+    },
+    {
+      "plan_name": "Medicare HMO Blue FlexRx (HMO-POS)",
+      "plan_id": "H2261-023-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2261-023-1/"
+    },
+    {
+      "plan_name": "Medicare HMO Blue PlusRx (HMO)",
+      "plan_id": "H2261-005-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2261-005-0/"
+    },
+    {
+      "plan_name": "Medicare HMO Blue SaverRx (HMO-POS)",
+      "plan_id": "H2261-024-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2261-024-0/"
+    },
+    {
+      "plan_name": "Medicare HMO Blue ValueRx (HMO)",
+      "plan_id": "H2261-022-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2261-022-1/"
+    },
+    {
+      "plan_name": "Medicare PPO Blue PlusRx (PPO)",
+      "plan_id": "H2230-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2230-002-0/"
+    },
+    {
+      "plan_name": "Medicare PPO Blue SaverRx (PPO)",
+      "plan_id": "H2230-017-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2230-017-0/"
+    },
+    {
+      "plan_name": "Medicare PPO Blue ValueRx (PPO)",
+      "plan_id": "H2230-018-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2230-018-1/"
+    },
+    {
+      "plan_name": "Tufts Medicare Preferred Access Rx (PPO)",
+      "plan_id": "H9907-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9907-001-0/"
+    },
+    {
+      "plan_name": "Tufts Medicare Preferred HMO Basic Rx (HMO)",
+      "plan_id": "H2256-026-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2256-026-2/"
+    },
+    {
+      "plan_name": "Tufts Medicare Preferred HMO Prime No Rx (HMO)",
+      "plan_id": "H2256-016-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2256-016-2/"
+    },
+    {
+      "plan_name": "Tufts Medicare Preferred HMO Prime Rx (HMO)",
+      "plan_id": "H2256-015-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2256-015-2/"
+    },
+    {
+      "plan_name": "Tufts Medicare Preferred HMO Prime Rx Plus (HMO)",
+      "plan_id": "H2256-001-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2256-001-2/"
+    },
+    {
+      "plan_name": "Tufts Medicare Preferred HMO Saver Rx (HMO)",
+      "plan_id": "H2256-028-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2256-028-0/"
+    },
+    {
+      "plan_name": "Tufts Medicare Preferred HMO Smart Saver Rx (HMO)",
+      "plan_id": "H2256-046-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2256-046-0/"
+    },
+    {
+      "plan_name": "Tufts Medicare Preferred HMO Value No Rx (HMO)",
+      "plan_id": "H2256-019-7",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2256-019-7/"
+    },
+    {
+      "plan_name": "Tufts Medicare Preferred HMO Value Rx (HMO)",
+      "plan_id": "H2256-018-7",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2256-018-7/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/massachusetts/plymouth/"
+}

@@ -1,0 +1,167 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Edgar County, Illinois",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Edgar County, Illinois. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:illinois-edgar",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage from UHC IA-0002 (HMO-POS)",
+      "plan_id": "H5253-108-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5253-108-1/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC IL-0003 (PPO)",
+      "plan_id": "H8768-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8768-003-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC IL-6 (PPO)",
+      "plan_id": "H8768-011-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8768-011-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Patriot No Rx IL-MA01 (PPO)",
+      "plan_id": "H8768-019-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8768-019-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Eagle (PPO)",
+      "plan_id": "H7301-023-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7301-023-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Premier (PPO)",
+      "plan_id": "H7301-009-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7301-009-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Value (PPO)",
+      "plan_id": "H7301-007-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7301-007-0/"
+    },
+    {
+      "plan_name": "Blue Cross Medicare Advantage Basic (HMO)",
+      "plan_id": "H3822-012-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3822-012-0/"
+    },
+    {
+      "plan_name": "Blue Cross Medicare Advantage Classic (PPO)",
+      "plan_id": "H8634-017-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8634-017-0/"
+    },
+    {
+      "plan_name": "Blue Cross Medicare Advantage Dental Premier (PPO)",
+      "plan_id": "H8634-021-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8634-021-0/"
+    },
+    {
+      "plan_name": "Blue Cross Medicare Advantage Health Choice (PPO)",
+      "plan_id": "H8634-018-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8634-018-0/"
+    },
+    {
+      "plan_name": "Blue Cross Medicare Advantage Protect (PPO)",
+      "plan_id": "H8634-019-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8634-019-0/"
+    },
+    {
+      "plan_name": "Health Alliance Medicare HMO 20 Rx (HMO)",
+      "plan_id": "H1463-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1463-003-0/"
+    },
+    {
+      "plan_name": "Health Alliance Medicare HMO Basic (HMO)",
+      "plan_id": "H1463-008-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1463-008-0/"
+    },
+    {
+      "plan_name": "Health Alliance Medicare POS 10 Rx (HMO-POS)",
+      "plan_id": "H1463-019-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1463-019-0/"
+    },
+    {
+      "plan_name": "Health Alliance Medicare POS Basic Rx (HMO-POS)",
+      "plan_id": "H1463-015-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1463-015-0/"
+    },
+    {
+      "plan_name": "Health Alliance Medicare POS Choice Rx (HMO-POS)",
+      "plan_id": "H1463-044-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1463-044-0/"
+    },
+    {
+      "plan_name": "Humana Gold Choice H8145-126 (PFFS)",
+      "plan_id": "H8145-126-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8145-126-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-258-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-258-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-355-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-355-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (Regional PPO)",
+      "plan_id": "R5361-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R5361-001-0/"
+    },
+    {
+      "plan_name": "HumanaChoice Giveback H5216-403 (PPO)",
+      "plan_id": "H5216-403-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-403-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-399 (PPO)",
+      "plan_id": "H5216-399-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-399-0/"
+    },
+    {
+      "plan_name": "HumanaChoice R5361-002 (Regional PPO)",
+      "plan_id": "R5361-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R5361-002-0/"
+    },
+    {
+      "plan_name": "Wellcare Giveback Open (PPO)",
+      "plan_id": "H6713-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6713-002-0/"
+    },
+    {
+      "plan_name": "Wellcare Patriot Giveback Open (PPO)",
+      "plan_id": "H6713-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6713-003-0/"
+    },
+    {
+      "plan_name": "Wellcare Simple Essential (HMO)",
+      "plan_id": "H5779-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5779-002-0/"
+    },
+    {
+      "plan_name": "Wellcare Simple Essential Value (HMO)",
+      "plan_id": "H5779-009-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5779-009-0/"
+    },
+    {
+      "plan_name": "Wellcare Simple Open (PPO)",
+      "plan_id": "H6713-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6713-001-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/illinois/edgar/"
+}

@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Divide County, North Dakota",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Divide County, North Dakota. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:north-dakota-divide",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "NextBlue Classic PPO (PPO)",
+      "plan_id": "H6202-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6202-001-0/"
+    },
+    {
+      "plan_name": "NextBlue Freedom PPO (PPO)",
+      "plan_id": "H6202-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6202-003-0/"
+    },
+    {
+      "plan_name": "NextBlue Premium PPO (PPO)",
+      "plan_id": "H6202-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6202-002-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/north-dakota/divide/"
+}

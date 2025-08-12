@@ -1,0 +1,152 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Page County, Virginia",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Page County, Virginia. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:virginia-page",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage from UHC VA-0006 (PPO)",
+      "plan_id": "H2001-098-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2001-098-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC VA-0018 (PPO)",
+      "plan_id": "H2406-125-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2406-125-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Patriot No Rx VA-MA01 (PPO)",
+      "plan_id": "H2001-099-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2001-099-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Choice (PPO)",
+      "plan_id": "H5521-027-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-027-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Eagle (PPO)",
+      "plan_id": "H5521-322-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-322-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Select (HMO-POS)",
+      "plan_id": "H3931-143-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3931-143-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Value (HMO-POS)",
+      "plan_id": "H3931-162-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3931-162-0/"
+    },
+    {
+      "plan_name": "Anthem Extra Help (HMO-POS)",
+      "plan_id": "H3447-028-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3447-028-0/"
+    },
+    {
+      "plan_name": "Anthem Medicare Advantage (PPO)",
+      "plan_id": "H4909-014-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4909-014-0/"
+    },
+    {
+      "plan_name": "Anthem Medicare Advantage 3 (HMO-POS)",
+      "plan_id": "H3447-050-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3447-050-0/"
+    },
+    {
+      "plan_name": "Anthem Veteran (PPO)",
+      "plan_id": "H4909-020-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4909-020-0/"
+    },
+    {
+      "plan_name": "Humana Full Access R0110-005 (Regional PPO)",
+      "plan_id": "R0110-005-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R0110-005-0/"
+    },
+    {
+      "plan_name": "Humana Gold Plus H5619-047 (HMO)",
+      "plan_id": "H5619-047-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5619-047-0/"
+    },
+    {
+      "plan_name": "Humana Gold Plus H6622-083 (HMO)",
+      "plan_id": "H6622-083-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6622-083-0/"
+    },
+    {
+      "plan_name": "Humana Gold Plus H6622-091 (HMO)",
+      "plan_id": "H6622-091-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6622-091-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-310-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-310-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (Regional PPO)",
+      "plan_id": "R0110-006-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R0110-006-0/"
+    },
+    {
+      "plan_name": "HumanaChoice Giveback H5216-308 (PPO)",
+      "plan_id": "H5216-308-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-308-0/"
+    },
+    {
+      "plan_name": "HumanaChoice Giveback H5216-406 (PPO)",
+      "plan_id": "H5216-406-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-406-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-027 (PPO)",
+      "plan_id": "H5216-027-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-027-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-152 (PPO)",
+      "plan_id": "H5216-152-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-152-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-363 (PPO)",
+      "plan_id": "H5216-363-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-363-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-408 (PPO)",
+      "plan_id": "H5216-408-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-408-0/"
+    },
+    {
+      "plan_name": "HumanaChoice R0110-004 (Regional PPO)",
+      "plan_id": "R0110-004-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R0110-004-0/"
+    },
+    {
+      "plan_name": "Sentara Medicare Salute (HMO)",
+      "plan_id": "H2563-014-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2563-014-0/"
+    },
+    {
+      "plan_name": "Sentara Medicare Value (HMO)",
+      "plan_id": "H2563-008-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2563-008-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/virginia/page/"
+}

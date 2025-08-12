@@ -1,0 +1,212 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Grant County, Kentucky",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Grant County, Kentucky. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:kentucky-grant",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage Essentials from UHC OH-7 (HMO-POS)",
+      "plan_id": "H5253-125-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5253-125-1/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Extras from UHC OH-13 (HMO-POS)",
+      "plan_id": "H5253-134-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5253-134-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC KY-0003 (PPO)",
+      "plan_id": "H8768-013-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8768-013-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC OH-0001 (HMO-POS)",
+      "plan_id": "H5253-051-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5253-051-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC OH-0003 (HMO-POS)",
+      "plan_id": "H5253-109-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5253-109-2/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Giveback from UHC KY-4 (HMO-POS)",
+      "plan_id": "H5253-127-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5253-127-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Patriot No Rx KY-MA01 (PPO)",
+      "plan_id": "H8768-020-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8768-020-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Eagle (PPO)",
+      "plan_id": "H5521-488-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-488-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Premier (HMO-POS)",
+      "plan_id": "H0628-023-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0628-023-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare SmartFit (PPO)",
+      "plan_id": "H5521-442-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-442-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Value (PPO)",
+      "plan_id": "H5521-085-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-085-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Value Plus (PPO)",
+      "plan_id": "H5521-490-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-490-0/"
+    },
+    {
+      "plan_name": "Anthem Medicare Advantage (HMO-POS)",
+      "plan_id": "H9525-013-4",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9525-013-4/"
+    },
+    {
+      "plan_name": "Anthem Medicare Advantage (PPO)",
+      "plan_id": "H4036-036-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4036-036-0/"
+    },
+    {
+      "plan_name": "Anthem Medicare Advantage (Regional PPO)",
+      "plan_id": "R4487-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R4487-001-0/"
+    },
+    {
+      "plan_name": "Anthem Medicare Advantage 2 (PPO)",
+      "plan_id": "H4036-035-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4036-035-0/"
+    },
+    {
+      "plan_name": "Anthem Medicare Advantage 3 (PPO)",
+      "plan_id": "H4036-034-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4036-034-0/"
+    },
+    {
+      "plan_name": "Anthem Veteran (PPO)",
+      "plan_id": "H4909-023-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4909-023-0/"
+    },
+    {
+      "plan_name": "Cigna Preferred Medicare (HMO)",
+      "plan_id": "H0672-013-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0672-013-0/"
+    },
+    {
+      "plan_name": "Cigna Preferred Plus Medicare (HMO)",
+      "plan_id": "H0672-014-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0672-014-0/"
+    },
+    {
+      "plan_name": "Cigna Preferred Savings Medicare (HMO)",
+      "plan_id": "H0672-017-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0672-017-0/"
+    },
+    {
+      "plan_name": "Cigna True Choice Courage Medicare (PPO)",
+      "plan_id": "H7849-089-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7849-089-0/"
+    },
+    {
+      "plan_name": "Cigna True Choice Medicare (PPO)",
+      "plan_id": "H7849-088-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7849-088-0/"
+    },
+    {
+      "plan_name": "Devoted CHOICE GIVEBACK Kentucky (PPO)",
+      "plan_id": "H5718-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5718-002-0/"
+    },
+    {
+      "plan_name": "Devoted CHOICE Kentucky (PPO)",
+      "plan_id": "H5718-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5718-003-0/"
+    },
+    {
+      "plan_name": "Humana Community (HMO)",
+      "plan_id": "H0292-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0292-001-0/"
+    },
+    {
+      "plan_name": "Humana Gold Plus H0292-003 (HMO)",
+      "plan_id": "H0292-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0292-003-0/"
+    },
+    {
+      "plan_name": "Humana Gold Plus H6622-021 (HMO-POS)",
+      "plan_id": "H6622-021-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6622-021-1/"
+    },
+    {
+      "plan_name": "Humana Gold Plus H6622-055 (HMO)",
+      "plan_id": "H6622-055-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6622-055-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback with Rx (PPO)",
+      "plan_id": "H5216-396-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-396-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5525-008 (PPO)",
+      "plan_id": "H5525-008-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5525-008-0/"
+    },
+    {
+      "plan_name": "HumanaChoice R0110-011 (Regional PPO)",
+      "plan_id": "R0110-011-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R0110-011-0/"
+    },
+    {
+      "plan_name": "HumanaChoice R0110-012 (Regional PPO)",
+      "plan_id": "R0110-012-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R0110-012-0/"
+    },
+    {
+      "plan_name": "Wellcare Assist (HMO-POS)",
+      "plan_id": "H9730-010-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9730-010-0/"
+    },
+    {
+      "plan_name": "Wellcare Giveback (HMO-POS)",
+      "plan_id": "H9730-007-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9730-007-0/"
+    },
+    {
+      "plan_name": "Wellcare Patriot Giveback Open (PPO)",
+      "plan_id": "H3975-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3975-002-0/"
+    },
+    {
+      "plan_name": "Wellcare Simple (HMO-POS)",
+      "plan_id": "H9730-009-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9730-009-0/"
+    },
+    {
+      "plan_name": "Wellcare Simple Open (PPO)",
+      "plan_id": "H3975-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3975-001-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/kentucky/grant/"
+}

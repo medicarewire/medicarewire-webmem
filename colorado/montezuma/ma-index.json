@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Montezuma County, Colorado",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Montezuma County, Colorado. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:colorado-montezuma",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "Cigna Preferred Medicare (HMO)",
+      "plan_id": "H0672-008-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0672-008-0/"
+    },
+    {
+      "plan_name": "Cigna Premier Medicare (HMO-POS)",
+      "plan_id": "H0672-022-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0672-022-0/"
+    },
+    {
+      "plan_name": "Humana Full Access H5216-333 (PPO)",
+      "plan_id": "H5216-333-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-333-0/"
+    },
+    {
+      "plan_name": "Humana Value Plus H5216-195 (PPO)",
+      "plan_id": "H5216-195-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-195-0/"
+    },
+    {
+      "plan_name": "HumanaChoice Giveback H5216-435 (PPO)",
+      "plan_id": "H5216-435-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-435-2/"
+    },
+    {
+      "plan_name": "UHC Rocky Mountain Medicare Advantage CO-003P (HMO-POS)",
+      "plan_id": "H2582-004-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2582-004-0/"
+    },
+    {
+      "plan_name": "UHC Rocky Mountain Medicare Advantage CO-004P (HMO-POS)",
+      "plan_id": "H2582-005-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2582-005-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/colorado/montezuma/"
+}

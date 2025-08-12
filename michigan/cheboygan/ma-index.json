@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Cheboygan County, Michigan",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Cheboygan County, Michigan. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:michigan-cheboygan",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "BCN Advantage Elements (HMO-POS)",
+      "plan_id": "H5883-001-3",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5883-001-3/"
+    },
+    {
+      "plan_name": "BCN Advantage HMO-POS Classic (HMO-POS)",
+      "plan_id": "H5883-002-3",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5883-002-3/"
+    },
+    {
+      "plan_name": "BCN Advantage HMO-POS Prestige (HMO-POS)",
+      "plan_id": "H5883-003-3",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5883-003-3/"
+    },
+    {
+      "plan_name": "BCN Advantage HMO-POS Prime Value (HMO-POS)",
+      "plan_id": "H5883-014-3",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5883-014-3/"
+    },
+    {
+      "plan_name": "Humana Full Access Giveback H5216-306 (PPO)",
+      "plan_id": "H5216-306-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-306-0/"
+    },
+    {
+      "plan_name": "Humana Full Access H5216-380 (PPO)",
+      "plan_id": "H5216-380-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-380-0/"
+    },
+    {
+      "plan_name": "Humana Full Access H5216-384 (PPO)",
+      "plan_id": "H5216-384-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-384-0/"
+    },
+    {
+      "plan_name": "Humana Full Access R0110-014 (Regional PPO)",
+      "plan_id": "R0110-014-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R0110-014-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-190-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-190-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback with Rx (PPO)",
+      "plan_id": "H5216-305-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-305-0/"
+    },
+    {
+      "plan_name": "Humana Value Plus H5216-382 (PPO)",
+      "plan_id": "H5216-382-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-382-0/"
+    },
+    {
+      "plan_name": "HumanaChoice R0110-013 (Regional PPO)",
+      "plan_id": "R0110-013-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R0110-013-0/"
+    },
+    {
+      "plan_name": "McLaren Medicare Inspire (HMO)",
+      "plan_id": "H6322-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6322-001-0/"
+    },
+    {
+      "plan_name": "McLaren Medicare Inspire Flex (HMO-POS)",
+      "plan_id": "H6322-003-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6322-003-1/"
+    },
+    {
+      "plan_name": "McLaren Medicare Inspire Plus (HMO)",
+      "plan_id": "H6322-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6322-002-0/"
+    },
+    {
+      "plan_name": "Medicare Plus Blue + Meijer (PPO)",
+      "plan_id": "H9572-007-3",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9572-007-3/"
+    },
+    {
+      "plan_name": "Medicare Plus Blue PPO Assure (PPO)",
+      "plan_id": "H9572-003-3",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9572-003-3/"
+    },
+    {
+      "plan_name": "Medicare Plus Blue PPO Essential (PPO)",
+      "plan_id": "H9572-004-3",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9572-004-3/"
+    },
+    {
+      "plan_name": "Medicare Plus Blue PPO Part B Credit (PPO)",
+      "plan_id": "H9572-006-3",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9572-006-3/"
+    },
+    {
+      "plan_name": "Medicare Plus Blue PPO Signature (PPO)",
+      "plan_id": "H9572-001-3",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9572-001-3/"
+    },
+    {
+      "plan_name": "Medicare Plus Blue PPO Vitality (PPO)",
+      "plan_id": "H9572-002-3",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9572-002-3/"
+    },
+    {
+      "plan_name": "PriorityMedicare (HMO-POS)",
+      "plan_id": "H2320-028-4",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2320-028-4/"
+    },
+    {
+      "plan_name": "PriorityMedicare Key (HMO-POS)",
+      "plan_id": "H2320-022-4",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2320-022-4/"
+    },
+    {
+      "plan_name": "PriorityMedicare Merit (PPO)",
+      "plan_id": "H4875-016-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4875-016-2/"
+    },
+    {
+      "plan_name": "PriorityMedicare Thrive (PPO)",
+      "plan_id": "H4875-024-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4875-024-2/"
+    },
+    {
+      "plan_name": "PriorityMedicare Thrive Plus (PPO)",
+      "plan_id": "H4875-018-4",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4875-018-4/"
+    },
+    {
+      "plan_name": "PriorityMedicare Value (HMO-POS)",
+      "plan_id": "H2320-029-4",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2320-029-4/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/michigan/cheboygan/"
+}

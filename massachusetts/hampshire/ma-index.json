@@ -1,0 +1,187 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Hampshire County, Massachusetts",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Hampshire County, Massachusetts. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:massachusetts-hampshire",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage CareFlex from UHC MA-9 (HMO-POS)",
+      "plan_id": "H5253-159-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5253-159-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC MA-0003 (HMO-POS)",
+      "plan_id": "H5253-157-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5253-157-1/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC MA-0006 (PPO)",
+      "plan_id": "H8768-055-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8768-055-1/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Patriot No Rx MA-MA01 (PPO)",
+      "plan_id": "H8768-045-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8768-045-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Discover (PPO)",
+      "plan_id": "H5521-450-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-450-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Eagle (PPO)",
+      "plan_id": "H5521-296-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-296-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Enhanced Select (PPO)",
+      "plan_id": "H5521-509-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-509-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Explorer (PPO)",
+      "plan_id": "H5521-160-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-160-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Value (HMO-POS)",
+      "plan_id": "H5793-014-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5793-014-0/"
+    },
+    {
+      "plan_name": "Fallon Medicare Plus Blue (HMO)",
+      "plan_id": "H9001-031-16",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9001-031-16/"
+    },
+    {
+      "plan_name": "Fallon Medicare Plus Green (HMO)",
+      "plan_id": "H9001-030-16",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9001-030-16/"
+    },
+    {
+      "plan_name": "Fallon Medicare Plus Orange (HMO)",
+      "plan_id": "H9001-038-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9001-038-0/"
+    },
+    {
+      "plan_name": "Fallon Medicare Plus Saver No Rx (HMO)",
+      "plan_id": "H9001-039-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9001-039-0/"
+    },
+    {
+      "plan_name": "Health New England Medicare Basic No Rx (HMO)",
+      "plan_id": "H8578-009-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8578-009-0/"
+    },
+    {
+      "plan_name": "Health New England Medicare Compass (PPO)",
+      "plan_id": "H2737-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2737-001-0/"
+    },
+    {
+      "plan_name": "Health New England Medicare Plus (HMO)",
+      "plan_id": "H8578-004-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8578-004-0/"
+    },
+    {
+      "plan_name": "Health New England Medicare Premium (HMO)",
+      "plan_id": "H8578-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8578-001-0/"
+    },
+    {
+      "plan_name": "Health New England Medicare Premium No Rx (HMO)",
+      "plan_id": "H8578-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8578-003-0/"
+    },
+    {
+      "plan_name": "Health New England Medicare Value (HMO)",
+      "plan_id": "H8578-012-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8578-012-0/"
+    },
+    {
+      "plan_name": "Medicare HMO Blue FlexRx (HMO-POS)",
+      "plan_id": "H2261-023-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2261-023-1/"
+    },
+    {
+      "plan_name": "Medicare HMO Blue PlusRx (HMO)",
+      "plan_id": "H2261-005-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2261-005-0/"
+    },
+    {
+      "plan_name": "Medicare HMO Blue SaverRx (HMO-POS)",
+      "plan_id": "H2261-024-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2261-024-0/"
+    },
+    {
+      "plan_name": "Medicare HMO Blue ValueRx (HMO)",
+      "plan_id": "H2261-022-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2261-022-1/"
+    },
+    {
+      "plan_name": "Medicare PPO Blue PlusRx (PPO)",
+      "plan_id": "H2230-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2230-002-0/"
+    },
+    {
+      "plan_name": "Medicare PPO Blue SaverRx (PPO)",
+      "plan_id": "H2230-017-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2230-017-0/"
+    },
+    {
+      "plan_name": "Medicare PPO Blue ValueRx (PPO)",
+      "plan_id": "H2230-018-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2230-018-1/"
+    },
+    {
+      "plan_name": "Tufts Medicare Preferred Access Rx (PPO)",
+      "plan_id": "H9907-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9907-001-0/"
+    },
+    {
+      "plan_name": "Tufts Medicare Preferred HMO Basic Rx (HMO)",
+      "plan_id": "H2256-026-3",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2256-026-3/"
+    },
+    {
+      "plan_name": "Tufts Medicare Preferred HMO Prime Rx (HMO)",
+      "plan_id": "H2256-015-6",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2256-015-6/"
+    },
+    {
+      "plan_name": "Tufts Medicare Preferred HMO Prime Rx Plus (HMO)",
+      "plan_id": "H2256-001-6",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2256-001-6/"
+    },
+    {
+      "plan_name": "Tufts Medicare Preferred HMO Saver Rx (HMO)",
+      "plan_id": "H2256-028-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2256-028-0/"
+    },
+    {
+      "plan_name": "Tufts Medicare Preferred HMO Smart Saver Rx (HMO)",
+      "plan_id": "H2256-046-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2256-046-0/"
+    },
+    {
+      "plan_name": "Tufts Medicare Preferred HMO Value Rx (HMO)",
+      "plan_id": "H2256-018-8",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2256-018-8/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/massachusetts/hampshire/"
+}

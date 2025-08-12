@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Waldo County, Maine",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Waldo County, Maine. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:maine-waldo",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage from UHC ME-0002 (PPO)",
+      "plan_id": "H2001-083-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2001-083-2/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC MH-0001 (Regional PPO)",
+      "plan_id": "R3444-024-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R3444-024-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Patriot No Rx ME-MA01 (PPO)",
+      "plan_id": "H2001-021-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2001-021-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Eagle (PPO)",
+      "plan_id": "H5521-296-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-296-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Value (HMO-POS)",
+      "plan_id": "H3597-009-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3597-009-0/"
+    },
+    {
+      "plan_name": "Anthem I MaineHealth Advantage Access (PPO)",
+      "plan_id": "H9219-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9219-001-0/"
+    },
+    {
+      "plan_name": "Anthem I MaineHealth Advantage Choice (HMO-POS)",
+      "plan_id": "H9065-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9065-003-0/"
+    },
+    {
+      "plan_name": "Anthem I MaineHealth Advantage Extra (HMO-POS)",
+      "plan_id": "H9065-006-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9065-006-0/"
+    },
+    {
+      "plan_name": "Anthem I MaineHealth Advantage Plus (HMO-POS)",
+      "plan_id": "H9065-008-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9065-008-0/"
+    },
+    {
+      "plan_name": "Anthem I MaineHealth Advantage Veteran (PPO)",
+      "plan_id": "H9219-004-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9219-004-0/"
+    },
+    {
+      "plan_name": "Humana Gold Plus Giveback H5619-066 (HMO)",
+      "plan_id": "H5619-066-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5619-066-0/"
+    },
+    {
+      "plan_name": "Humana Gold Plus H5619-001 (HMO)",
+      "plan_id": "H5619-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5619-001-0/"
+    },
+    {
+      "plan_name": "Humana Gold Plus H5619-137 (HMO)",
+      "plan_id": "H5619-137-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5619-137-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-059-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-059-0/"
+    },
+    {
+      "plan_name": "HumanaChoice Giveback H5216-138 (PPO)",
+      "plan_id": "H5216-138-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-138-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-175 (PPO)",
+      "plan_id": "H5216-175-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-175-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-177 (PPO)",
+      "plan_id": "H5216-177-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-177-0/"
+    },
+    {
+      "plan_name": "Martin\\'s Point Generations Advantage Alliance (HMO)",
+      "plan_id": "H5591-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5591-003-0/"
+    },
+    {
+      "plan_name": "Martin\\'s Point Generations Advantage Prime (HMO-POS)",
+      "plan_id": "H5591-015-1",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5591-015-1/"
+    },
+    {
+      "plan_name": "Martin\\'s Point Generations Advantage Select (PPO)",
+      "plan_id": "H1365-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1365-001-0/"
+    },
+    {
+      "plan_name": "Martin\\'s Point Generations Advantage Value Plus (HMO-POS)",
+      "plan_id": "H5591-009-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5591-009-0/"
+    },
+    {
+      "plan_name": "UHC Northern Light Health ME-0001 (HMO-POS)",
+      "plan_id": "H5253-162-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5253-162-2/"
+    },
+    {
+      "plan_name": "Wellcare Advantage Simple (PFFS)",
+      "plan_id": "H2816-040-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2816-040-0/"
+    },
+    {
+      "plan_name": "Wellcare Giveback (HMO-POS)",
+      "plan_id": "H9364-004-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9364-004-0/"
+    },
+    {
+      "plan_name": "Wellcare Patriot Giveback Open (PPO)",
+      "plan_id": "H2775-116-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2775-116-0/"
+    },
+    {
+      "plan_name": "Wellcare Simple (HMO-POS)",
+      "plan_id": "H9364-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9364-001-0/"
+    },
+    {
+      "plan_name": "Wellcare Simple Open (PPO)",
+      "plan_id": "H2775-109-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2775-109-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/maine/waldo/"
+}

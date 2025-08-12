@@ -1,0 +1,187 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Nye County, Nevada",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Nye County, Nevada. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:nevada-nye",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage Essentials ValueRx NV-5 (HMO-POS)",
+      "plan_id": "H0609-038-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0609-038-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Extras ValueRx NV-10 (HMO-POS)",
+      "plan_id": "H0609-075-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0609-075-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC NV-0001 (HMO-POS)",
+      "plan_id": "H0609-028-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0609-028-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC NV-0002 (HMO-POS)",
+      "plan_id": "H0609-031-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0609-031-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC NV-0007 (PPO)",
+      "plan_id": "H2001-125-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2001-125-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Giveback from UHC NV-8 (PPO)",
+      "plan_id": "H2001-127-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2001-127-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Patriot No Rx NV-MA01 (PPO)",
+      "plan_id": "H2001-126-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2001-126-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Choice (PPO)",
+      "plan_id": "H5521-055-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-055-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Eagle (PPO)",
+      "plan_id": "H5521-353-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-353-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Elite (PPO)",
+      "plan_id": "H5521-299-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-299-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Platinum (PPO)",
+      "plan_id": "H5521-557-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-557-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Premier (HMO-POS)",
+      "plan_id": "H4711-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4711-001-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Prime (HMO-POS)",
+      "plan_id": "H4711-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4711-002-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Prime Plus (HMO-POS)",
+      "plan_id": "H3931-151-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3931-151-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Select (HMO-POS)",
+      "plan_id": "H3931-094-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3931-094-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Select (PPO)",
+      "plan_id": "H5521-022-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-022-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Value Plus (HMO-POS)",
+      "plan_id": "H3931-157-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3931-157-0/"
+    },
+    {
+      "plan_name": "Cigna Preferred Savings Medicare (HMO)",
+      "plan_id": "H7389-008-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H7389-008-0/"
+    },
+    {
+      "plan_name": "Humana Gold Plus Giveback H6622-082 (HMO)",
+      "plan_id": "H6622-082-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6622-082-0/"
+    },
+    {
+      "plan_name": "Humana Gold Plus H6622-028 (HMO)",
+      "plan_id": "H6622-028-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6622-028-0/"
+    },
+    {
+      "plan_name": "Humana Gold Plus H6622-056 (HMO)",
+      "plan_id": "H6622-056-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H6622-056-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5216-216-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-216-0/"
+    },
+    {
+      "plan_name": "HumanaChoice Giveback H5216-141 (PPO)",
+      "plan_id": "H5216-141-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-141-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-037 (PPO)",
+      "plan_id": "H5216-037-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-037-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5216-281 (PPO)",
+      "plan_id": "H5216-281-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-281-0/"
+    },
+    {
+      "plan_name": "SCAN Classic (HMO)",
+      "plan_id": "H0978-001-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0978-001-0/"
+    },
+    {
+      "plan_name": "SCAN Compass (HMO)",
+      "plan_id": "H0978-009-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0978-009-0/"
+    },
+    {
+      "plan_name": "Select Health Medicare + Kroger (HMO)",
+      "plan_id": "H1994-021-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1994-021-0/"
+    },
+    {
+      "plan_name": "Select Health Medicare Choice (PPO)",
+      "plan_id": "H2246-019-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2246-019-0/"
+    },
+    {
+      "plan_name": "Select Health Medicare Essential (HMO)",
+      "plan_id": "H1994-012-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1994-012-0/"
+    },
+    {
+      "plan_name": "Senior Care Plus Complete Plan (HMO)",
+      "plan_id": "H2960-019-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2960-019-0/"
+    },
+    {
+      "plan_name": "UHC Medicare Advantage NV-001P (HMO-POS)",
+      "plan_id": "H0609-032-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0609-032-0/"
+    },
+    {
+      "plan_name": "Wellcare Simple (HMO-POS)",
+      "plan_id": "H0351-067-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H0351-067-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/nevada/nye/"
+}

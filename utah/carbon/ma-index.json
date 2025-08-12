@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Carbon County, Utah",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Carbon County, Utah. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:utah-carbon",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage Essentials from UHC UT-4 (HMO-POS)",
+      "plan_id": "H4604-011-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4604-011-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Extras ValueRx UT-7 (HMO-POS)",
+      "plan_id": "H4604-018-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4604-018-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC UT-0003 (HMO-POS)",
+      "plan_id": "H4604-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4604-003-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Patriot No Rx UT-MA01 (HMO-POS)",
+      "plan_id": "H4604-005-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4604-005-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Advantra Select (HMO-POS)",
+      "plan_id": "H8649-008-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H8649-008-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Eagle (PPO)",
+      "plan_id": "H5521-351-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-351-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Value (PPO)",
+      "plan_id": "H5521-197-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-197-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/utah/carbon/"
+}

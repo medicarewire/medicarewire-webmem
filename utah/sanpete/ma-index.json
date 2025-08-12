@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Sanpete County, Utah",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Sanpete County, Utah. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:utah-sanpete",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage Essentials from UHC UT-4 (HMO-POS)",
+      "plan_id": "H4604-011-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4604-011-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Extras ValueRx UT-7 (HMO-POS)",
+      "plan_id": "H4604-018-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4604-018-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC UT-0003 (HMO-POS)",
+      "plan_id": "H4604-003-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4604-003-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC UT-0008 (PPO)",
+      "plan_id": "H2001-128-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2001-128-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Giveback from UHC UT-9 (PPO)",
+      "plan_id": "H2001-131-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2001-131-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Patriot No Rx UT-MA01 (HMO-POS)",
+      "plan_id": "H4604-005-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H4604-005-0/"
+    },
+    {
+      "plan_name": "Select Health Medicare Classic (HMO)",
+      "plan_id": "H1994-002-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1994-002-0/"
+    },
+    {
+      "plan_name": "Select Health Medicare Essential (HMO)",
+      "plan_id": "H1994-017-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1994-017-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/utah/sanpete/"
+}

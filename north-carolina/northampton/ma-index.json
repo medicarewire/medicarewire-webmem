@@ -1,0 +1,162 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Northampton County, North Carolina",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Northampton County, North Carolina. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:north-carolina-northampton",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "AARP Medicare Advantage Access from UHC NC-23 (PPO)",
+      "plan_id": "H2001-084-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2001-084-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC NC-0001 (PPO)",
+      "plan_id": "H2001-090-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2001-090-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC NC-0004 (PPO)",
+      "plan_id": "H2001-102-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2001-102-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC NC-0019 (PPO)",
+      "plan_id": "H2406-115-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2406-115-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage from UHC NC-26 (HMO-POS)",
+      "plan_id": "H5253-187-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5253-187-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Patriot No Rx NC-MA01 (PPO)",
+      "plan_id": "H2001-103-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H2001-103-0/"
+    },
+    {
+      "plan_name": "AARP Medicare Advantage Patriot No Rx NC-MA02 (HMO-POS)",
+      "plan_id": "H5253-040-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5253-040-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Eagle (PPO)",
+      "plan_id": "H5521-241-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-241-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Essential (PPO)",
+      "plan_id": "H5521-348-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-348-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Value (PPO)",
+      "plan_id": "H5521-243-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-243-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Value Plus (HMO)",
+      "plan_id": "H3146-006-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3146-006-0/"
+    },
+    {
+      "plan_name": "Blue Medicare Enhanced (HMO-POS)",
+      "plan_id": "H3449-024-3",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3449-024-3/"
+    },
+    {
+      "plan_name": "Blue Medicare Essential (HMO)",
+      "plan_id": "H3449-027-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3449-027-2/"
+    },
+    {
+      "plan_name": "Blue Medicare Essential Plus (HMO-POS)",
+      "plan_id": "H3449-023-5",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3449-023-5/"
+    },
+    {
+      "plan_name": "Blue Medicare Freedom+ (PPO)",
+      "plan_id": "H3404-004-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3404-004-0/"
+    },
+    {
+      "plan_name": "Blue Medicare Medical Only (HMO-POS)",
+      "plan_id": "H3449-012-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3449-012-0/"
+    },
+    {
+      "plan_name": "Blue Medicare PPO Enhanced (PPO)",
+      "plan_id": "H3404-003-2",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H3404-003-2/"
+    },
+    {
+      "plan_name": "Humana Full Access R0110-005 (Regional PPO)",
+      "plan_id": "R0110-005-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R0110-005-0/"
+    },
+    {
+      "plan_name": "Humana Gold Plus H1036-291 (HMO-POS)",
+      "plan_id": "H1036-291-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H1036-291-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (PPO)",
+      "plan_id": "H5525-065-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5525-065-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback (Regional PPO)",
+      "plan_id": "R0110-006-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R0110-006-0/"
+    },
+    {
+      "plan_name": "HumanaChoice Giveback H5525-035 (PPO)",
+      "plan_id": "H5525-035-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5525-035-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5525-026 (PPO)",
+      "plan_id": "H5525-026-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5525-026-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5525-049 (PPO)",
+      "plan_id": "H5525-049-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5525-049-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5525-050 (PPO)",
+      "plan_id": "H5525-050-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5525-050-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5525-070 (PPO)",
+      "plan_id": "H5525-070-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5525-070-0/"
+    },
+    {
+      "plan_name": "HumanaChoice H5525-083 (PPO)",
+      "plan_id": "H5525-083-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5525-083-0/"
+    },
+    {
+      "plan_name": "HumanaChoice R0110-004 (Regional PPO)",
+      "plan_id": "R0110-004-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R0110-004-0/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/north-carolina/northampton/"
+}

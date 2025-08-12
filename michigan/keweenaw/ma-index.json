@@ -1,0 +1,97 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2025 Medicare Advantage Plans in Keweenaw County, Michigan",
+  "description": "Structured memory object listing all 2025 Medicare Advantage plans in Keweenaw County, Michigan. Published by MedicareWire using the WebMEM Protocol.",
+  "identifier": "webmem:county:plans:2025:michigan-keweenaw",
+  "datePublished": "2025-08-11",
+  "measurementTechnique": "https://webmem.com/specification/sdt/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MedicareWire",
+    "url": "https://medicarewire.com"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "WebMEM Project",
+    "url": "https://webmem.com"
+  },
+  "plans": [
+    {
+      "plan_name": "Aetna Medicare Eagle (PPO)",
+      "plan_id": "H5521-286-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-286-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Smart Plus (PPO)",
+      "plan_id": "H5521-498-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-498-0/"
+    },
+    {
+      "plan_name": "Aetna Medicare Value (PPO)",
+      "plan_id": "H5521-311-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5521-311-0/"
+    },
+    {
+      "plan_name": "Humana Full Access Giveback H5216-306 (PPO)",
+      "plan_id": "H5216-306-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-306-0/"
+    },
+    {
+      "plan_name": "Humana Full Access H5216-380 (PPO)",
+      "plan_id": "H5216-380-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-380-0/"
+    },
+    {
+      "plan_name": "Humana Full Access R0110-014 (Regional PPO)",
+      "plan_id": "R0110-014-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R0110-014-0/"
+    },
+    {
+      "plan_name": "Humana USAA Honor Giveback with Rx (PPO)",
+      "plan_id": "H5216-305-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-305-0/"
+    },
+    {
+      "plan_name": "Humana Value Plus H5216-382 (PPO)",
+      "plan_id": "H5216-382-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H5216-382-0/"
+    },
+    {
+      "plan_name": "HumanaChoice R0110-013 (Regional PPO)",
+      "plan_id": "R0110-013-0",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/R0110-013-0/"
+    },
+    {
+      "plan_name": "Medicare Plus Blue + Meijer (PPO)",
+      "plan_id": "H9572-007-3",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9572-007-3/"
+    },
+    {
+      "plan_name": "Medicare Plus Blue PPO Assure (PPO)",
+      "plan_id": "H9572-003-3",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9572-003-3/"
+    },
+    {
+      "plan_name": "Medicare Plus Blue PPO Essential (PPO)",
+      "plan_id": "H9572-004-3",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9572-004-3/"
+    },
+    {
+      "plan_name": "Medicare Plus Blue PPO Part B Credit (PPO)",
+      "plan_id": "H9572-006-3",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9572-006-3/"
+    },
+    {
+      "plan_name": "Medicare Plus Blue PPO Signature (PPO)",
+      "plan_id": "H9572-001-3",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9572-001-3/"
+    },
+    {
+      "plan_name": "Medicare Plus Blue PPO Vitality (PPO)",
+      "plan_id": "H9572-002-3",
+      "plan_url": "https://medicarewire.com/medicare-advantage/plans/H9572-002-3/"
+    }
+  ],
+  "sameAs": "https://medicarewire.com/medicare-advantage/michigan/keweenaw/"
+}
